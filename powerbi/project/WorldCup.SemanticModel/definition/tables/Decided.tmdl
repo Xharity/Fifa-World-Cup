@@ -1,0 +1,33 @@
+table Decided
+	lineageTag: 7fb8cb70-6b5a-4fb6-8805-05cb7f89bfc4
+
+	column decided_by
+		dataType: string
+		lineageTag: 8a18e939-6f84-4442-bf2c-2b17bbd36ad9
+		summarizeBy: none
+		sourceColumn: decided_by
+		sortByColumn: decided_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column decided_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: c4a4c726-0582-41f3-ae57-cde78403dd0e
+		summarizeBy: none
+		sourceColumn: decided_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Decided = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "decided.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"decided_by", type text}, {"decided_order", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

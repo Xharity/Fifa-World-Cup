@@ -1,0 +1,209 @@
+table International
+	lineageTag: 1b3038e1-54eb-4e10-80dd-e17ca37a6d09
+
+	measure 'International Matches' = COUNTROWS ( International )
+		formatString: #,0
+		displayFolder: International
+		lineageTag: d26421f7-efed-4859-974b-6171affcb16a
+
+	measure 'Home Win Rate' = AVERAGE ( International[home_win] )
+		formatString: 0.0%
+		displayFolder: International
+		lineageTag: b2222195-d0e8-4aa5-a357-5b409c36a737
+
+	measure 'International Goals Per Match' = AVERAGE ( International[goals] )
+		formatString: 0.00
+		displayFolder: International
+		lineageTag: e315ec5a-7c47-4a6d-97dc-de992b2952fa
+
+	measure 'Home Win At Home' = CALCULATE ( [Home Win Rate], International[venue] = "Home team at home" )
+		formatString: 0.0%
+		displayFolder: International
+		lineageTag: e7b2de80-416c-44ce-83a6-46271a22453d
+
+	measure 'Home Win Neutral' = CALCULATE ( [Home Win Rate], International[venue] = "Neutral venue" )
+		formatString: 0.0%
+		displayFolder: International
+		lineageTag: 4556df34-150f-4479-8a6d-ca18dfc1d04f
+
+	measure 'Friendly Share' = DIVIDE ( CALCULATE ( [International Matches], International[is_friendly] = 1 ), [International Matches] )
+		formatString: 0.0%
+		displayFolder: International
+		lineageTag: 384e5540-b673-47df-9844-cc06f75f9a98
+
+	measure 'Competition Count' = DISTINCTCOUNT ( International[tournament] )
+		formatString: 0
+		displayFolder: International
+		lineageTag: 8c4e9d91-e67a-4217-8d4e-bcf8b64147c2
+
+	measure 'Era Colour' = IF ( MAX ( International[era_order] ) <= 2, "#F2C14E", "#2FA36B" )
+		displayFolder: International
+		lineageTag: f45cf459-ebda-45c5-b5f9-dd27ed9f5c2b
+
+	measure 'Type Colour' = IF ( MAX ( International[match_type] ) = "Competitive", "#F2C14E", "#2FA36B" )
+		displayFolder: International
+		lineageTag: cda0eb8b-f246-493f-a192-96390e0b7249
+
+	measure 'Venue Colour' = IF ( MAX ( International[venue] ) = "Home team at home", "#F2C14E", "#2FA36B" )
+		displayFolder: International
+		lineageTag: 640ceaaf-360d-4d95-9962-f9095e5fbb8d
+
+	column match_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: f4ac68d3-a6e0-4633-91d5-2acc647c955d
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: b99ae3dc-3680-4f27-9ebd-f1313753b84b
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: a585c139-c9ac-457f-b140-1f11cd30c9fe
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column decade
+		dataType: string
+		lineageTag: 28d39dd6-de38-4df6-8276-347abc077dfe
+		summarizeBy: none
+		sourceColumn: decade
+
+		annotation SummarizationSetBy = Automatic
+
+	column tournament
+		dataType: string
+		lineageTag: b1b34f5d-d5b6-4b6d-969e-8805fa1c733a
+		summarizeBy: none
+		sourceColumn: tournament
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_team
+		dataType: string
+		lineageTag: 3de870e5-128d-45d9-b0cf-11880fa5f65e
+		summarizeBy: none
+		sourceColumn: home_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: b88dce71-4af5-41d5-9730-acab56eb1d45
+		summarizeBy: none
+		sourceColumn: home_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: 63dfd4e8-e286-40a7-b0cc-8c5444a55fd4
+		summarizeBy: none
+		sourceColumn: away_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_team
+		dataType: string
+		lineageTag: 46096bb6-0993-4e8e-b994-706b1f674558
+		summarizeBy: none
+		sourceColumn: away_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column venue
+		dataType: string
+		lineageTag: 2b9ce921-890d-4be9-b1d1-8b6133adf3c5
+		summarizeBy: none
+		sourceColumn: venue
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_result
+		dataType: string
+		lineageTag: a8c1eb3f-7f6a-4b3d-b08e-d2f69b33f182
+		summarizeBy: none
+		sourceColumn: home_result
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_win
+		dataType: int64
+		formatString: 0
+		lineageTag: ae25f1a9-49cd-44c5-b22e-441fde3f124a
+		summarizeBy: none
+		sourceColumn: home_win
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_friendly
+		dataType: int64
+		formatString: 0
+		lineageTag: 33de35b4-9c12-46f7-9227-233de6890904
+		summarizeBy: none
+		sourceColumn: is_friendly
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals
+		dataType: int64
+		formatString: 0
+		lineageTag: fd3e2c31-e452-45e4-8b5d-74fdac9be53b
+		summarizeBy: none
+		sourceColumn: goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column era
+		dataType: string
+		lineageTag: c954e52c-c0ba-4912-b7db-ea7b100e03ba
+		summarizeBy: none
+		sourceColumn: era
+		sortByColumn: era_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column era_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: d729bba1-b337-4f95-a92a-48fcc13f35d4
+		summarizeBy: none
+		sourceColumn: era_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_type
+		dataType: string
+		lineageTag: 78801211-7689-45e0-913d-a7636b2b1acc
+		summarizeBy: none
+		sourceColumn: match_type
+
+		annotation SummarizationSetBy = Automatic
+
+	partition International = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "international.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"match_id", Int64.Type}, {"date", type date}, {"year", Int64.Type}, {"decade", type text}, {"tournament", type text}, {"home_team", type text}, {"home_goals", Int64.Type}, {"away_goals", Int64.Type}, {"away_team", type text}, {"venue", type text}, {"home_result", type text}, {"home_win", Int64.Type}, {"is_friendly", Int64.Type}, {"goals", Int64.Type}, {"era", type text}, {"era_order", Int64.Type}, {"match_type", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

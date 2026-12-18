@@ -1,0 +1,151 @@
+table Squads
+	lineageTag: 00ca4f6b-8d8f-4019-95b8-60862f046f6b
+
+	measure Players = COUNTROWS ( Squads )
+		formatString: #,0
+		displayFolder: Squads
+		lineageTag: 0b6c5a4c-54b2-4e01-91e6-62bde5f8ff0f
+
+	measure 'Average Age' = AVERAGE ( Squads[age] )
+		formatString: 0.0
+		displayFolder: Squads
+		lineageTag: 3126b6c0-d212-4110-be35-83ffb5d19f04
+
+	measure 'Players Abroad' = CALCULATE ( [Players], FILTER ( Squads, Squads[league] <> Squads[team] ) )
+		formatString: #,0
+		displayFolder: Squads
+		lineageTag: 02c3e72d-1b8d-41b7-b012-b69cde0a6c4f
+
+	measure 'Abroad Share' = DIVIDE ( [Players Abroad], [Players] )
+		formatString: 0.0%
+		displayFolder: Squads
+		lineageTag: 7b10d191-c39b-42e9-acfa-8e8b496bf4c7
+
+	measure 'Most Caps' = MAX ( Squads[caps] )
+		formatString: 0
+		displayFolder: Squads
+		lineageTag: 3d48fc39-5313-4969-a193-dbe01d66b1a2
+
+	measure 'Squad Teams' = DISTINCTCOUNT ( Squads[team] )
+		formatString: 0
+		displayFolder: Squads
+		lineageTag: 009a58b9-f250-4e69-a10d-0709de718a0b
+
+	measure 'Club Colour' = IF ( MAX ( Squads[club] ) = "Bayern Munich", "#F2C14E", "#2FA36B" )
+		displayFolder: Squads
+		lineageTag: 6a88e899-09ac-4939-a555-62d8e70e6d3b
+
+	measure 'League Colour' = IF ( MAX ( Squads[league] ) = "England", "#F2C14E", "#2FA36B" )
+		displayFolder: Squads
+		lineageTag: e79a717f-3b16-40a9-8abf-29e9a80e8321
+
+	measure 'Age Colour' = IF ( MAX ( Groups[team] ) IN { "Ghana", "Iran" }, "#F2C14E", "#2FA36B" )
+		displayFolder: Squads
+		lineageTag: 425aebf7-fde3-45d6-8bff-b9323e44a33a
+
+	column player_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 2ca10c1d-340f-48cc-a466-28f4a5346b95
+		summarizeBy: none
+		sourceColumn: player_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: 742094ed-4249-4199-a6b9-b0087606d666
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column position
+		dataType: string
+		lineageTag: d73f0ca7-33a9-4663-aa7a-83c8efc700de
+		summarizeBy: none
+		sourceColumn: position
+
+		annotation SummarizationSetBy = Automatic
+
+	column player
+		dataType: string
+		lineageTag: 8b469f3a-fdf8-4be0-a1b8-46b43b809c95
+		summarizeBy: none
+		sourceColumn: player
+
+		annotation SummarizationSetBy = Automatic
+
+	column captain
+		dataType: int64
+		formatString: 0
+		lineageTag: 9721bccf-e4a1-4a8e-b80c-c3f27d567fae
+		summarizeBy: none
+		sourceColumn: captain
+
+		annotation SummarizationSetBy = Automatic
+
+	column age
+		dataType: int64
+		formatString: 0
+		lineageTag: 06daa279-38b4-4139-85ed-5bbff4fd88f7
+		summarizeBy: none
+		sourceColumn: age
+
+		annotation SummarizationSetBy = Automatic
+
+	column caps
+		dataType: int64
+		formatString: 0
+		lineageTag: f7836b12-2c78-43e9-a309-06c159c01d04
+		summarizeBy: none
+		sourceColumn: caps
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals
+		dataType: int64
+		formatString: 0
+		lineageTag: d0884db1-7c9f-42a1-9cd5-3afea28f1915
+		summarizeBy: none
+		sourceColumn: goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column wc_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: 31d2a4d9-7be7-4f74-9446-3a25543a2b9d
+		summarizeBy: none
+		sourceColumn: wc_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column league
+		dataType: string
+		lineageTag: 4c48ec88-c8bf-47b9-a1ea-abd8a4c0a716
+		summarizeBy: none
+		sourceColumn: league
+
+		annotation SummarizationSetBy = Automatic
+
+	column club
+		dataType: string
+		lineageTag: fb20eb0e-8402-48c3-9226-4e4f6c5a198a
+		summarizeBy: none
+		sourceColumn: club
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Squads = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "squads.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"player_id", Int64.Type}, {"team", type text}, {"position", type text}, {"player", type text}, {"captain", Int64.Type}, {"age", Int64.Type}, {"caps", Int64.Type}, {"goals", Int64.Type}, {"wc_goals", Int64.Type}, {"league", type text}, {"club", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

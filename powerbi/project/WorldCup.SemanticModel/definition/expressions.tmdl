@@ -1,0 +1,4 @@
+expression DataFolder = "C:\Users\BUSINESS-ANALSYT\Downloads\CY DATA\World cup\Dashboard\data\model\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 52e37c14-b284-4b90-93d5-8309235976d7
+
+	annotation PBI_ResultType = Text

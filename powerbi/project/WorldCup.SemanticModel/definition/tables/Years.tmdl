@@ -1,0 +1,23 @@
+table Years
+	lineageTag: e09a2e27-d8af-472a-b268-0bc7b21d5731
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: d352a99b-3acf-476b-abf2-2efdc18e250f
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Years = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "years.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"year", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,40 @@
+table Placings
+	lineageTag: f11a9804-8c6f-41e8-b4cb-10e42f449fd7
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 30a15bb1-10e1-4fdb-b9a3-5a02ae3de386
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: b6a1da97-617b-4226-bcb0-37eec63e5cef
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column place
+		dataType: int64
+		formatString: 0
+		lineageTag: 2847f265-bc6a-4995-b14e-70d5bdd574ac
+		summarizeBy: none
+		sourceColumn: place
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Placings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "placings.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"year", Int64.Type}, {"team", type text}, {"place", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

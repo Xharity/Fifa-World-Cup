@@ -1,0 +1,134 @@
+table Teams
+	lineageTag: cd9eb2e7-c3aa-4b6a-9e09-e592fc38f432
+
+	column team
+		dataType: string
+		lineageTag: 15a353ed-ccc5-4fec-8643-d16ad86342e3
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 37c62ab3-626a-4703-9aba-c396d7076805
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	column lat
+		dataType: double
+		formatString: 0.00
+		lineageTag: fe129358-ee50-43a7-9707-d0acea670771
+		summarizeBy: none
+		sourceColumn: lat
+
+		annotation SummarizationSetBy = Automatic
+
+	column lon
+		dataType: double
+		formatString: 0.00
+		lineageTag: 64afa3b8-984b-4fa3-b753-fe1a2ad10059
+		summarizeBy: none
+		sourceColumn: lon
+
+		annotation SummarizationSetBy = Automatic
+
+	column matches
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d9ec87e-7b9f-44e8-8538-ac333beadd22
+		summarizeBy: none
+		sourceColumn: matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column wins
+		dataType: int64
+		formatString: 0
+		lineageTag: 33f97d8c-e062-4993-b1c0-aa2ee3781bd8
+		summarizeBy: none
+		sourceColumn: wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals
+		dataType: int64
+		formatString: 0
+		lineageTag: 076a8d5c-faaa-4f17-947a-0e49c7fb0cce
+		summarizeBy: none
+		sourceColumn: goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column tournaments
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f5465f6-04b4-48a1-b462-c6db3fd962cc
+		summarizeBy: none
+		sourceColumn: tournaments
+
+		annotation SummarizationSetBy = Automatic
+
+	column titles
+		dataType: int64
+		formatString: 0
+		lineageTag: 4fe695e4-42df-45bf-bd63-b07c6b99e5a9
+		summarizeBy: none
+		sourceColumn: titles
+
+		annotation SummarizationSetBy = Automatic
+
+	column finals
+		dataType: int64
+		formatString: 0
+		lineageTag: a1ee5e20-555a-4783-a873-02263e71114d
+		summarizeBy: none
+		sourceColumn: finals
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_champion
+		dataType: boolean
+		lineageTag: 0cd07b43-aeaf-415f-91b5-7e2ee9f8037a
+		summarizeBy: none
+		sourceColumn: is_champion
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_regular
+		dataType: boolean
+		lineageTag: 1282d818-5a05-4f6c-be65-91fc38e070b2
+		summarizeBy: none
+		sourceColumn: is_regular
+
+		annotation SummarizationSetBy = Automatic
+
+	column record_label
+		dataType: string
+		lineageTag: 4ad4f5ba-62ed-48f1-a6fa-d8df56cadb4a
+		summarizeBy: none
+		sourceColumn: record_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column confederation
+		dataType: string
+		lineageTag: edaa1a76-6afd-482a-8ce3-bcd0426fb887
+		summarizeBy: none
+		sourceColumn: confederation
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Teams = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "teams.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"team", type text}, {"label", type text}, {"lat", type number}, {"lon", type number}, {"matches", Int64.Type}, {"wins", Int64.Type}, {"goals", Int64.Type}, {"tournaments", Int64.Type}, {"titles", Int64.Type}, {"finals", Int64.Type}, {"is_champion", type logical}, {"is_regular", type logical}, {"record_label", type text}, {"confederation", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,33 @@
+table Margins
+	lineageTag: e6507389-999c-495a-920d-07dff0ee9f78
+
+	column margin_band
+		dataType: string
+		lineageTag: b07a5fd3-9bf2-4e22-b27f-29bab7c0bb67
+		summarizeBy: none
+		sourceColumn: margin_band
+		sortByColumn: band_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column band_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 8702002f-8ba9-4bd1-81b5-f3bf056c3c3c
+		summarizeBy: none
+		sourceColumn: band_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Margins = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "margins.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"margin_band", type text}, {"band_order", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

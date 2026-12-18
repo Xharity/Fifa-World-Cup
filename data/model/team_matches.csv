@@ -1,0 +1,1801 @@
+match_id,year,stage,team,opponent,goals_for,goals_against,result,is_win,shootout_win,in_shootout,is_host,side
+1,1930,Group stage,France,Mexico,4,1,Win,1,0,0,0,Other teams
+1,1930,Group stage,Mexico,France,1,4,Loss,0,0,0,0,Other teams
+2,1930,Group stage,United States,Belgium,3,0,Win,1,0,0,0,Other teams
+2,1930,Group stage,Belgium,United States,0,3,Loss,0,0,0,0,Other teams
+3,1930,Group stage,Yugoslavia,Brazil,2,1,Win,1,0,0,0,Other teams
+3,1930,Group stage,Brazil,Yugoslavia,1,2,Loss,0,0,0,0,Other teams
+4,1930,Group stage,Romania,Peru,3,1,Win,1,0,0,0,Other teams
+4,1930,Group stage,Peru,Romania,1,3,Loss,0,0,0,0,Other teams
+5,1930,Group stage,Argentina,France,1,0,Win,1,0,0,0,Other teams
+5,1930,Group stage,France,Argentina,0,1,Loss,0,0,0,0,Other teams
+6,1930,Group stage,Chile,Mexico,3,0,Win,1,0,0,0,Other teams
+6,1930,Group stage,Mexico,Chile,0,3,Loss,0,0,0,0,Other teams
+7,1930,Group stage,Yugoslavia,Bolivia,4,0,Win,1,0,0,0,Other teams
+7,1930,Group stage,Bolivia,Yugoslavia,0,4,Loss,0,0,0,0,Other teams
+8,1930,Group stage,United States,Paraguay,3,0,Win,1,0,0,0,Other teams
+8,1930,Group stage,Paraguay,United States,0,3,Loss,0,0,0,0,Other teams
+9,1930,Group stage,Uruguay,Peru,1,0,Win,1,0,0,1,Host
+9,1930,Group stage,Peru,Uruguay,0,1,Loss,0,0,0,0,Other teams
+10,1930,Group stage,Chile,France,1,0,Win,1,0,0,0,Other teams
+10,1930,Group stage,France,Chile,0,1,Loss,0,0,0,0,Other teams
+11,1930,Group stage,Argentina,Mexico,6,3,Win,1,0,0,0,Other teams
+11,1930,Group stage,Mexico,Argentina,3,6,Loss,0,0,0,0,Other teams
+12,1930,Group stage,Brazil,Bolivia,4,0,Win,1,0,0,0,Other teams
+12,1930,Group stage,Bolivia,Brazil,0,4,Loss,0,0,0,0,Other teams
+13,1930,Group stage,Paraguay,Belgium,1,0,Win,1,0,0,0,Other teams
+13,1930,Group stage,Belgium,Paraguay,0,1,Loss,0,0,0,0,Other teams
+14,1930,Group stage,Uruguay,Romania,4,0,Win,1,0,0,1,Host
+14,1930,Group stage,Romania,Uruguay,0,4,Loss,0,0,0,0,Other teams
+15,1930,Group stage,Argentina,Chile,3,1,Win,1,0,0,0,Other teams
+15,1930,Group stage,Chile,Argentina,1,3,Loss,0,0,0,0,Other teams
+16,1930,Semi-finals,Argentina,United States,6,1,Win,1,0,0,0,Other teams
+16,1930,Semi-finals,United States,Argentina,1,6,Loss,0,0,0,0,Other teams
+17,1930,Semi-finals,Uruguay,Yugoslavia,6,1,Win,1,0,0,1,Host
+17,1930,Semi-finals,Yugoslavia,Uruguay,1,6,Loss,0,0,0,0,Other teams
+18,1930,Final,Uruguay,Argentina,4,2,Win,1,0,0,1,Host
+18,1930,Final,Argentina,Uruguay,2,4,Loss,0,0,0,0,Other teams
+19,1934,Round of 16,Austria,France,3,2,Win,1,0,0,0,Other teams
+19,1934,Round of 16,France,Austria,2,3,Loss,0,0,0,0,Other teams
+20,1934,Round of 16,Hungary,Egypt,4,2,Win,1,0,0,0,Other teams
+20,1934,Round of 16,Egypt,Hungary,2,4,Loss,0,0,0,0,Other teams
+21,1934,Round of 16,Switzerland,Netherlands,3,2,Win,1,0,0,0,Other teams
+21,1934,Round of 16,Netherlands,Switzerland,2,3,Loss,0,0,0,0,Other teams
+22,1934,Round of 16,Sweden,Argentina,3,2,Win,1,0,0,0,Other teams
+22,1934,Round of 16,Argentina,Sweden,2,3,Loss,0,0,0,0,Other teams
+23,1934,Round of 16,Germany,Belgium,5,2,Win,1,0,0,0,Other teams
+23,1934,Round of 16,Belgium,Germany,2,5,Loss,0,0,0,0,Other teams
+24,1934,Round of 16,Spain,Brazil,3,1,Win,1,0,0,0,Other teams
+24,1934,Round of 16,Brazil,Spain,1,3,Loss,0,0,0,0,Other teams
+25,1934,Round of 16,Italy,United States,7,1,Win,1,0,0,1,Host
+25,1934,Round of 16,United States,Italy,1,7,Loss,0,0,0,0,Other teams
+26,1934,Round of 16,Czechoslovakia,Romania,2,1,Win,1,0,0,0,Other teams
+26,1934,Round of 16,Romania,Czechoslovakia,1,2,Loss,0,0,0,0,Other teams
+27,1934,Quarter-finals,Czechoslovakia,Switzerland,3,2,Win,1,0,0,0,Other teams
+27,1934,Quarter-finals,Switzerland,Czechoslovakia,2,3,Loss,0,0,0,0,Other teams
+28,1934,Quarter-finals,Germany,Sweden,2,1,Win,1,0,0,0,Other teams
+28,1934,Quarter-finals,Sweden,Germany,1,2,Loss,0,0,0,0,Other teams
+29,1934,Quarter-finals,Italy,Spain,1,1,Draw,0,0,0,1,Host
+29,1934,Quarter-finals,Spain,Italy,1,1,Draw,0,0,0,0,Other teams
+30,1934,Quarter-finals,Austria,Hungary,2,1,Win,1,0,0,0,Other teams
+30,1934,Quarter-finals,Hungary,Austria,1,2,Loss,0,0,0,0,Other teams
+31,1934,Quarter-finals,Italy,Spain,1,0,Win,1,0,0,1,Host
+31,1934,Quarter-finals,Spain,Italy,0,1,Loss,0,0,0,0,Other teams
+32,1934,Semi-finals,Italy,Austria,1,0,Win,1,0,0,1,Host
+32,1934,Semi-finals,Austria,Italy,0,1,Loss,0,0,0,0,Other teams
+33,1934,Semi-finals,Czechoslovakia,Germany,3,1,Win,1,0,0,0,Other teams
+33,1934,Semi-finals,Germany,Czechoslovakia,1,3,Loss,0,0,0,0,Other teams
+34,1934,Third place,Germany,Austria,3,2,Win,1,0,0,0,Other teams
+34,1934,Third place,Austria,Germany,2,3,Loss,0,0,0,0,Other teams
+35,1934,Final,Italy,Czechoslovakia,2,1,Win,1,0,0,1,Host
+35,1934,Final,Czechoslovakia,Italy,1,2,Loss,0,0,0,0,Other teams
+36,1938,Round of 16,Switzerland,Germany,1,1,Draw,0,0,0,0,Other teams
+36,1938,Round of 16,Germany,Switzerland,1,1,Draw,0,0,0,0,Other teams
+37,1938,Round of 16,Hungary,Indonesia,6,0,Win,1,0,0,0,Other teams
+37,1938,Round of 16,Indonesia,Hungary,0,6,Loss,0,0,0,0,Other teams
+38,1938,Round of 16,France,Belgium,3,1,Win,1,0,0,1,Host
+38,1938,Round of 16,Belgium,France,1,3,Loss,0,0,0,0,Other teams
+39,1938,Round of 16,Cuba,Romania,3,3,Draw,0,0,0,0,Other teams
+39,1938,Round of 16,Romania,Cuba,3,3,Draw,0,0,0,0,Other teams
+40,1938,Round of 16,Italy,Norway,2,1,Win,1,0,0,0,Other teams
+40,1938,Round of 16,Norway,Italy,1,2,Loss,0,0,0,0,Other teams
+41,1938,Round of 16,Brazil,Poland,6,5,Win,1,0,0,0,Other teams
+41,1938,Round of 16,Poland,Brazil,5,6,Loss,0,0,0,0,Other teams
+42,1938,Round of 16,Czechoslovakia,Netherlands,3,0,Win,1,0,0,0,Other teams
+42,1938,Round of 16,Netherlands,Czechoslovakia,0,3,Loss,0,0,0,0,Other teams
+43,1938,Round of 16,Cuba,Romania,2,1,Win,1,0,0,0,Other teams
+43,1938,Round of 16,Romania,Cuba,1,2,Loss,0,0,0,0,Other teams
+44,1938,Round of 16,Switzerland,Germany,4,2,Win,1,0,0,0,Other teams
+44,1938,Round of 16,Germany,Switzerland,2,4,Loss,0,0,0,0,Other teams
+45,1938,Quarter-finals,Brazil,Czechoslovakia,1,1,Draw,0,0,0,0,Other teams
+45,1938,Quarter-finals,Czechoslovakia,Brazil,1,1,Draw,0,0,0,0,Other teams
+46,1938,Quarter-finals,Hungary,Switzerland,2,0,Win,1,0,0,0,Other teams
+46,1938,Quarter-finals,Switzerland,Hungary,0,2,Loss,0,0,0,0,Other teams
+47,1938,Quarter-finals,Sweden,Cuba,8,0,Win,1,0,0,0,Other teams
+47,1938,Quarter-finals,Cuba,Sweden,0,8,Loss,0,0,0,0,Other teams
+48,1938,Quarter-finals,France,Italy,1,3,Loss,0,0,0,1,Host
+48,1938,Quarter-finals,Italy,France,3,1,Win,1,0,0,0,Other teams
+49,1938,Quarter-finals,Brazil,Czechoslovakia,2,1,Win,1,0,0,0,Other teams
+49,1938,Quarter-finals,Czechoslovakia,Brazil,1,2,Loss,0,0,0,0,Other teams
+50,1938,Semi-finals,Hungary,Sweden,5,1,Win,1,0,0,0,Other teams
+50,1938,Semi-finals,Sweden,Hungary,1,5,Loss,0,0,0,0,Other teams
+51,1938,Semi-finals,Italy,Brazil,2,1,Win,1,0,0,0,Other teams
+51,1938,Semi-finals,Brazil,Italy,1,2,Loss,0,0,0,0,Other teams
+52,1938,Third place,Brazil,Sweden,4,2,Win,1,0,0,0,Other teams
+52,1938,Third place,Sweden,Brazil,2,4,Loss,0,0,0,0,Other teams
+53,1938,Final,Italy,Hungary,4,2,Win,1,0,0,0,Other teams
+53,1938,Final,Hungary,Italy,2,4,Loss,0,0,0,0,Other teams
+54,1950,First round,Brazil,Mexico,4,0,Win,1,0,0,1,Host
+54,1950,First round,Mexico,Brazil,0,4,Loss,0,0,0,0,Other teams
+55,1950,First round,England,Chile,2,0,Win,1,0,0,0,Other teams
+55,1950,First round,Chile,England,0,2,Loss,0,0,0,0,Other teams
+56,1950,First round,Spain,United States,3,1,Win,1,0,0,0,Other teams
+56,1950,First round,United States,Spain,1,3,Loss,0,0,0,0,Other teams
+57,1950,First round,Sweden,Italy,3,2,Win,1,0,0,0,Other teams
+57,1950,First round,Italy,Sweden,2,3,Loss,0,0,0,0,Other teams
+58,1950,First round,Yugoslavia,Switzerland,3,0,Win,1,0,0,0,Other teams
+58,1950,First round,Switzerland,Yugoslavia,0,3,Loss,0,0,0,0,Other teams
+59,1950,First round,Brazil,Switzerland,2,2,Draw,0,0,0,1,Host
+59,1950,First round,Switzerland,Brazil,2,2,Draw,0,0,0,0,Other teams
+60,1950,First round,Yugoslavia,Mexico,4,1,Win,1,0,0,0,Other teams
+60,1950,First round,Mexico,Yugoslavia,1,4,Loss,0,0,0,0,Other teams
+61,1950,First round,Spain,Chile,2,0,Win,1,0,0,0,Other teams
+61,1950,First round,Chile,Spain,0,2,Loss,0,0,0,0,Other teams
+62,1950,First round,United States,England,1,0,Win,1,0,0,0,Other teams
+62,1950,First round,England,United States,0,1,Loss,0,0,0,0,Other teams
+63,1950,First round,Sweden,Paraguay,2,2,Draw,0,0,0,0,Other teams
+63,1950,First round,Paraguay,Sweden,2,2,Draw,0,0,0,0,Other teams
+64,1950,First round,Brazil,Yugoslavia,2,0,Win,1,0,0,1,Host
+64,1950,First round,Yugoslavia,Brazil,0,2,Loss,0,0,0,0,Other teams
+65,1950,First round,Spain,England,1,0,Win,1,0,0,0,Other teams
+65,1950,First round,England,Spain,0,1,Loss,0,0,0,0,Other teams
+66,1950,First round,Italy,Paraguay,2,0,Win,1,0,0,0,Other teams
+66,1950,First round,Paraguay,Italy,0,2,Loss,0,0,0,0,Other teams
+67,1950,First round,Uruguay,Bolivia,8,0,Win,1,0,0,0,Other teams
+67,1950,First round,Bolivia,Uruguay,0,8,Loss,0,0,0,0,Other teams
+68,1950,First round,Chile,United States,5,2,Win,1,0,0,0,Other teams
+68,1950,First round,United States,Chile,2,5,Loss,0,0,0,0,Other teams
+69,1950,First round,Switzerland,Mexico,2,1,Win,1,0,0,0,Other teams
+69,1950,First round,Mexico,Switzerland,1,2,Loss,0,0,0,0,Other teams
+70,1950,Final round,Uruguay,Spain,2,2,Draw,0,0,0,0,Other teams
+70,1950,Final round,Spain,Uruguay,2,2,Draw,0,0,0,0,Other teams
+71,1950,Final round,Brazil,Sweden,7,1,Win,1,0,0,1,Host
+71,1950,Final round,Sweden,Brazil,1,7,Loss,0,0,0,0,Other teams
+72,1950,Final round,Brazil,Spain,6,1,Win,1,0,0,1,Host
+72,1950,Final round,Spain,Brazil,1,6,Loss,0,0,0,0,Other teams
+73,1950,Final round,Uruguay,Sweden,3,2,Win,1,0,0,0,Other teams
+73,1950,Final round,Sweden,Uruguay,2,3,Loss,0,0,0,0,Other teams
+74,1950,Final round,Sweden,Spain,3,1,Win,1,0,0,0,Other teams
+74,1950,Final round,Spain,Sweden,1,3,Loss,0,0,0,0,Other teams
+75,1950,Final round,Uruguay,Brazil,2,1,Win,1,0,0,0,Other teams
+75,1950,Final round,Brazil,Uruguay,1,2,Loss,0,0,0,1,Host
+76,1954,Group stage,Uruguay,Czechoslovakia,2,0,Win,1,0,0,0,Other teams
+76,1954,Group stage,Czechoslovakia,Uruguay,0,2,Loss,0,0,0,0,Other teams
+77,1954,Group stage,Austria,Scotland,1,0,Win,1,0,0,0,Other teams
+77,1954,Group stage,Scotland,Austria,0,1,Loss,0,0,0,0,Other teams
+78,1954,Group stage,Brazil,Mexico,5,0,Win,1,0,0,0,Other teams
+78,1954,Group stage,Mexico,Brazil,0,5,Loss,0,0,0,0,Other teams
+79,1954,Group stage,Yugoslavia,France,1,0,Win,1,0,0,0,Other teams
+79,1954,Group stage,France,Yugoslavia,0,1,Loss,0,0,0,0,Other teams
+80,1954,Group stage,Switzerland,Italy,2,1,Win,1,0,0,1,Host
+80,1954,Group stage,Italy,Switzerland,1,2,Loss,0,0,0,0,Other teams
+81,1954,Group stage,Germany,Turkey,4,1,Win,1,0,0,0,Other teams
+81,1954,Group stage,Turkey,Germany,1,4,Loss,0,0,0,0,Other teams
+82,1954,Group stage,Hungary,South Korea,9,0,Win,1,0,0,0,Other teams
+82,1954,Group stage,South Korea,Hungary,0,9,Loss,0,0,0,0,Other teams
+83,1954,Group stage,England,Belgium,4,4,Draw,0,0,0,0,Other teams
+83,1954,Group stage,Belgium,England,4,4,Draw,0,0,0,0,Other teams
+84,1954,Group stage,Uruguay,Scotland,7,0,Win,1,0,0,0,Other teams
+84,1954,Group stage,Scotland,Uruguay,0,7,Loss,0,0,0,0,Other teams
+85,1954,Group stage,Austria,Czechoslovakia,5,0,Win,1,0,0,0,Other teams
+85,1954,Group stage,Czechoslovakia,Austria,0,5,Loss,0,0,0,0,Other teams
+86,1954,Group stage,Brazil,Yugoslavia,1,1,Draw,0,0,0,0,Other teams
+86,1954,Group stage,Yugoslavia,Brazil,1,1,Draw,0,0,0,0,Other teams
+87,1954,Group stage,France,Mexico,3,2,Win,1,0,0,0,Other teams
+87,1954,Group stage,Mexico,France,2,3,Loss,0,0,0,0,Other teams
+88,1954,Group stage,Hungary,Germany,8,3,Win,1,0,0,0,Other teams
+88,1954,Group stage,Germany,Hungary,3,8,Loss,0,0,0,0,Other teams
+89,1954,Group stage,Turkey,South Korea,7,0,Win,1,0,0,0,Other teams
+89,1954,Group stage,South Korea,Turkey,0,7,Loss,0,0,0,0,Other teams
+90,1954,Group stage,Italy,Belgium,4,1,Win,1,0,0,0,Other teams
+90,1954,Group stage,Belgium,Italy,1,4,Loss,0,0,0,0,Other teams
+91,1954,Group stage,Switzerland,England,0,2,Loss,0,0,0,1,Host
+91,1954,Group stage,England,Switzerland,2,0,Win,1,0,0,0,Other teams
+92,1954,Group stage,Germany,Turkey,7,2,Win,1,0,0,0,Other teams
+92,1954,Group stage,Turkey,Germany,2,7,Loss,0,0,0,0,Other teams
+93,1954,Group stage,Switzerland,Italy,4,1,Win,1,0,0,1,Host
+93,1954,Group stage,Italy,Switzerland,1,4,Loss,0,0,0,0,Other teams
+94,1954,Quarter-finals,Uruguay,England,4,2,Win,1,0,0,0,Other teams
+94,1954,Quarter-finals,England,Uruguay,2,4,Loss,0,0,0,0,Other teams
+95,1954,Quarter-finals,Switzerland,Austria,5,7,Loss,0,0,0,1,Host
+95,1954,Quarter-finals,Austria,Switzerland,7,5,Win,1,0,0,0,Other teams
+96,1954,Quarter-finals,Germany,Yugoslavia,2,0,Win,1,0,0,0,Other teams
+96,1954,Quarter-finals,Yugoslavia,Germany,0,2,Loss,0,0,0,0,Other teams
+97,1954,Quarter-finals,Hungary,Brazil,4,2,Win,1,0,0,0,Other teams
+97,1954,Quarter-finals,Brazil,Hungary,2,4,Loss,0,0,0,0,Other teams
+98,1954,Semi-finals,Germany,Austria,6,1,Win,1,0,0,0,Other teams
+98,1954,Semi-finals,Austria,Germany,1,6,Loss,0,0,0,0,Other teams
+99,1954,Semi-finals,Hungary,Uruguay,4,2,Win,1,0,0,0,Other teams
+99,1954,Semi-finals,Uruguay,Hungary,2,4,Loss,0,0,0,0,Other teams
+100,1954,Third place,Austria,Uruguay,3,1,Win,1,0,0,0,Other teams
+100,1954,Third place,Uruguay,Austria,1,3,Loss,0,0,0,0,Other teams
+101,1954,Final,Germany,Hungary,3,2,Win,1,0,0,0,Other teams
+101,1954,Final,Hungary,Germany,2,3,Loss,0,0,0,0,Other teams
+102,1958,Group stage,Sweden,Mexico,3,0,Win,1,0,0,1,Host
+102,1958,Group stage,Mexico,Sweden,0,3,Loss,0,0,0,0,Other teams
+103,1958,Group stage,Russia,England,2,2,Draw,0,0,0,0,Other teams
+103,1958,Group stage,England,Russia,2,2,Draw,0,0,0,0,Other teams
+104,1958,Group stage,Argentina,Germany,1,3,Loss,0,0,0,0,Other teams
+104,1958,Group stage,Germany,Argentina,3,1,Win,1,0,0,0,Other teams
+105,1958,Group stage,Hungary,Wales,1,1,Draw,0,0,0,0,Other teams
+105,1958,Group stage,Wales,Hungary,1,1,Draw,0,0,0,0,Other teams
+106,1958,Group stage,France,Paraguay,7,3,Win,1,0,0,0,Other teams
+106,1958,Group stage,Paraguay,France,3,7,Loss,0,0,0,0,Other teams
+107,1958,Group stage,Yugoslavia,Scotland,1,1,Draw,0,0,0,0,Other teams
+107,1958,Group stage,Scotland,Yugoslavia,1,1,Draw,0,0,0,0,Other teams
+108,1958,Group stage,Brazil,Austria,3,0,Win,1,0,0,0,Other teams
+108,1958,Group stage,Austria,Brazil,0,3,Loss,0,0,0,0,Other teams
+109,1958,Group stage,Northern Ireland,Czechoslovakia,1,0,Win,1,0,0,0,Other teams
+109,1958,Group stage,Czechoslovakia,Northern Ireland,0,1,Loss,0,0,0,0,Other teams
+110,1958,Group stage,Brazil,England,0,0,Draw,0,0,0,0,Other teams
+110,1958,Group stage,England,Brazil,0,0,Draw,0,0,0,0,Other teams
+111,1958,Group stage,Mexico,Wales,1,1,Draw,0,0,0,0,Other teams
+111,1958,Group stage,Wales,Mexico,1,1,Draw,0,0,0,0,Other teams
+112,1958,Group stage,Paraguay,Scotland,3,2,Win,1,0,0,0,Other teams
+112,1958,Group stage,Scotland,Paraguay,2,3,Loss,0,0,0,0,Other teams
+113,1958,Group stage,Yugoslavia,France,3,2,Win,1,0,0,0,Other teams
+113,1958,Group stage,France,Yugoslavia,2,3,Loss,0,0,0,0,Other teams
+114,1958,Group stage,Russia,Austria,2,0,Win,1,0,0,0,Other teams
+114,1958,Group stage,Austria,Russia,0,2,Loss,0,0,0,0,Other teams
+115,1958,Group stage,Germany,Czechoslovakia,2,2,Draw,0,0,0,0,Other teams
+115,1958,Group stage,Czechoslovakia,Germany,2,2,Draw,0,0,0,0,Other teams
+116,1958,Group stage,Argentina,Northern Ireland,3,1,Win,1,0,0,0,Other teams
+116,1958,Group stage,Northern Ireland,Argentina,1,3,Loss,0,0,0,0,Other teams
+117,1958,Group stage,Sweden,Hungary,2,1,Win,1,0,0,1,Host
+117,1958,Group stage,Hungary,Sweden,1,2,Loss,0,0,0,0,Other teams
+118,1958,Group stage,Sweden,Wales,0,0,Draw,0,0,0,1,Host
+118,1958,Group stage,Wales,Sweden,0,0,Draw,0,0,0,0,Other teams
+119,1958,Group stage,Brazil,Russia,2,0,Win,1,0,0,0,Other teams
+119,1958,Group stage,Russia,Brazil,0,2,Loss,0,0,0,0,Other teams
+120,1958,Group stage,Germany,Northern Ireland,2,2,Draw,0,0,0,0,Other teams
+120,1958,Group stage,Northern Ireland,Germany,2,2,Draw,0,0,0,0,Other teams
+121,1958,Group stage,Hungary,Mexico,4,0,Win,1,0,0,0,Other teams
+121,1958,Group stage,Mexico,Hungary,0,4,Loss,0,0,0,0,Other teams
+122,1958,Group stage,Paraguay,Yugoslavia,3,3,Draw,0,0,0,0,Other teams
+122,1958,Group stage,Yugoslavia,Paraguay,3,3,Draw,0,0,0,0,Other teams
+123,1958,Group stage,France,Scotland,2,1,Win,1,0,0,0,Other teams
+123,1958,Group stage,Scotland,France,1,2,Loss,0,0,0,0,Other teams
+124,1958,Group stage,England,Austria,2,2,Draw,0,0,0,0,Other teams
+124,1958,Group stage,Austria,England,2,2,Draw,0,0,0,0,Other teams
+125,1958,Group stage,Czechoslovakia,Argentina,6,1,Win,1,0,0,0,Other teams
+125,1958,Group stage,Argentina,Czechoslovakia,1,6,Loss,0,0,0,0,Other teams
+126,1958,Group stage,Russia,England,1,0,Win,1,0,0,0,Other teams
+126,1958,Group stage,England,Russia,0,1,Loss,0,0,0,0,Other teams
+127,1958,Group stage,Northern Ireland,Czechoslovakia,2,1,Win,1,0,0,0,Other teams
+127,1958,Group stage,Czechoslovakia,Northern Ireland,1,2,Loss,0,0,0,0,Other teams
+128,1958,Group stage,Wales,Hungary,2,1,Win,1,0,0,0,Other teams
+128,1958,Group stage,Hungary,Wales,1,2,Loss,0,0,0,0,Other teams
+129,1958,Quarter-finals,Brazil,Wales,1,0,Win,1,0,0,0,Other teams
+129,1958,Quarter-finals,Wales,Brazil,0,1,Loss,0,0,0,0,Other teams
+130,1958,Quarter-finals,Germany,Yugoslavia,1,0,Win,1,0,0,0,Other teams
+130,1958,Quarter-finals,Yugoslavia,Germany,0,1,Loss,0,0,0,0,Other teams
+131,1958,Quarter-finals,Sweden,Russia,2,0,Win,1,0,0,1,Host
+131,1958,Quarter-finals,Russia,Sweden,0,2,Loss,0,0,0,0,Other teams
+132,1958,Quarter-finals,France,Northern Ireland,4,0,Win,1,0,0,0,Other teams
+132,1958,Quarter-finals,Northern Ireland,France,0,4,Loss,0,0,0,0,Other teams
+133,1958,Semi-finals,Sweden,Germany,3,1,Win,1,0,0,1,Host
+133,1958,Semi-finals,Germany,Sweden,1,3,Loss,0,0,0,0,Other teams
+134,1958,Semi-finals,Brazil,France,5,2,Win,1,0,0,0,Other teams
+134,1958,Semi-finals,France,Brazil,2,5,Loss,0,0,0,0,Other teams
+135,1958,Third place,France,Germany,6,3,Win,1,0,0,0,Other teams
+135,1958,Third place,Germany,France,3,6,Loss,0,0,0,0,Other teams
+136,1958,Final,Sweden,Brazil,2,5,Loss,0,0,0,1,Host
+136,1958,Final,Brazil,Sweden,5,2,Win,1,0,0,0,Other teams
+137,1962,Group stage,Uruguay,Colombia,2,1,Win,1,0,0,0,Other teams
+137,1962,Group stage,Colombia,Uruguay,1,2,Loss,0,0,0,0,Other teams
+138,1962,Group stage,Brazil,Mexico,2,0,Win,1,0,0,0,Other teams
+138,1962,Group stage,Mexico,Brazil,0,2,Loss,0,0,0,0,Other teams
+139,1962,Group stage,Argentina,Bulgaria,1,0,Win,1,0,0,0,Other teams
+139,1962,Group stage,Bulgaria,Argentina,0,1,Loss,0,0,0,0,Other teams
+140,1962,Group stage,Chile,Switzerland,3,1,Win,1,0,0,1,Host
+140,1962,Group stage,Switzerland,Chile,1,3,Loss,0,0,0,0,Other teams
+141,1962,Group stage,Russia,Yugoslavia,2,0,Win,1,0,0,0,Other teams
+141,1962,Group stage,Yugoslavia,Russia,0,2,Loss,0,0,0,0,Other teams
+142,1962,Group stage,Czechoslovakia,Spain,1,0,Win,1,0,0,0,Other teams
+142,1962,Group stage,Spain,Czechoslovakia,0,1,Loss,0,0,0,0,Other teams
+143,1962,Group stage,Hungary,England,2,1,Win,1,0,0,0,Other teams
+143,1962,Group stage,England,Hungary,1,2,Loss,0,0,0,0,Other teams
+144,1962,Group stage,Germany,Italy,0,0,Draw,0,0,0,0,Other teams
+144,1962,Group stage,Italy,Germany,0,0,Draw,0,0,0,0,Other teams
+145,1962,Group stage,Yugoslavia,Uruguay,3,1,Win,1,0,0,0,Other teams
+145,1962,Group stage,Uruguay,Yugoslavia,1,3,Loss,0,0,0,0,Other teams
+146,1962,Group stage,Brazil,Czechoslovakia,0,0,Draw,0,0,0,0,Other teams
+146,1962,Group stage,Czechoslovakia,Brazil,0,0,Draw,0,0,0,0,Other teams
+147,1962,Group stage,England,Argentina,3,1,Win,1,0,0,0,Other teams
+147,1962,Group stage,Argentina,England,1,3,Loss,0,0,0,0,Other teams
+148,1962,Group stage,Chile,Italy,2,0,Win,1,0,0,1,Host
+148,1962,Group stage,Italy,Chile,0,2,Loss,0,0,0,0,Other teams
+149,1962,Group stage,Russia,Colombia,4,4,Draw,0,0,0,0,Other teams
+149,1962,Group stage,Colombia,Russia,4,4,Draw,0,0,0,0,Other teams
+150,1962,Group stage,Spain,Mexico,1,0,Win,1,0,0,0,Other teams
+150,1962,Group stage,Mexico,Spain,0,1,Loss,0,0,0,0,Other teams
+151,1962,Group stage,Hungary,Bulgaria,6,1,Win,1,0,0,0,Other teams
+151,1962,Group stage,Bulgaria,Hungary,1,6,Loss,0,0,0,0,Other teams
+152,1962,Group stage,Germany,Switzerland,2,1,Win,1,0,0,0,Other teams
+152,1962,Group stage,Switzerland,Germany,1,2,Loss,0,0,0,0,Other teams
+153,1962,Group stage,Russia,Uruguay,2,1,Win,1,0,0,0,Other teams
+153,1962,Group stage,Uruguay,Russia,1,2,Loss,0,0,0,0,Other teams
+154,1962,Group stage,Brazil,Spain,2,1,Win,1,0,0,0,Other teams
+154,1962,Group stage,Spain,Brazil,1,2,Loss,0,0,0,0,Other teams
+155,1962,Group stage,Hungary,Argentina,0,0,Draw,0,0,0,0,Other teams
+155,1962,Group stage,Argentina,Hungary,0,0,Draw,0,0,0,0,Other teams
+156,1962,Group stage,Chile,Germany,0,2,Loss,0,0,0,1,Host
+156,1962,Group stage,Germany,Chile,2,0,Win,1,0,0,0,Other teams
+157,1962,Group stage,Yugoslavia,Colombia,5,0,Win,1,0,0,0,Other teams
+157,1962,Group stage,Colombia,Yugoslavia,0,5,Loss,0,0,0,0,Other teams
+158,1962,Group stage,Mexico,Czechoslovakia,3,1,Win,1,0,0,0,Other teams
+158,1962,Group stage,Czechoslovakia,Mexico,1,3,Loss,0,0,0,0,Other teams
+159,1962,Group stage,England,Bulgaria,0,0,Draw,0,0,0,0,Other teams
+159,1962,Group stage,Bulgaria,England,0,0,Draw,0,0,0,0,Other teams
+160,1962,Group stage,Italy,Switzerland,3,0,Win,1,0,0,0,Other teams
+160,1962,Group stage,Switzerland,Italy,0,3,Loss,0,0,0,0,Other teams
+161,1962,Quarter-finals,Chile,Russia,2,1,Win,1,0,0,1,Host
+161,1962,Quarter-finals,Russia,Chile,1,2,Loss,0,0,0,0,Other teams
+162,1962,Quarter-finals,Brazil,England,3,1,Win,1,0,0,0,Other teams
+162,1962,Quarter-finals,England,Brazil,1,3,Loss,0,0,0,0,Other teams
+163,1962,Quarter-finals,Czechoslovakia,Hungary,1,0,Win,1,0,0,0,Other teams
+163,1962,Quarter-finals,Hungary,Czechoslovakia,0,1,Loss,0,0,0,0,Other teams
+164,1962,Quarter-finals,Yugoslavia,Germany,1,0,Win,1,0,0,0,Other teams
+164,1962,Quarter-finals,Germany,Yugoslavia,0,1,Loss,0,0,0,0,Other teams
+165,1962,Semi-finals,Czechoslovakia,Yugoslavia,3,1,Win,1,0,0,0,Other teams
+165,1962,Semi-finals,Yugoslavia,Czechoslovakia,1,3,Loss,0,0,0,0,Other teams
+166,1962,Semi-finals,Chile,Brazil,2,4,Loss,0,0,0,1,Host
+166,1962,Semi-finals,Brazil,Chile,4,2,Win,1,0,0,0,Other teams
+167,1962,Third place,Chile,Yugoslavia,1,0,Win,1,0,0,1,Host
+167,1962,Third place,Yugoslavia,Chile,0,1,Loss,0,0,0,0,Other teams
+168,1962,Final,Brazil,Czechoslovakia,3,1,Win,1,0,0,0,Other teams
+168,1962,Final,Czechoslovakia,Brazil,1,3,Loss,0,0,0,0,Other teams
+169,1966,Group stage,England,Uruguay,0,0,Draw,0,0,0,1,Host
+169,1966,Group stage,Uruguay,England,0,0,Draw,0,0,0,0,Other teams
+170,1966,Group stage,Germany,Switzerland,5,0,Win,1,0,0,0,Other teams
+170,1966,Group stage,Switzerland,Germany,0,5,Loss,0,0,0,0,Other teams
+171,1966,Group stage,Brazil,Bulgaria,2,0,Win,1,0,0,0,Other teams
+171,1966,Group stage,Bulgaria,Brazil,0,2,Loss,0,0,0,0,Other teams
+172,1966,Group stage,Russia,North Korea,3,0,Win,1,0,0,0,Other teams
+172,1966,Group stage,North Korea,Russia,0,3,Loss,0,0,0,0,Other teams
+173,1966,Group stage,France,Mexico,1,1,Draw,0,0,0,0,Other teams
+173,1966,Group stage,Mexico,France,1,1,Draw,0,0,0,0,Other teams
+174,1966,Group stage,Portugal,Hungary,3,1,Win,1,0,0,0,Other teams
+174,1966,Group stage,Hungary,Portugal,1,3,Loss,0,0,0,0,Other teams
+175,1966,Group stage,Argentina,Spain,2,1,Win,1,0,0,0,Other teams
+175,1966,Group stage,Spain,Argentina,1,2,Loss,0,0,0,0,Other teams
+176,1966,Group stage,Italy,Chile,2,0,Win,1,0,0,0,Other teams
+176,1966,Group stage,Chile,Italy,0,2,Loss,0,0,0,0,Other teams
+177,1966,Group stage,Uruguay,France,2,1,Win,1,0,0,0,Other teams
+177,1966,Group stage,France,Uruguay,1,2,Loss,0,0,0,0,Other teams
+178,1966,Group stage,Spain,Switzerland,2,1,Win,1,0,0,0,Other teams
+178,1966,Group stage,Switzerland,Spain,1,2,Loss,0,0,0,0,Other teams
+179,1966,Group stage,Hungary,Brazil,3,1,Win,1,0,0,0,Other teams
+179,1966,Group stage,Brazil,Hungary,1,3,Loss,0,0,0,0,Other teams
+180,1966,Group stage,North Korea,Chile,1,1,Draw,0,0,0,0,Other teams
+180,1966,Group stage,Chile,North Korea,1,1,Draw,0,0,0,0,Other teams
+181,1966,Group stage,Portugal,Bulgaria,3,0,Win,1,0,0,0,Other teams
+181,1966,Group stage,Bulgaria,Portugal,0,3,Loss,0,0,0,0,Other teams
+182,1966,Group stage,Germany,Argentina,0,0,Draw,0,0,0,0,Other teams
+182,1966,Group stage,Argentina,Germany,0,0,Draw,0,0,0,0,Other teams
+183,1966,Group stage,Russia,Italy,1,0,Win,1,0,0,0,Other teams
+183,1966,Group stage,Italy,Russia,0,1,Loss,0,0,0,0,Other teams
+184,1966,Group stage,England,Mexico,2,0,Win,1,0,0,1,Host
+184,1966,Group stage,Mexico,England,0,2,Loss,0,0,0,0,Other teams
+185,1966,Group stage,Uruguay,Mexico,0,0,Draw,0,0,0,0,Other teams
+185,1966,Group stage,Mexico,Uruguay,0,0,Draw,0,0,0,0,Other teams
+186,1966,Group stage,Argentina,Switzerland,2,0,Win,1,0,0,0,Other teams
+186,1966,Group stage,Switzerland,Argentina,0,2,Loss,0,0,0,0,Other teams
+187,1966,Group stage,Portugal,Brazil,3,1,Win,1,0,0,0,Other teams
+187,1966,Group stage,Brazil,Portugal,1,3,Loss,0,0,0,0,Other teams
+188,1966,Group stage,North Korea,Italy,1,0,Win,1,0,0,0,Other teams
+188,1966,Group stage,Italy,North Korea,0,1,Loss,0,0,0,0,Other teams
+189,1966,Group stage,England,France,2,0,Win,1,0,0,1,Host
+189,1966,Group stage,France,England,0,2,Loss,0,0,0,0,Other teams
+190,1966,Group stage,Hungary,Bulgaria,3,1,Win,1,0,0,0,Other teams
+190,1966,Group stage,Bulgaria,Hungary,1,3,Loss,0,0,0,0,Other teams
+191,1966,Group stage,Germany,Spain,2,1,Win,1,0,0,0,Other teams
+191,1966,Group stage,Spain,Germany,1,2,Loss,0,0,0,0,Other teams
+192,1966,Group stage,Russia,Chile,2,1,Win,1,0,0,0,Other teams
+192,1966,Group stage,Chile,Russia,1,2,Loss,0,0,0,0,Other teams
+193,1966,Quarter-finals,England,Argentina,1,0,Win,1,0,0,1,Host
+193,1966,Quarter-finals,Argentina,England,0,1,Loss,0,0,0,0,Other teams
+194,1966,Quarter-finals,Germany,Uruguay,4,0,Win,1,0,0,0,Other teams
+194,1966,Quarter-finals,Uruguay,Germany,0,4,Loss,0,0,0,0,Other teams
+195,1966,Quarter-finals,Russia,Hungary,2,1,Win,1,0,0,0,Other teams
+195,1966,Quarter-finals,Hungary,Russia,1,2,Loss,0,0,0,0,Other teams
+196,1966,Quarter-finals,Portugal,North Korea,5,3,Win,1,0,0,0,Other teams
+196,1966,Quarter-finals,North Korea,Portugal,3,5,Loss,0,0,0,0,Other teams
+197,1966,Semi-finals,Germany,Russia,2,1,Win,1,0,0,0,Other teams
+197,1966,Semi-finals,Russia,Germany,1,2,Loss,0,0,0,0,Other teams
+198,1966,Semi-finals,England,Portugal,2,1,Win,1,0,0,1,Host
+198,1966,Semi-finals,Portugal,England,1,2,Loss,0,0,0,0,Other teams
+199,1966,Third place,Portugal,Russia,2,1,Win,1,0,0,0,Other teams
+199,1966,Third place,Russia,Portugal,1,2,Loss,0,0,0,0,Other teams
+200,1966,Final,England,Germany,4,2,Win,1,0,0,1,Host
+200,1966,Final,Germany,England,2,4,Loss,0,0,0,0,Other teams
+201,1970,Group stage,Mexico,Russia,0,0,Draw,0,0,0,1,Host
+201,1970,Group stage,Russia,Mexico,0,0,Draw,0,0,0,0,Other teams
+202,1970,Group stage,Uruguay,Israel,2,0,Win,1,0,0,0,Other teams
+202,1970,Group stage,Israel,Uruguay,0,2,Loss,0,0,0,0,Other teams
+203,1970,Group stage,Peru,Bulgaria,3,2,Win,1,0,0,0,Other teams
+203,1970,Group stage,Bulgaria,Peru,2,3,Loss,0,0,0,0,Other teams
+204,1970,Group stage,England,Romania,1,0,Win,1,0,0,0,Other teams
+204,1970,Group stage,Romania,England,0,1,Loss,0,0,0,0,Other teams
+205,1970,Group stage,Italy,Sweden,1,0,Win,1,0,0,0,Other teams
+205,1970,Group stage,Sweden,Italy,0,1,Loss,0,0,0,0,Other teams
+206,1970,Group stage,Germany,Morocco,2,1,Win,1,0,0,0,Other teams
+206,1970,Group stage,Morocco,Germany,1,2,Loss,0,0,0,0,Other teams
+207,1970,Group stage,Brazil,Czechoslovakia,4,1,Win,1,0,0,0,Other teams
+207,1970,Group stage,Czechoslovakia,Brazil,1,4,Loss,0,0,0,0,Other teams
+208,1970,Group stage,Belgium,El Salvador,3,0,Win,1,0,0,0,Other teams
+208,1970,Group stage,El Salvador,Belgium,0,3,Loss,0,0,0,0,Other teams
+209,1970,Group stage,Uruguay,Italy,0,0,Draw,0,0,0,0,Other teams
+209,1970,Group stage,Italy,Uruguay,0,0,Draw,0,0,0,0,Other teams
+210,1970,Group stage,Peru,Morocco,3,0,Win,1,0,0,0,Other teams
+210,1970,Group stage,Morocco,Peru,0,3,Loss,0,0,0,0,Other teams
+211,1970,Group stage,Romania,Czechoslovakia,2,1,Win,1,0,0,0,Other teams
+211,1970,Group stage,Czechoslovakia,Romania,1,2,Loss,0,0,0,0,Other teams
+212,1970,Group stage,Russia,Belgium,4,1,Win,1,0,0,0,Other teams
+212,1970,Group stage,Belgium,Russia,1,4,Loss,0,0,0,0,Other teams
+213,1970,Group stage,Sweden,Israel,1,1,Draw,0,0,0,0,Other teams
+213,1970,Group stage,Israel,Sweden,1,1,Draw,0,0,0,0,Other teams
+214,1970,Group stage,Germany,Bulgaria,5,2,Win,1,0,0,0,Other teams
+214,1970,Group stage,Bulgaria,Germany,2,5,Loss,0,0,0,0,Other teams
+215,1970,Group stage,Brazil,England,1,0,Win,1,0,0,0,Other teams
+215,1970,Group stage,England,Brazil,0,1,Loss,0,0,0,0,Other teams
+216,1970,Group stage,Mexico,El Salvador,4,0,Win,1,0,0,1,Host
+216,1970,Group stage,El Salvador,Mexico,0,4,Loss,0,0,0,0,Other teams
+217,1970,Group stage,Sweden,Uruguay,1,0,Win,1,0,0,0,Other teams
+217,1970,Group stage,Uruguay,Sweden,0,1,Loss,0,0,0,0,Other teams
+218,1970,Group stage,Germany,Peru,3,1,Win,1,0,0,0,Other teams
+218,1970,Group stage,Peru,Germany,1,3,Loss,0,0,0,0,Other teams
+219,1970,Group stage,Brazil,Romania,3,2,Win,1,0,0,0,Other teams
+219,1970,Group stage,Romania,Brazil,2,3,Loss,0,0,0,0,Other teams
+220,1970,Group stage,Russia,El Salvador,2,0,Win,1,0,0,0,Other teams
+220,1970,Group stage,El Salvador,Russia,0,2,Loss,0,0,0,0,Other teams
+221,1970,Group stage,Italy,Israel,0,0,Draw,0,0,0,0,Other teams
+221,1970,Group stage,Israel,Italy,0,0,Draw,0,0,0,0,Other teams
+222,1970,Group stage,Bulgaria,Morocco,1,1,Draw,0,0,0,0,Other teams
+222,1970,Group stage,Morocco,Bulgaria,1,1,Draw,0,0,0,0,Other teams
+223,1970,Group stage,England,Czechoslovakia,1,0,Win,1,0,0,0,Other teams
+223,1970,Group stage,Czechoslovakia,England,0,1,Loss,0,0,0,0,Other teams
+224,1970,Group stage,Mexico,Belgium,1,0,Win,1,0,0,1,Host
+224,1970,Group stage,Belgium,Mexico,0,1,Loss,0,0,0,0,Other teams
+225,1970,Quarter-finals,Mexico,Italy,1,4,Loss,0,0,0,1,Host
+225,1970,Quarter-finals,Italy,Mexico,4,1,Win,1,0,0,0,Other teams
+226,1970,Quarter-finals,Germany,England,3,2,Win,1,0,0,0,Other teams
+226,1970,Quarter-finals,England,Germany,2,3,Loss,0,0,0,0,Other teams
+227,1970,Quarter-finals,Brazil,Peru,4,2,Win,1,0,0,0,Other teams
+227,1970,Quarter-finals,Peru,Brazil,2,4,Loss,0,0,0,0,Other teams
+228,1970,Quarter-finals,Uruguay,Russia,1,0,Win,1,0,0,0,Other teams
+228,1970,Quarter-finals,Russia,Uruguay,0,1,Loss,0,0,0,0,Other teams
+229,1970,Semi-finals,Brazil,Uruguay,3,1,Win,1,0,0,0,Other teams
+229,1970,Semi-finals,Uruguay,Brazil,1,3,Loss,0,0,0,0,Other teams
+230,1970,Semi-finals,Italy,Germany,4,3,Win,1,0,0,0,Other teams
+230,1970,Semi-finals,Germany,Italy,3,4,Loss,0,0,0,0,Other teams
+231,1970,Third place,Germany,Uruguay,1,0,Win,1,0,0,0,Other teams
+231,1970,Third place,Uruguay,Germany,0,1,Loss,0,0,0,0,Other teams
+232,1970,Final,Brazil,Italy,4,1,Win,1,0,0,0,Other teams
+232,1970,Final,Italy,Brazil,1,4,Loss,0,0,0,0,Other teams
+233,1974,First group stage,Brazil,Yugoslavia,0,0,Draw,0,0,0,0,Other teams
+233,1974,First group stage,Yugoslavia,Brazil,0,0,Draw,0,0,0,0,Other teams
+234,1974,First group stage,Germany,Chile,1,0,Win,1,0,0,1,Host
+234,1974,First group stage,Chile,Germany,0,1,Loss,0,0,0,0,Other teams
+235,1974,First group stage,East Germany,Australia,2,0,Win,1,0,0,0,Other teams
+235,1974,First group stage,Australia,East Germany,0,2,Loss,0,0,0,0,Other teams
+236,1974,First group stage,DR Congo,Scotland,0,2,Loss,0,0,0,0,Other teams
+236,1974,First group stage,Scotland,DR Congo,2,0,Win,1,0,0,0,Other teams
+237,1974,First group stage,Uruguay,Netherlands,0,2,Loss,0,0,0,0,Other teams
+237,1974,First group stage,Netherlands,Uruguay,2,0,Win,1,0,0,0,Other teams
+238,1974,First group stage,Sweden,Bulgaria,0,0,Draw,0,0,0,0,Other teams
+238,1974,First group stage,Bulgaria,Sweden,0,0,Draw,0,0,0,0,Other teams
+239,1974,First group stage,Italy,Haiti,3,1,Win,1,0,0,0,Other teams
+239,1974,First group stage,Haiti,Italy,1,3,Loss,0,0,0,0,Other teams
+240,1974,First group stage,Poland,Argentina,3,2,Win,1,0,0,0,Other teams
+240,1974,First group stage,Argentina,Poland,2,3,Loss,0,0,0,0,Other teams
+241,1974,First group stage,Germany,Australia,3,0,Win,1,0,0,1,Host
+241,1974,First group stage,Australia,Germany,0,3,Loss,0,0,0,0,Other teams
+242,1974,First group stage,Scotland,Brazil,0,0,Draw,0,0,0,0,Other teams
+242,1974,First group stage,Brazil,Scotland,0,0,Draw,0,0,0,0,Other teams
+243,1974,First group stage,Chile,East Germany,1,1,Draw,0,0,0,0,Other teams
+243,1974,First group stage,East Germany,Chile,1,1,Draw,0,0,0,0,Other teams
+244,1974,First group stage,Yugoslavia,DR Congo,9,0,Win,1,0,0,0,Other teams
+244,1974,First group stage,DR Congo,Yugoslavia,0,9,Loss,0,0,0,0,Other teams
+245,1974,First group stage,Netherlands,Sweden,0,0,Draw,0,0,0,0,Other teams
+245,1974,First group stage,Sweden,Netherlands,0,0,Draw,0,0,0,0,Other teams
+246,1974,First group stage,Bulgaria,Uruguay,1,1,Draw,0,0,0,0,Other teams
+246,1974,First group stage,Uruguay,Bulgaria,1,1,Draw,0,0,0,0,Other teams
+247,1974,First group stage,Haiti,Poland,0,7,Loss,0,0,0,0,Other teams
+247,1974,First group stage,Poland,Haiti,7,0,Win,1,0,0,0,Other teams
+248,1974,First group stage,Argentina,Italy,1,1,Draw,0,0,0,0,Other teams
+248,1974,First group stage,Italy,Argentina,1,1,Draw,0,0,0,0,Other teams
+249,1974,First group stage,Scotland,Yugoslavia,1,1,Draw,0,0,0,0,Other teams
+249,1974,First group stage,Yugoslavia,Scotland,1,1,Draw,0,0,0,0,Other teams
+250,1974,First group stage,Australia,Chile,0,0,Draw,0,0,0,0,Other teams
+250,1974,First group stage,Chile,Australia,0,0,Draw,0,0,0,0,Other teams
+251,1974,First group stage,DR Congo,Brazil,0,3,Loss,0,0,0,0,Other teams
+251,1974,First group stage,Brazil,DR Congo,3,0,Win,1,0,0,0,Other teams
+252,1974,First group stage,Germany,East Germany,0,1,Loss,0,0,0,1,Host
+252,1974,First group stage,East Germany,Germany,1,0,Win,1,0,0,0,Other teams
+253,1974,First group stage,Bulgaria,Netherlands,1,4,Loss,0,0,0,0,Other teams
+253,1974,First group stage,Netherlands,Bulgaria,4,1,Win,1,0,0,0,Other teams
+254,1974,First group stage,Argentina,Haiti,4,1,Win,1,0,0,0,Other teams
+254,1974,First group stage,Haiti,Argentina,1,4,Loss,0,0,0,0,Other teams
+255,1974,First group stage,Sweden,Uruguay,3,0,Win,1,0,0,0,Other teams
+255,1974,First group stage,Uruguay,Sweden,0,3,Loss,0,0,0,0,Other teams
+256,1974,First group stage,Poland,Italy,2,1,Win,1,0,0,0,Other teams
+256,1974,First group stage,Italy,Poland,1,2,Loss,0,0,0,0,Other teams
+257,1974,Second group stage,Germany,Yugoslavia,2,0,Win,1,0,0,1,Host
+257,1974,Second group stage,Yugoslavia,Germany,0,2,Loss,0,0,0,0,Other teams
+258,1974,Second group stage,Brazil,East Germany,1,0,Win,1,0,0,0,Other teams
+258,1974,Second group stage,East Germany,Brazil,0,1,Loss,0,0,0,0,Other teams
+259,1974,Second group stage,Netherlands,Argentina,4,0,Win,1,0,0,0,Other teams
+259,1974,Second group stage,Argentina,Netherlands,0,4,Loss,0,0,0,0,Other teams
+260,1974,Second group stage,Sweden,Poland,0,1,Loss,0,0,0,0,Other teams
+260,1974,Second group stage,Poland,Sweden,1,0,Win,1,0,0,0,Other teams
+261,1974,Second group stage,Argentina,Brazil,1,2,Loss,0,0,0,0,Other teams
+261,1974,Second group stage,Brazil,Argentina,2,1,Win,1,0,0,0,Other teams
+262,1974,Second group stage,Poland,Yugoslavia,2,1,Win,1,0,0,0,Other teams
+262,1974,Second group stage,Yugoslavia,Poland,1,2,Loss,0,0,0,0,Other teams
+263,1974,Second group stage,East Germany,Netherlands,0,2,Loss,0,0,0,0,Other teams
+263,1974,Second group stage,Netherlands,East Germany,2,0,Win,1,0,0,0,Other teams
+264,1974,Second group stage,Germany,Sweden,4,2,Win,1,0,0,1,Host
+264,1974,Second group stage,Sweden,Germany,2,4,Loss,0,0,0,0,Other teams
+265,1974,Second group stage,Germany,Poland,1,0,Win,1,0,0,1,Host
+265,1974,Second group stage,Poland,Germany,0,1,Loss,0,0,0,0,Other teams
+266,1974,Second group stage,Netherlands,Brazil,2,0,Win,1,0,0,0,Other teams
+266,1974,Second group stage,Brazil,Netherlands,0,2,Loss,0,0,0,0,Other teams
+267,1974,Second group stage,Argentina,East Germany,1,1,Draw,0,0,0,0,Other teams
+267,1974,Second group stage,East Germany,Argentina,1,1,Draw,0,0,0,0,Other teams
+268,1974,Second group stage,Sweden,Yugoslavia,2,1,Win,1,0,0,0,Other teams
+268,1974,Second group stage,Yugoslavia,Sweden,1,2,Loss,0,0,0,0,Other teams
+269,1974,Third place,Brazil,Poland,0,1,Loss,0,0,0,0,Other teams
+269,1974,Third place,Poland,Brazil,1,0,Win,1,0,0,0,Other teams
+270,1974,Final,Germany,Netherlands,2,1,Win,1,0,0,1,Host
+270,1974,Final,Netherlands,Germany,1,2,Loss,0,0,0,0,Other teams
+271,1978,First group stage,Germany,Poland,0,0,Draw,0,0,0,0,Other teams
+271,1978,First group stage,Poland,Germany,0,0,Draw,0,0,0,0,Other teams
+272,1978,First group stage,Italy,France,2,1,Win,1,0,0,0,Other teams
+272,1978,First group stage,France,Italy,1,2,Loss,0,0,0,0,Other teams
+273,1978,First group stage,Tunisia,Mexico,3,1,Win,1,0,0,0,Other teams
+273,1978,First group stage,Mexico,Tunisia,1,3,Loss,0,0,0,0,Other teams
+274,1978,First group stage,Argentina,Hungary,2,1,Win,1,0,0,1,Host
+274,1978,First group stage,Hungary,Argentina,1,2,Loss,0,0,0,0,Other teams
+275,1978,First group stage,Sweden,Brazil,1,1,Draw,0,0,0,0,Other teams
+275,1978,First group stage,Brazil,Sweden,1,1,Draw,0,0,0,0,Other teams
+276,1978,First group stage,Austria,Spain,2,1,Win,1,0,0,0,Other teams
+276,1978,First group stage,Spain,Austria,1,2,Loss,0,0,0,0,Other teams
+277,1978,First group stage,Peru,Scotland,3,1,Win,1,0,0,0,Other teams
+277,1978,First group stage,Scotland,Peru,1,3,Loss,0,0,0,0,Other teams
+278,1978,First group stage,Netherlands,Iran,3,0,Win,1,0,0,0,Other teams
+278,1978,First group stage,Iran,Netherlands,0,3,Loss,0,0,0,0,Other teams
+279,1978,First group stage,Italy,Hungary,3,1,Win,1,0,0,0,Other teams
+279,1978,First group stage,Hungary,Italy,1,3,Loss,0,0,0,0,Other teams
+280,1978,First group stage,Poland,Tunisia,1,0,Win,1,0,0,0,Other teams
+280,1978,First group stage,Tunisia,Poland,0,1,Loss,0,0,0,0,Other teams
+281,1978,First group stage,Germany,Mexico,6,0,Win,1,0,0,0,Other teams
+281,1978,First group stage,Mexico,Germany,0,6,Loss,0,0,0,0,Other teams
+282,1978,First group stage,Argentina,France,2,1,Win,1,0,0,1,Host
+282,1978,First group stage,France,Argentina,1,2,Loss,0,0,0,0,Other teams
+283,1978,First group stage,Brazil,Spain,0,0,Draw,0,0,0,0,Other teams
+283,1978,First group stage,Spain,Brazil,0,0,Draw,0,0,0,0,Other teams
+284,1978,First group stage,Austria,Sweden,1,0,Win,1,0,0,0,Other teams
+284,1978,First group stage,Sweden,Austria,0,1,Loss,0,0,0,0,Other teams
+285,1978,First group stage,Scotland,Iran,1,1,Draw,0,0,0,0,Other teams
+285,1978,First group stage,Iran,Scotland,1,1,Draw,0,0,0,0,Other teams
+286,1978,First group stage,Netherlands,Peru,0,0,Draw,0,0,0,0,Other teams
+286,1978,First group stage,Peru,Netherlands,0,0,Draw,0,0,0,0,Other teams
+287,1978,First group stage,France,Hungary,3,1,Win,1,0,0,0,Other teams
+287,1978,First group stage,Hungary,France,1,3,Loss,0,0,0,0,Other teams
+288,1978,First group stage,Poland,Mexico,3,1,Win,1,0,0,0,Other teams
+288,1978,First group stage,Mexico,Poland,1,3,Loss,0,0,0,0,Other teams
+289,1978,First group stage,Germany,Tunisia,0,0,Draw,0,0,0,0,Other teams
+289,1978,First group stage,Tunisia,Germany,0,0,Draw,0,0,0,0,Other teams
+290,1978,First group stage,Argentina,Italy,0,1,Loss,0,0,0,1,Host
+290,1978,First group stage,Italy,Argentina,1,0,Win,1,0,0,0,Other teams
+291,1978,First group stage,Brazil,Austria,1,0,Win,1,0,0,0,Other teams
+291,1978,First group stage,Austria,Brazil,0,1,Loss,0,0,0,0,Other teams
+292,1978,First group stage,Spain,Sweden,1,0,Win,1,0,0,0,Other teams
+292,1978,First group stage,Sweden,Spain,0,1,Loss,0,0,0,0,Other teams
+293,1978,First group stage,Peru,Iran,4,1,Win,1,0,0,0,Other teams
+293,1978,First group stage,Iran,Peru,1,4,Loss,0,0,0,0,Other teams
+294,1978,First group stage,Scotland,Netherlands,3,2,Win,1,0,0,0,Other teams
+294,1978,First group stage,Netherlands,Scotland,2,3,Loss,0,0,0,0,Other teams
+295,1978,Second group stage,Germany,Italy,0,0,Draw,0,0,0,0,Other teams
+295,1978,Second group stage,Italy,Germany,0,0,Draw,0,0,0,0,Other teams
+296,1978,Second group stage,Netherlands,Austria,5,1,Win,1,0,0,0,Other teams
+296,1978,Second group stage,Austria,Netherlands,1,5,Loss,0,0,0,0,Other teams
+297,1978,Second group stage,Brazil,Peru,3,0,Win,1,0,0,0,Other teams
+297,1978,Second group stage,Peru,Brazil,0,3,Loss,0,0,0,0,Other teams
+298,1978,Second group stage,Argentina,Poland,2,0,Win,1,0,0,1,Host
+298,1978,Second group stage,Poland,Argentina,0,2,Loss,0,0,0,0,Other teams
+299,1978,Second group stage,Poland,Peru,1,0,Win,1,0,0,0,Other teams
+299,1978,Second group stage,Peru,Poland,0,1,Loss,0,0,0,0,Other teams
+300,1978,Second group stage,Italy,Austria,1,0,Win,1,0,0,0,Other teams
+300,1978,Second group stage,Austria,Italy,0,1,Loss,0,0,0,0,Other teams
+301,1978,Second group stage,Germany,Netherlands,2,2,Draw,0,0,0,0,Other teams
+301,1978,Second group stage,Netherlands,Germany,2,2,Draw,0,0,0,0,Other teams
+302,1978,Second group stage,Argentina,Brazil,0,0,Draw,0,0,0,1,Host
+302,1978,Second group stage,Brazil,Argentina,0,0,Draw,0,0,0,0,Other teams
+303,1978,Second group stage,Netherlands,Italy,2,1,Win,1,0,0,0,Other teams
+303,1978,Second group stage,Italy,Netherlands,1,2,Loss,0,0,0,0,Other teams
+304,1978,Second group stage,Austria,Germany,3,2,Win,1,0,0,0,Other teams
+304,1978,Second group stage,Germany,Austria,2,3,Loss,0,0,0,0,Other teams
+305,1978,Second group stage,Brazil,Poland,3,1,Win,1,0,0,0,Other teams
+305,1978,Second group stage,Poland,Brazil,1,3,Loss,0,0,0,0,Other teams
+306,1978,Second group stage,Argentina,Peru,6,0,Win,1,0,0,1,Host
+306,1978,Second group stage,Peru,Argentina,0,6,Loss,0,0,0,0,Other teams
+307,1978,Third place,Brazil,Italy,2,1,Win,1,0,0,0,Other teams
+307,1978,Third place,Italy,Brazil,1,2,Loss,0,0,0,0,Other teams
+308,1978,Final,Argentina,Netherlands,3,1,Win,1,0,0,1,Host
+308,1978,Final,Netherlands,Argentina,1,3,Loss,0,0,0,0,Other teams
+309,1982,First group stage,Argentina,Belgium,0,1,Loss,0,0,0,0,Other teams
+309,1982,First group stage,Belgium,Argentina,1,0,Win,1,0,0,0,Other teams
+310,1982,First group stage,Italy,Poland,0,0,Draw,0,0,0,0,Other teams
+310,1982,First group stage,Poland,Italy,0,0,Draw,0,0,0,0,Other teams
+311,1982,First group stage,Brazil,Russia,2,1,Win,1,0,0,0,Other teams
+311,1982,First group stage,Russia,Brazil,1,2,Loss,0,0,0,0,Other teams
+312,1982,First group stage,Peru,Cameroon,0,0,Draw,0,0,0,0,Other teams
+312,1982,First group stage,Cameroon,Peru,0,0,Draw,0,0,0,0,Other teams
+313,1982,First group stage,Hungary,El Salvador,10,1,Win,1,0,0,0,Other teams
+313,1982,First group stage,El Salvador,Hungary,1,10,Loss,0,0,0,0,Other teams
+314,1982,First group stage,Scotland,New Zealand,5,2,Win,1,0,0,0,Other teams
+314,1982,First group stage,New Zealand,Scotland,2,5,Loss,0,0,0,0,Other teams
+315,1982,First group stage,Germany,Algeria,1,2,Loss,0,0,0,0,Other teams
+315,1982,First group stage,Algeria,Germany,2,1,Win,1,0,0,0,Other teams
+316,1982,First group stage,England,France,3,1,Win,1,0,0,0,Other teams
+316,1982,First group stage,France,England,1,3,Loss,0,0,0,0,Other teams
+317,1982,First group stage,Spain,Honduras,1,1,Draw,0,0,0,1,Host
+317,1982,First group stage,Honduras,Spain,1,1,Draw,0,0,0,0,Other teams
+318,1982,First group stage,Chile,Austria,0,1,Loss,0,0,0,0,Other teams
+318,1982,First group stage,Austria,Chile,1,0,Win,1,0,0,0,Other teams
+319,1982,First group stage,Czechoslovakia,Kuwait,1,1,Draw,0,0,0,0,Other teams
+319,1982,First group stage,Kuwait,Czechoslovakia,1,1,Draw,0,0,0,0,Other teams
+320,1982,First group stage,Yugoslavia,Northern Ireland,0,0,Draw,0,0,0,0,Other teams
+320,1982,First group stage,Northern Ireland,Yugoslavia,0,0,Draw,0,0,0,0,Other teams
+321,1982,First group stage,Italy,Peru,1,1,Draw,0,0,0,0,Other teams
+321,1982,First group stage,Peru,Italy,1,1,Draw,0,0,0,0,Other teams
+322,1982,First group stage,Argentina,Hungary,4,1,Win,1,0,0,0,Other teams
+322,1982,First group stage,Hungary,Argentina,1,4,Loss,0,0,0,0,Other teams
+323,1982,First group stage,Brazil,Scotland,4,1,Win,1,0,0,0,Other teams
+323,1982,First group stage,Scotland,Brazil,1,4,Loss,0,0,0,0,Other teams
+324,1982,First group stage,Poland,Cameroon,0,0,Draw,0,0,0,0,Other teams
+324,1982,First group stage,Cameroon,Poland,0,0,Draw,0,0,0,0,Other teams
+325,1982,First group stage,Belgium,El Salvador,1,0,Win,1,0,0,0,Other teams
+325,1982,First group stage,El Salvador,Belgium,0,1,Loss,0,0,0,0,Other teams
+326,1982,First group stage,Russia,New Zealand,3,0,Win,1,0,0,0,Other teams
+326,1982,First group stage,New Zealand,Russia,0,3,Loss,0,0,0,0,Other teams
+327,1982,First group stage,Germany,Chile,4,1,Win,1,0,0,0,Other teams
+327,1982,First group stage,Chile,Germany,1,4,Loss,0,0,0,0,Other teams
+328,1982,First group stage,England,Czechoslovakia,2,0,Win,1,0,0,0,Other teams
+328,1982,First group stage,Czechoslovakia,England,0,2,Loss,0,0,0,0,Other teams
+329,1982,First group stage,Spain,Yugoslavia,2,1,Win,1,0,0,1,Host
+329,1982,First group stage,Yugoslavia,Spain,1,2,Loss,0,0,0,0,Other teams
+330,1982,First group stage,Algeria,Austria,0,2,Loss,0,0,0,0,Other teams
+330,1982,First group stage,Austria,Algeria,2,0,Win,1,0,0,0,Other teams
+331,1982,First group stage,France,Kuwait,4,1,Win,1,0,0,0,Other teams
+331,1982,First group stage,Kuwait,France,1,4,Loss,0,0,0,0,Other teams
+332,1982,First group stage,Honduras,Northern Ireland,1,1,Draw,0,0,0,0,Other teams
+332,1982,First group stage,Northern Ireland,Honduras,1,1,Draw,0,0,0,0,Other teams
+333,1982,First group stage,Poland,Peru,5,1,Win,1,0,0,0,Other teams
+333,1982,First group stage,Peru,Poland,1,5,Loss,0,0,0,0,Other teams
+334,1982,First group stage,Belgium,Hungary,1,1,Draw,0,0,0,0,Other teams
+334,1982,First group stage,Hungary,Belgium,1,1,Draw,0,0,0,0,Other teams
+335,1982,First group stage,Russia,Scotland,2,2,Draw,0,0,0,0,Other teams
+335,1982,First group stage,Scotland,Russia,2,2,Draw,0,0,0,0,Other teams
+336,1982,First group stage,Italy,Cameroon,1,1,Draw,0,0,0,0,Other teams
+336,1982,First group stage,Cameroon,Italy,1,1,Draw,0,0,0,0,Other teams
+337,1982,First group stage,Argentina,El Salvador,2,0,Win,1,0,0,0,Other teams
+337,1982,First group stage,El Salvador,Argentina,0,2,Loss,0,0,0,0,Other teams
+338,1982,First group stage,Brazil,New Zealand,4,0,Win,1,0,0,0,Other teams
+338,1982,First group stage,New Zealand,Brazil,0,4,Loss,0,0,0,0,Other teams
+339,1982,First group stage,Algeria,Chile,3,2,Win,1,0,0,0,Other teams
+339,1982,First group stage,Chile,Algeria,2,3,Loss,0,0,0,0,Other teams
+340,1982,First group stage,France,Czechoslovakia,1,1,Draw,0,0,0,0,Other teams
+340,1982,First group stage,Czechoslovakia,France,1,1,Draw,0,0,0,0,Other teams
+341,1982,First group stage,Honduras,Yugoslavia,0,1,Loss,0,0,0,0,Other teams
+341,1982,First group stage,Yugoslavia,Honduras,1,0,Win,1,0,0,0,Other teams
+342,1982,First group stage,Germany,Austria,1,0,Win,1,0,0,0,Other teams
+342,1982,First group stage,Austria,Germany,0,1,Loss,0,0,0,0,Other teams
+343,1982,First group stage,England,Kuwait,1,0,Win,1,0,0,0,Other teams
+343,1982,First group stage,Kuwait,England,0,1,Loss,0,0,0,0,Other teams
+344,1982,First group stage,Spain,Northern Ireland,0,1,Loss,0,0,0,1,Host
+344,1982,First group stage,Northern Ireland,Spain,1,0,Win,1,0,0,0,Other teams
+345,1982,Second group stage,Austria,France,0,1,Loss,0,0,0,0,Other teams
+345,1982,Second group stage,France,Austria,1,0,Win,1,0,0,0,Other teams
+346,1982,Second group stage,Poland,Belgium,3,0,Win,1,0,0,0,Other teams
+346,1982,Second group stage,Belgium,Poland,0,3,Loss,0,0,0,0,Other teams
+347,1982,Second group stage,Italy,Argentina,2,1,Win,1,0,0,0,Other teams
+347,1982,Second group stage,Argentina,Italy,1,2,Loss,0,0,0,0,Other teams
+348,1982,Second group stage,Germany,England,0,0,Draw,0,0,0,0,Other teams
+348,1982,Second group stage,England,Germany,0,0,Draw,0,0,0,0,Other teams
+349,1982,Second group stage,Austria,Northern Ireland,2,2,Draw,0,0,0,0,Other teams
+349,1982,Second group stage,Northern Ireland,Austria,2,2,Draw,0,0,0,0,Other teams
+350,1982,Second group stage,Belgium,Russia,0,1,Loss,0,0,0,0,Other teams
+350,1982,Second group stage,Russia,Belgium,1,0,Win,1,0,0,0,Other teams
+351,1982,Second group stage,Argentina,Brazil,1,3,Loss,0,0,0,0,Other teams
+351,1982,Second group stage,Brazil,Argentina,3,1,Win,1,0,0,0,Other teams
+352,1982,Second group stage,Spain,Germany,1,2,Loss,0,0,0,1,Host
+352,1982,Second group stage,Germany,Spain,2,1,Win,1,0,0,0,Other teams
+353,1982,Second group stage,France,Northern Ireland,4,1,Win,1,0,0,0,Other teams
+353,1982,Second group stage,Northern Ireland,France,1,4,Loss,0,0,0,0,Other teams
+354,1982,Second group stage,Poland,Russia,0,0,Draw,0,0,0,0,Other teams
+354,1982,Second group stage,Russia,Poland,0,0,Draw,0,0,0,0,Other teams
+355,1982,Second group stage,Italy,Brazil,3,2,Win,1,0,0,0,Other teams
+355,1982,Second group stage,Brazil,Italy,2,3,Loss,0,0,0,0,Other teams
+356,1982,Second group stage,Spain,England,0,0,Draw,0,0,0,1,Host
+356,1982,Second group stage,England,Spain,0,0,Draw,0,0,0,0,Other teams
+357,1982,Semi-finals,Poland,Italy,0,2,Loss,0,0,0,0,Other teams
+357,1982,Semi-finals,Italy,Poland,2,0,Win,1,0,0,0,Other teams
+358,1982,Semi-finals,Germany,France,3,3,Draw,0,1,1,0,Other teams
+358,1982,Semi-finals,France,Germany,3,3,Draw,0,0,1,0,Other teams
+359,1982,Third place,Poland,France,3,2,Win,1,0,0,0,Other teams
+359,1982,Third place,France,Poland,2,3,Loss,0,0,0,0,Other teams
+360,1982,Final,Italy,Germany,3,1,Win,1,0,0,0,Other teams
+360,1982,Final,Germany,Italy,1,3,Loss,0,0,0,0,Other teams
+361,1986,Group stage,Bulgaria,Italy,1,1,Draw,0,0,0,0,Other teams
+361,1986,Group stage,Italy,Bulgaria,1,1,Draw,0,0,0,0,Other teams
+362,1986,Group stage,Spain,Brazil,0,1,Loss,0,0,0,0,Other teams
+362,1986,Group stage,Brazil,Spain,1,0,Win,1,0,0,0,Other teams
+363,1986,Group stage,Canada,France,0,1,Loss,0,0,0,0,Other teams
+363,1986,Group stage,France,Canada,1,0,Win,1,0,0,0,Other teams
+364,1986,Group stage,Russia,Hungary,6,0,Win,1,0,0,0,Other teams
+364,1986,Group stage,Hungary,Russia,0,6,Loss,0,0,0,0,Other teams
+365,1986,Group stage,Argentina,South Korea,3,1,Win,1,0,0,0,Other teams
+365,1986,Group stage,South Korea,Argentina,1,3,Loss,0,0,0,0,Other teams
+366,1986,Group stage,Morocco,Poland,0,0,Draw,0,0,0,0,Other teams
+366,1986,Group stage,Poland,Morocco,0,0,Draw,0,0,0,0,Other teams
+367,1986,Group stage,Algeria,Northern Ireland,1,1,Draw,0,0,0,0,Other teams
+367,1986,Group stage,Northern Ireland,Algeria,1,1,Draw,0,0,0,0,Other teams
+368,1986,Group stage,Mexico,Belgium,2,1,Win,1,0,0,1,Host
+368,1986,Group stage,Belgium,Mexico,1,2,Loss,0,0,0,0,Other teams
+369,1986,Group stage,Portugal,England,1,0,Win,1,0,0,0,Other teams
+369,1986,Group stage,England,Portugal,0,1,Loss,0,0,0,0,Other teams
+370,1986,Group stage,Paraguay,Iraq,1,0,Win,1,0,0,0,Other teams
+370,1986,Group stage,Iraq,Paraguay,0,1,Loss,0,0,0,0,Other teams
+371,1986,Group stage,Uruguay,Germany,1,1,Draw,0,0,0,0,Other teams
+371,1986,Group stage,Germany,Uruguay,1,1,Draw,0,0,0,0,Other teams
+372,1986,Group stage,Scotland,Denmark,0,1,Loss,0,0,0,0,Other teams
+372,1986,Group stage,Denmark,Scotland,1,0,Win,1,0,0,0,Other teams
+373,1986,Group stage,Italy,Argentina,1,1,Draw,0,0,0,0,Other teams
+373,1986,Group stage,Argentina,Italy,1,1,Draw,0,0,0,0,Other teams
+374,1986,Group stage,France,Russia,1,1,Draw,0,0,0,0,Other teams
+374,1986,Group stage,Russia,France,1,1,Draw,0,0,0,0,Other teams
+375,1986,Group stage,South Korea,Bulgaria,1,1,Draw,0,0,0,0,Other teams
+375,1986,Group stage,Bulgaria,South Korea,1,1,Draw,0,0,0,0,Other teams
+376,1986,Group stage,Hungary,Canada,2,0,Win,1,0,0,0,Other teams
+376,1986,Group stage,Canada,Hungary,0,2,Loss,0,0,0,0,Other teams
+377,1986,Group stage,Brazil,Algeria,1,0,Win,1,0,0,0,Other teams
+377,1986,Group stage,Algeria,Brazil,0,1,Loss,0,0,0,0,Other teams
+378,1986,Group stage,England,Morocco,0,0,Draw,0,0,0,0,Other teams
+378,1986,Group stage,Morocco,England,0,0,Draw,0,0,0,0,Other teams
+379,1986,Group stage,Northern Ireland,Spain,1,2,Loss,0,0,0,0,Other teams
+379,1986,Group stage,Spain,Northern Ireland,2,1,Win,1,0,0,0,Other teams
+380,1986,Group stage,Mexico,Paraguay,1,1,Draw,0,0,0,1,Host
+380,1986,Group stage,Paraguay,Mexico,1,1,Draw,0,0,0,0,Other teams
+381,1986,Group stage,Poland,Portugal,1,0,Win,1,0,0,0,Other teams
+381,1986,Group stage,Portugal,Poland,0,1,Loss,0,0,0,0,Other teams
+382,1986,Group stage,Iraq,Belgium,1,2,Loss,0,0,0,0,Other teams
+382,1986,Group stage,Belgium,Iraq,2,1,Win,1,0,0,0,Other teams
+383,1986,Group stage,Germany,Scotland,2,1,Win,1,0,0,0,Other teams
+383,1986,Group stage,Scotland,Germany,1,2,Loss,0,0,0,0,Other teams
+384,1986,Group stage,Denmark,Uruguay,6,1,Win,1,0,0,0,Other teams
+384,1986,Group stage,Uruguay,Denmark,1,6,Loss,0,0,0,0,Other teams
+385,1986,Group stage,Hungary,France,0,3,Loss,0,0,0,0,Other teams
+385,1986,Group stage,France,Hungary,3,0,Win,1,0,0,0,Other teams
+386,1986,Group stage,Russia,Canada,2,0,Win,1,0,0,0,Other teams
+386,1986,Group stage,Canada,Russia,0,2,Loss,0,0,0,0,Other teams
+387,1986,Group stage,South Korea,Italy,2,3,Loss,0,0,0,0,Other teams
+387,1986,Group stage,Italy,South Korea,3,2,Win,1,0,0,0,Other teams
+388,1986,Group stage,Argentina,Bulgaria,2,0,Win,1,0,0,0,Other teams
+388,1986,Group stage,Bulgaria,Argentina,0,2,Loss,0,0,0,0,Other teams
+389,1986,Group stage,Paraguay,Belgium,2,2,Draw,0,0,0,0,Other teams
+389,1986,Group stage,Belgium,Paraguay,2,2,Draw,0,0,0,0,Other teams
+390,1986,Group stage,Mexico,Iraq,1,0,Win,1,0,0,1,Host
+390,1986,Group stage,Iraq,Mexico,0,1,Loss,0,0,0,0,Other teams
+391,1986,Group stage,Portugal,Morocco,1,3,Loss,0,0,0,0,Other teams
+391,1986,Group stage,Morocco,Portugal,3,1,Win,1,0,0,0,Other teams
+392,1986,Group stage,England,Poland,3,0,Win,1,0,0,0,Other teams
+392,1986,Group stage,Poland,England,0,3,Loss,0,0,0,0,Other teams
+393,1986,Group stage,Northern Ireland,Brazil,0,3,Loss,0,0,0,0,Other teams
+393,1986,Group stage,Brazil,Northern Ireland,3,0,Win,1,0,0,0,Other teams
+394,1986,Group stage,Algeria,Spain,0,3,Loss,0,0,0,0,Other teams
+394,1986,Group stage,Spain,Algeria,3,0,Win,1,0,0,0,Other teams
+395,1986,Group stage,Scotland,Uruguay,0,0,Draw,0,0,0,0,Other teams
+395,1986,Group stage,Uruguay,Scotland,0,0,Draw,0,0,0,0,Other teams
+396,1986,Group stage,Denmark,Germany,2,0,Win,1,0,0,0,Other teams
+396,1986,Group stage,Germany,Denmark,0,2,Loss,0,0,0,0,Other teams
+397,1986,Round of 16,Mexico,Bulgaria,2,0,Win,1,0,0,1,Host
+397,1986,Round of 16,Bulgaria,Mexico,0,2,Loss,0,0,0,0,Other teams
+398,1986,Round of 16,Russia,Belgium,3,4,Loss,0,0,0,0,Other teams
+398,1986,Round of 16,Belgium,Russia,4,3,Win,1,0,0,0,Other teams
+399,1986,Round of 16,Brazil,Poland,4,0,Win,1,0,0,0,Other teams
+399,1986,Round of 16,Poland,Brazil,0,4,Loss,0,0,0,0,Other teams
+400,1986,Round of 16,Argentina,Uruguay,1,0,Win,1,0,0,0,Other teams
+400,1986,Round of 16,Uruguay,Argentina,0,1,Loss,0,0,0,0,Other teams
+401,1986,Round of 16,Italy,France,0,2,Loss,0,0,0,0,Other teams
+401,1986,Round of 16,France,Italy,2,0,Win,1,0,0,0,Other teams
+402,1986,Round of 16,Morocco,Germany,0,1,Loss,0,0,0,0,Other teams
+402,1986,Round of 16,Germany,Morocco,1,0,Win,1,0,0,0,Other teams
+403,1986,Round of 16,England,Paraguay,3,0,Win,1,0,0,0,Other teams
+403,1986,Round of 16,Paraguay,England,0,3,Loss,0,0,0,0,Other teams
+404,1986,Round of 16,Denmark,Spain,1,5,Loss,0,0,0,0,Other teams
+404,1986,Round of 16,Spain,Denmark,5,1,Win,1,0,0,0,Other teams
+405,1986,Quarter-finals,Brazil,France,1,1,Draw,0,0,1,0,Other teams
+405,1986,Quarter-finals,France,Brazil,1,1,Draw,0,1,1,0,Other teams
+406,1986,Quarter-finals,Mexico,Germany,0,0,Draw,0,0,1,1,Host
+406,1986,Quarter-finals,Germany,Mexico,0,0,Draw,0,1,1,0,Other teams
+407,1986,Quarter-finals,Argentina,England,2,1,Win,1,0,0,0,Other teams
+407,1986,Quarter-finals,England,Argentina,1,2,Loss,0,0,0,0,Other teams
+408,1986,Quarter-finals,Spain,Belgium,1,1,Draw,0,0,1,0,Other teams
+408,1986,Quarter-finals,Belgium,Spain,1,1,Draw,0,1,1,0,Other teams
+409,1986,Semi-finals,France,Germany,0,2,Loss,0,0,0,0,Other teams
+409,1986,Semi-finals,Germany,France,2,0,Win,1,0,0,0,Other teams
+410,1986,Semi-finals,Argentina,Belgium,2,0,Win,1,0,0,0,Other teams
+410,1986,Semi-finals,Belgium,Argentina,0,2,Loss,0,0,0,0,Other teams
+411,1986,Third place,France,Belgium,4,2,Win,1,0,0,0,Other teams
+411,1986,Third place,Belgium,France,2,4,Loss,0,0,0,0,Other teams
+412,1986,Final,Argentina,Germany,3,2,Win,1,0,0,0,Other teams
+412,1986,Final,Germany,Argentina,2,3,Loss,0,0,0,0,Other teams
+413,1990,Group stage,Argentina,Cameroon,0,1,Loss,0,0,0,0,Other teams
+413,1990,Group stage,Cameroon,Argentina,1,0,Win,1,0,0,0,Other teams
+414,1990,Group stage,Russia,Romania,0,2,Loss,0,0,0,0,Other teams
+414,1990,Group stage,Romania,Russia,2,0,Win,1,0,0,0,Other teams
+415,1990,Group stage,United Arab Emirates,Colombia,0,2,Loss,0,0,0,0,Other teams
+415,1990,Group stage,Colombia,United Arab Emirates,2,0,Win,1,0,0,0,Other teams
+416,1990,Group stage,Italy,Austria,1,0,Win,1,0,0,1,Host
+416,1990,Group stage,Austria,Italy,0,1,Loss,0,0,0,0,Other teams
+417,1990,Group stage,United States,Czechoslovakia,1,5,Loss,0,0,0,0,Other teams
+417,1990,Group stage,Czechoslovakia,United States,5,1,Win,1,0,0,0,Other teams
+418,1990,Group stage,Brazil,Sweden,2,1,Win,1,0,0,0,Other teams
+418,1990,Group stage,Sweden,Brazil,1,2,Loss,0,0,0,0,Other teams
+419,1990,Group stage,Germany,Yugoslavia,4,1,Win,1,0,0,0,Other teams
+419,1990,Group stage,Yugoslavia,Germany,1,4,Loss,0,0,0,0,Other teams
+420,1990,Group stage,Costa Rica,Scotland,1,0,Win,1,0,0,0,Other teams
+420,1990,Group stage,Scotland,Costa Rica,0,1,Loss,0,0,0,0,Other teams
+421,1990,Group stage,England,Republic of Ireland,1,1,Draw,0,0,0,0,Other teams
+421,1990,Group stage,Republic of Ireland,England,1,1,Draw,0,0,0,0,Other teams
+422,1990,Group stage,Belgium,South Korea,2,0,Win,1,0,0,0,Other teams
+422,1990,Group stage,South Korea,Belgium,0,2,Loss,0,0,0,0,Other teams
+423,1990,Group stage,Netherlands,Egypt,1,1,Draw,0,0,0,0,Other teams
+423,1990,Group stage,Egypt,Netherlands,1,1,Draw,0,0,0,0,Other teams
+424,1990,Group stage,Uruguay,Spain,0,0,Draw,0,0,0,0,Other teams
+424,1990,Group stage,Spain,Uruguay,0,0,Draw,0,0,0,0,Other teams
+425,1990,Group stage,Argentina,Russia,2,0,Win,1,0,0,0,Other teams
+425,1990,Group stage,Russia,Argentina,0,2,Loss,0,0,0,0,Other teams
+426,1990,Group stage,Cameroon,Romania,2,1,Win,1,0,0,0,Other teams
+426,1990,Group stage,Romania,Cameroon,1,2,Loss,0,0,0,0,Other teams
+427,1990,Group stage,Yugoslavia,Colombia,1,0,Win,1,0,0,0,Other teams
+427,1990,Group stage,Colombia,Yugoslavia,0,1,Loss,0,0,0,0,Other teams
+428,1990,Group stage,Italy,United States,1,0,Win,1,0,0,1,Host
+428,1990,Group stage,United States,Italy,0,1,Loss,0,0,0,0,Other teams
+429,1990,Group stage,Austria,Czechoslovakia,0,1,Loss,0,0,0,0,Other teams
+429,1990,Group stage,Czechoslovakia,Austria,1,0,Win,1,0,0,0,Other teams
+430,1990,Group stage,Germany,United Arab Emirates,5,1,Win,1,0,0,0,Other teams
+430,1990,Group stage,United Arab Emirates,Germany,1,5,Loss,0,0,0,0,Other teams
+431,1990,Group stage,Brazil,Costa Rica,1,0,Win,1,0,0,0,Other teams
+431,1990,Group stage,Costa Rica,Brazil,0,1,Loss,0,0,0,0,Other teams
+432,1990,Group stage,Sweden,Scotland,1,2,Loss,0,0,0,0,Other teams
+432,1990,Group stage,Scotland,Sweden,2,1,Win,1,0,0,0,Other teams
+433,1990,Group stage,England,Netherlands,0,0,Draw,0,0,0,0,Other teams
+433,1990,Group stage,Netherlands,England,0,0,Draw,0,0,0,0,Other teams
+434,1990,Group stage,Republic of Ireland,Egypt,0,0,Draw,0,0,0,0,Other teams
+434,1990,Group stage,Egypt,Republic of Ireland,0,0,Draw,0,0,0,0,Other teams
+435,1990,Group stage,South Korea,Spain,1,3,Loss,0,0,0,0,Other teams
+435,1990,Group stage,Spain,South Korea,3,1,Win,1,0,0,0,Other teams
+436,1990,Group stage,Belgium,Uruguay,3,1,Win,1,0,0,0,Other teams
+436,1990,Group stage,Uruguay,Belgium,1,3,Loss,0,0,0,0,Other teams
+437,1990,Group stage,Argentina,Romania,1,1,Draw,0,0,0,0,Other teams
+437,1990,Group stage,Romania,Argentina,1,1,Draw,0,0,0,0,Other teams
+438,1990,Group stage,Cameroon,Russia,0,4,Loss,0,0,0,0,Other teams
+438,1990,Group stage,Russia,Cameroon,4,0,Win,1,0,0,0,Other teams
+439,1990,Group stage,Germany,Colombia,1,1,Draw,0,0,0,0,Other teams
+439,1990,Group stage,Colombia,Germany,1,1,Draw,0,0,0,0,Other teams
+440,1990,Group stage,Yugoslavia,United Arab Emirates,4,1,Win,1,0,0,0,Other teams
+440,1990,Group stage,United Arab Emirates,Yugoslavia,1,4,Loss,0,0,0,0,Other teams
+441,1990,Group stage,Italy,Czechoslovakia,2,0,Win,1,0,0,1,Host
+441,1990,Group stage,Czechoslovakia,Italy,0,2,Loss,0,0,0,0,Other teams
+442,1990,Group stage,Austria,United States,2,1,Win,1,0,0,0,Other teams
+442,1990,Group stage,United States,Austria,1,2,Loss,0,0,0,0,Other teams
+443,1990,Group stage,Brazil,Scotland,1,0,Win,1,0,0,0,Other teams
+443,1990,Group stage,Scotland,Brazil,0,1,Loss,0,0,0,0,Other teams
+444,1990,Group stage,Sweden,Costa Rica,1,2,Loss,0,0,0,0,Other teams
+444,1990,Group stage,Costa Rica,Sweden,2,1,Win,1,0,0,0,Other teams
+445,1990,Group stage,South Korea,Uruguay,0,1,Loss,0,0,0,0,Other teams
+445,1990,Group stage,Uruguay,South Korea,1,0,Win,1,0,0,0,Other teams
+446,1990,Group stage,Belgium,Spain,1,2,Loss,0,0,0,0,Other teams
+446,1990,Group stage,Spain,Belgium,2,1,Win,1,0,0,0,Other teams
+447,1990,Group stage,Republic of Ireland,Netherlands,1,1,Draw,0,0,0,0,Other teams
+447,1990,Group stage,Netherlands,Republic of Ireland,1,1,Draw,0,0,0,0,Other teams
+448,1990,Group stage,England,Egypt,1,0,Win,1,0,0,0,Other teams
+448,1990,Group stage,Egypt,England,0,1,Loss,0,0,0,0,Other teams
+449,1990,Round of 16,Cameroon,Colombia,2,1,Win,1,0,0,0,Other teams
+449,1990,Round of 16,Colombia,Cameroon,1,2,Loss,0,0,0,0,Other teams
+450,1990,Round of 16,Czechoslovakia,Costa Rica,4,1,Win,1,0,0,0,Other teams
+450,1990,Round of 16,Costa Rica,Czechoslovakia,1,4,Loss,0,0,0,0,Other teams
+451,1990,Round of 16,Brazil,Argentina,0,1,Loss,0,0,0,0,Other teams
+451,1990,Round of 16,Argentina,Brazil,1,0,Win,1,0,0,0,Other teams
+452,1990,Round of 16,Germany,Netherlands,2,1,Win,1,0,0,0,Other teams
+452,1990,Round of 16,Netherlands,Germany,1,2,Loss,0,0,0,0,Other teams
+453,1990,Round of 16,Republic of Ireland,Romania,0,0,Draw,0,1,1,0,Other teams
+453,1990,Round of 16,Romania,Republic of Ireland,0,0,Draw,0,0,1,0,Other teams
+454,1990,Round of 16,Italy,Uruguay,2,0,Win,1,0,0,1,Host
+454,1990,Round of 16,Uruguay,Italy,0,2,Loss,0,0,0,0,Other teams
+455,1990,Round of 16,Spain,Yugoslavia,1,2,Loss,0,0,0,0,Other teams
+455,1990,Round of 16,Yugoslavia,Spain,2,1,Win,1,0,0,0,Other teams
+456,1990,Round of 16,England,Belgium,1,0,Win,1,0,0,0,Other teams
+456,1990,Round of 16,Belgium,England,0,1,Loss,0,0,0,0,Other teams
+457,1990,Quarter-finals,Yugoslavia,Argentina,0,0,Draw,0,0,1,0,Other teams
+457,1990,Quarter-finals,Argentina,Yugoslavia,0,0,Draw,0,1,1,0,Other teams
+458,1990,Quarter-finals,Italy,Republic of Ireland,1,0,Win,1,0,0,1,Host
+458,1990,Quarter-finals,Republic of Ireland,Italy,0,1,Loss,0,0,0,0,Other teams
+459,1990,Quarter-finals,Germany,Czechoslovakia,1,0,Win,1,0,0,0,Other teams
+459,1990,Quarter-finals,Czechoslovakia,Germany,0,1,Loss,0,0,0,0,Other teams
+460,1990,Quarter-finals,England,Cameroon,3,2,Win,1,0,0,0,Other teams
+460,1990,Quarter-finals,Cameroon,England,2,3,Loss,0,0,0,0,Other teams
+461,1990,Semi-finals,Italy,Argentina,1,1,Draw,0,0,1,1,Host
+461,1990,Semi-finals,Argentina,Italy,1,1,Draw,0,1,1,0,Other teams
+462,1990,Semi-finals,Germany,England,1,1,Draw,0,1,1,0,Other teams
+462,1990,Semi-finals,England,Germany,1,1,Draw,0,0,1,0,Other teams
+463,1990,Third place,Italy,England,2,1,Win,1,0,0,1,Host
+463,1990,Third place,England,Italy,1,2,Loss,0,0,0,0,Other teams
+464,1990,Final,Germany,Argentina,1,0,Win,1,0,0,0,Other teams
+464,1990,Final,Argentina,Germany,0,1,Loss,0,0,0,0,Other teams
+465,1994,Group stage,Germany,Bolivia,1,0,Win,1,0,0,0,Other teams
+465,1994,Group stage,Bolivia,Germany,0,1,Loss,0,0,0,0,Other teams
+466,1994,Group stage,Spain,South Korea,2,2,Draw,0,0,0,0,Other teams
+466,1994,Group stage,South Korea,Spain,2,2,Draw,0,0,0,0,Other teams
+467,1994,Group stage,United States,Switzerland,1,1,Draw,0,0,0,1,Host
+467,1994,Group stage,Switzerland,United States,1,1,Draw,0,0,0,0,Other teams
+468,1994,Group stage,Italy,Republic of Ireland,0,1,Loss,0,0,0,0,Other teams
+468,1994,Group stage,Republic of Ireland,Italy,1,0,Win,1,0,0,0,Other teams
+469,1994,Group stage,Colombia,Romania,1,3,Loss,0,0,0,0,Other teams
+469,1994,Group stage,Romania,Colombia,3,1,Win,1,0,0,0,Other teams
+470,1994,Group stage,Belgium,Morocco,1,0,Win,1,0,0,0,Other teams
+470,1994,Group stage,Morocco,Belgium,0,1,Loss,0,0,0,0,Other teams
+471,1994,Group stage,Norway,Mexico,1,0,Win,1,0,0,0,Other teams
+471,1994,Group stage,Mexico,Norway,0,1,Loss,0,0,0,0,Other teams
+472,1994,Group stage,Cameroon,Sweden,2,2,Draw,0,0,0,0,Other teams
+472,1994,Group stage,Sweden,Cameroon,2,2,Draw,0,0,0,0,Other teams
+473,1994,Group stage,Brazil,Russia,2,0,Win,1,0,0,0,Other teams
+473,1994,Group stage,Russia,Brazil,0,2,Loss,0,0,0,0,Other teams
+474,1994,Group stage,Netherlands,Saudi Arabia,2,1,Win,1,0,0,0,Other teams
+474,1994,Group stage,Saudi Arabia,Netherlands,1,2,Loss,0,0,0,0,Other teams
+475,1994,Group stage,Argentina,Greece,4,0,Win,1,0,0,0,Other teams
+475,1994,Group stage,Greece,Argentina,0,4,Loss,0,0,0,0,Other teams
+476,1994,Group stage,Germany,Spain,1,1,Draw,0,0,0,0,Other teams
+476,1994,Group stage,Spain,Germany,1,1,Draw,0,0,0,0,Other teams
+477,1994,Group stage,Nigeria,Bulgaria,3,0,Win,1,0,0,0,Other teams
+477,1994,Group stage,Bulgaria,Nigeria,0,3,Loss,0,0,0,0,Other teams
+478,1994,Group stage,Romania,Switzerland,1,4,Loss,0,0,0,0,Other teams
+478,1994,Group stage,Switzerland,Romania,4,1,Win,1,0,0,0,Other teams
+479,1994,Group stage,United States,Colombia,2,1,Win,1,0,0,1,Host
+479,1994,Group stage,Colombia,United States,1,2,Loss,0,0,0,0,Other teams
+480,1994,Group stage,Italy,Norway,1,0,Win,1,0,0,0,Other teams
+480,1994,Group stage,Norway,Italy,0,1,Loss,0,0,0,0,Other teams
+481,1994,Group stage,South Korea,Bolivia,0,0,Draw,0,0,0,0,Other teams
+481,1994,Group stage,Bolivia,South Korea,0,0,Draw,0,0,0,0,Other teams
+482,1994,Group stage,Mexico,Republic of Ireland,2,1,Win,1,0,0,0,Other teams
+482,1994,Group stage,Republic of Ireland,Mexico,1,2,Loss,0,0,0,0,Other teams
+483,1994,Group stage,Brazil,Cameroon,3,0,Win,1,0,0,0,Other teams
+483,1994,Group stage,Cameroon,Brazil,0,3,Loss,0,0,0,0,Other teams
+484,1994,Group stage,Sweden,Russia,3,1,Win,1,0,0,0,Other teams
+484,1994,Group stage,Russia,Sweden,1,3,Loss,0,0,0,0,Other teams
+485,1994,Group stage,Belgium,Netherlands,1,0,Win,1,0,0,0,Other teams
+485,1994,Group stage,Netherlands,Belgium,0,1,Loss,0,0,0,0,Other teams
+486,1994,Group stage,Saudi Arabia,Morocco,2,1,Win,1,0,0,0,Other teams
+486,1994,Group stage,Morocco,Saudi Arabia,1,2,Loss,0,0,0,0,Other teams
+487,1994,Group stage,Argentina,Nigeria,2,1,Win,1,0,0,0,Other teams
+487,1994,Group stage,Nigeria,Argentina,1,2,Loss,0,0,0,0,Other teams
+488,1994,Group stage,Bulgaria,Greece,4,0,Win,1,0,0,0,Other teams
+488,1994,Group stage,Greece,Bulgaria,0,4,Loss,0,0,0,0,Other teams
+489,1994,Group stage,United States,Romania,0,1,Loss,0,0,0,1,Host
+489,1994,Group stage,Romania,United States,1,0,Win,1,0,0,0,Other teams
+490,1994,Group stage,Switzerland,Colombia,0,2,Loss,0,0,0,0,Other teams
+490,1994,Group stage,Colombia,Switzerland,2,0,Win,1,0,0,0,Other teams
+491,1994,Group stage,Germany,South Korea,3,2,Win,1,0,0,0,Other teams
+491,1994,Group stage,South Korea,Germany,2,3,Loss,0,0,0,0,Other teams
+492,1994,Group stage,Bolivia,Spain,1,3,Loss,0,0,0,0,Other teams
+492,1994,Group stage,Spain,Bolivia,3,1,Win,1,0,0,0,Other teams
+493,1994,Group stage,Republic of Ireland,Norway,0,0,Draw,0,0,0,0,Other teams
+493,1994,Group stage,Norway,Republic of Ireland,0,0,Draw,0,0,0,0,Other teams
+494,1994,Group stage,Italy,Mexico,1,1,Draw,0,0,0,0,Other teams
+494,1994,Group stage,Mexico,Italy,1,1,Draw,0,0,0,0,Other teams
+495,1994,Group stage,Brazil,Sweden,1,1,Draw,0,0,0,0,Other teams
+495,1994,Group stage,Sweden,Brazil,1,1,Draw,0,0,0,0,Other teams
+496,1994,Group stage,Russia,Cameroon,6,1,Win,1,0,0,0,Other teams
+496,1994,Group stage,Cameroon,Russia,1,6,Loss,0,0,0,0,Other teams
+497,1994,Group stage,Morocco,Netherlands,1,2,Loss,0,0,0,0,Other teams
+497,1994,Group stage,Netherlands,Morocco,2,1,Win,1,0,0,0,Other teams
+498,1994,Group stage,Belgium,Saudi Arabia,0,1,Loss,0,0,0,0,Other teams
+498,1994,Group stage,Saudi Arabia,Belgium,1,0,Win,1,0,0,0,Other teams
+499,1994,Group stage,Greece,Nigeria,0,2,Loss,0,0,0,0,Other teams
+499,1994,Group stage,Nigeria,Greece,2,0,Win,1,0,0,0,Other teams
+500,1994,Group stage,Argentina,Bulgaria,0,2,Loss,0,0,0,0,Other teams
+500,1994,Group stage,Bulgaria,Argentina,2,0,Win,1,0,0,0,Other teams
+501,1994,Round of 16,Germany,Belgium,3,2,Win,1,0,0,0,Other teams
+501,1994,Round of 16,Belgium,Germany,2,3,Loss,0,0,0,0,Other teams
+502,1994,Round of 16,Spain,Switzerland,3,0,Win,1,0,0,0,Other teams
+502,1994,Round of 16,Switzerland,Spain,0,3,Loss,0,0,0,0,Other teams
+503,1994,Round of 16,Saudi Arabia,Sweden,1,3,Loss,0,0,0,0,Other teams
+503,1994,Round of 16,Sweden,Saudi Arabia,3,1,Win,1,0,0,0,Other teams
+504,1994,Round of 16,Romania,Argentina,3,2,Win,1,0,0,0,Other teams
+504,1994,Round of 16,Argentina,Romania,2,3,Loss,0,0,0,0,Other teams
+505,1994,Round of 16,Netherlands,Republic of Ireland,2,0,Win,1,0,0,0,Other teams
+505,1994,Round of 16,Republic of Ireland,Netherlands,0,2,Loss,0,0,0,0,Other teams
+506,1994,Round of 16,United States,Brazil,0,1,Loss,0,0,0,1,Host
+506,1994,Round of 16,Brazil,United States,1,0,Win,1,0,0,0,Other teams
+507,1994,Round of 16,Nigeria,Italy,1,2,Loss,0,0,0,0,Other teams
+507,1994,Round of 16,Italy,Nigeria,2,1,Win,1,0,0,0,Other teams
+508,1994,Round of 16,Mexico,Bulgaria,1,1,Draw,0,0,1,0,Other teams
+508,1994,Round of 16,Bulgaria,Mexico,1,1,Draw,0,1,1,0,Other teams
+509,1994,Quarter-finals,Italy,Spain,2,1,Win,1,0,0,0,Other teams
+509,1994,Quarter-finals,Spain,Italy,1,2,Loss,0,0,0,0,Other teams
+510,1994,Quarter-finals,Netherlands,Brazil,2,3,Loss,0,0,0,0,Other teams
+510,1994,Quarter-finals,Brazil,Netherlands,3,2,Win,1,0,0,0,Other teams
+511,1994,Quarter-finals,Bulgaria,Germany,2,1,Win,1,0,0,0,Other teams
+511,1994,Quarter-finals,Germany,Bulgaria,1,2,Loss,0,0,0,0,Other teams
+512,1994,Quarter-finals,Romania,Sweden,2,2,Draw,0,0,1,0,Other teams
+512,1994,Quarter-finals,Sweden,Romania,2,2,Draw,0,1,1,0,Other teams
+513,1994,Semi-finals,Bulgaria,Italy,1,2,Loss,0,0,0,0,Other teams
+513,1994,Semi-finals,Italy,Bulgaria,2,1,Win,1,0,0,0,Other teams
+514,1994,Semi-finals,Sweden,Brazil,0,1,Loss,0,0,0,0,Other teams
+514,1994,Semi-finals,Brazil,Sweden,1,0,Win,1,0,0,0,Other teams
+515,1994,Third place,Sweden,Bulgaria,4,0,Win,1,0,0,0,Other teams
+515,1994,Third place,Bulgaria,Sweden,0,4,Loss,0,0,0,0,Other teams
+516,1994,Final,Brazil,Italy,0,0,Draw,0,1,1,0,Other teams
+516,1994,Final,Italy,Brazil,0,0,Draw,0,0,1,0,Other teams
+517,1998,Group stage,Brazil,Scotland,2,1,Win,1,0,0,0,Other teams
+517,1998,Group stage,Scotland,Brazil,1,2,Loss,0,0,0,0,Other teams
+518,1998,Group stage,Morocco,Norway,2,2,Draw,0,0,0,0,Other teams
+518,1998,Group stage,Norway,Morocco,2,2,Draw,0,0,0,0,Other teams
+519,1998,Group stage,Italy,Chile,2,2,Draw,0,0,0,0,Other teams
+519,1998,Group stage,Chile,Italy,2,2,Draw,0,0,0,0,Other teams
+520,1998,Group stage,Cameroon,Austria,1,1,Draw,0,0,0,0,Other teams
+520,1998,Group stage,Austria,Cameroon,1,1,Draw,0,0,0,0,Other teams
+521,1998,Group stage,Paraguay,Bulgaria,0,0,Draw,0,0,0,0,Other teams
+521,1998,Group stage,Bulgaria,Paraguay,0,0,Draw,0,0,0,0,Other teams
+522,1998,Group stage,Saudi Arabia,Denmark,0,1,Loss,0,0,0,0,Other teams
+522,1998,Group stage,Denmark,Saudi Arabia,1,0,Win,1,0,0,0,Other teams
+523,1998,Group stage,France,South Africa,3,0,Win,1,0,0,1,Host
+523,1998,Group stage,South Africa,France,0,3,Loss,0,0,0,0,Other teams
+524,1998,Group stage,Spain,Nigeria,2,3,Loss,0,0,0,0,Other teams
+524,1998,Group stage,Nigeria,Spain,3,2,Win,1,0,0,0,Other teams
+525,1998,Group stage,South Korea,Mexico,1,3,Loss,0,0,0,0,Other teams
+525,1998,Group stage,Mexico,South Korea,3,1,Win,1,0,0,0,Other teams
+526,1998,Group stage,Netherlands,Belgium,0,0,Draw,0,0,0,0,Other teams
+526,1998,Group stage,Belgium,Netherlands,0,0,Draw,0,0,0,0,Other teams
+527,1998,Group stage,Argentina,Japan,1,0,Win,1,0,0,0,Other teams
+527,1998,Group stage,Japan,Argentina,0,1,Loss,0,0,0,0,Other teams
+528,1998,Group stage,Yugoslavia,Iran,1,0,Win,1,0,0,0,Other teams
+528,1998,Group stage,Iran,Yugoslavia,0,1,Loss,0,0,0,0,Other teams
+529,1998,Group stage,Jamaica,Croatia,1,3,Loss,0,0,0,0,Other teams
+529,1998,Group stage,Croatia,Jamaica,3,1,Win,1,0,0,0,Other teams
+530,1998,Group stage,England,Tunisia,2,0,Win,1,0,0,0,Other teams
+530,1998,Group stage,Tunisia,England,0,2,Loss,0,0,0,0,Other teams
+531,1998,Group stage,Romania,Colombia,1,0,Win,1,0,0,0,Other teams
+531,1998,Group stage,Colombia,Romania,0,1,Loss,0,0,0,0,Other teams
+532,1998,Group stage,Germany,United States,2,0,Win,1,0,0,0,Other teams
+532,1998,Group stage,United States,Germany,0,2,Loss,0,0,0,0,Other teams
+533,1998,Group stage,Scotland,Norway,1,1,Draw,0,0,0,0,Other teams
+533,1998,Group stage,Norway,Scotland,1,1,Draw,0,0,0,0,Other teams
+534,1998,Group stage,Brazil,Morocco,3,0,Win,1,0,0,0,Other teams
+534,1998,Group stage,Morocco,Brazil,0,3,Loss,0,0,0,0,Other teams
+535,1998,Group stage,Chile,Austria,1,1,Draw,0,0,0,0,Other teams
+535,1998,Group stage,Austria,Chile,1,1,Draw,0,0,0,0,Other teams
+536,1998,Group stage,Italy,Cameroon,3,0,Win,1,0,0,0,Other teams
+536,1998,Group stage,Cameroon,Italy,0,3,Loss,0,0,0,0,Other teams
+537,1998,Group stage,South Africa,Denmark,1,1,Draw,0,0,0,0,Other teams
+537,1998,Group stage,Denmark,South Africa,1,1,Draw,0,0,0,0,Other teams
+538,1998,Group stage,France,Saudi Arabia,4,0,Win,1,0,0,1,Host
+538,1998,Group stage,Saudi Arabia,France,0,4,Loss,0,0,0,0,Other teams
+539,1998,Group stage,Nigeria,Bulgaria,1,0,Win,1,0,0,0,Other teams
+539,1998,Group stage,Bulgaria,Nigeria,0,1,Loss,0,0,0,0,Other teams
+540,1998,Group stage,Spain,Paraguay,0,0,Draw,0,0,0,0,Other teams
+540,1998,Group stage,Paraguay,Spain,0,0,Draw,0,0,0,0,Other teams
+541,1998,Group stage,Japan,Croatia,0,1,Loss,0,0,0,0,Other teams
+541,1998,Group stage,Croatia,Japan,1,0,Win,1,0,0,0,Other teams
+542,1998,Group stage,Belgium,Mexico,2,2,Draw,0,0,0,0,Other teams
+542,1998,Group stage,Mexico,Belgium,2,2,Draw,0,0,0,0,Other teams
+543,1998,Group stage,Netherlands,South Korea,5,0,Win,1,0,0,0,Other teams
+543,1998,Group stage,South Korea,Netherlands,0,5,Loss,0,0,0,0,Other teams
+544,1998,Group stage,Germany,Yugoslavia,2,2,Draw,0,0,0,0,Other teams
+544,1998,Group stage,Yugoslavia,Germany,2,2,Draw,0,0,0,0,Other teams
+545,1998,Group stage,Argentina,Jamaica,5,0,Win,1,0,0,0,Other teams
+545,1998,Group stage,Jamaica,Argentina,0,5,Loss,0,0,0,0,Other teams
+546,1998,Group stage,United States,Iran,1,2,Loss,0,0,0,0,Other teams
+546,1998,Group stage,Iran,United States,2,1,Win,1,0,0,0,Other teams
+547,1998,Group stage,Colombia,Tunisia,1,0,Win,1,0,0,0,Other teams
+547,1998,Group stage,Tunisia,Colombia,0,1,Loss,0,0,0,0,Other teams
+548,1998,Group stage,Romania,England,2,1,Win,1,0,0,0,Other teams
+548,1998,Group stage,England,Romania,1,2,Loss,0,0,0,0,Other teams
+549,1998,Group stage,Italy,Austria,2,1,Win,1,0,0,0,Other teams
+549,1998,Group stage,Austria,Italy,1,2,Loss,0,0,0,0,Other teams
+550,1998,Group stage,Chile,Cameroon,1,1,Draw,0,0,0,0,Other teams
+550,1998,Group stage,Cameroon,Chile,1,1,Draw,0,0,0,0,Other teams
+551,1998,Group stage,Scotland,Morocco,0,3,Loss,0,0,0,0,Other teams
+551,1998,Group stage,Morocco,Scotland,3,0,Win,1,0,0,0,Other teams
+552,1998,Group stage,Brazil,Norway,1,2,Loss,0,0,0,0,Other teams
+552,1998,Group stage,Norway,Brazil,2,1,Win,1,0,0,0,Other teams
+553,1998,Group stage,France,Denmark,2,1,Win,1,0,0,1,Host
+553,1998,Group stage,Denmark,France,1,2,Loss,0,0,0,0,Other teams
+554,1998,Group stage,South Africa,Saudi Arabia,2,2,Draw,0,0,0,0,Other teams
+554,1998,Group stage,Saudi Arabia,South Africa,2,2,Draw,0,0,0,0,Other teams
+555,1998,Group stage,Spain,Bulgaria,6,1,Win,1,0,0,0,Other teams
+555,1998,Group stage,Bulgaria,Spain,1,6,Loss,0,0,0,0,Other teams
+556,1998,Group stage,Nigeria,Paraguay,1,3,Loss,0,0,0,0,Other teams
+556,1998,Group stage,Paraguay,Nigeria,3,1,Win,1,0,0,0,Other teams
+557,1998,Group stage,Belgium,South Korea,1,1,Draw,0,0,0,0,Other teams
+557,1998,Group stage,South Korea,Belgium,1,1,Draw,0,0,0,0,Other teams
+558,1998,Group stage,Netherlands,Mexico,2,2,Draw,0,0,0,0,Other teams
+558,1998,Group stage,Mexico,Netherlands,2,2,Draw,0,0,0,0,Other teams
+559,1998,Group stage,Germany,Iran,2,0,Win,1,0,0,0,Other teams
+559,1998,Group stage,Iran,Germany,0,2,Loss,0,0,0,0,Other teams
+560,1998,Group stage,United States,Yugoslavia,0,1,Loss,0,0,0,0,Other teams
+560,1998,Group stage,Yugoslavia,United States,1,0,Win,1,0,0,0,Other teams
+561,1998,Group stage,Japan,Jamaica,1,2,Loss,0,0,0,0,Other teams
+561,1998,Group stage,Jamaica,Japan,2,1,Win,1,0,0,0,Other teams
+562,1998,Group stage,Argentina,Croatia,1,0,Win,1,0,0,0,Other teams
+562,1998,Group stage,Croatia,Argentina,0,1,Loss,0,0,0,0,Other teams
+563,1998,Group stage,Romania,Tunisia,1,1,Draw,0,0,0,0,Other teams
+563,1998,Group stage,Tunisia,Romania,1,1,Draw,0,0,0,0,Other teams
+564,1998,Group stage,Colombia,England,0,2,Loss,0,0,0,0,Other teams
+564,1998,Group stage,England,Colombia,2,0,Win,1,0,0,0,Other teams
+565,1998,Round of 16,Italy,Norway,1,0,Win,1,0,0,0,Other teams
+565,1998,Round of 16,Norway,Italy,0,1,Loss,0,0,0,0,Other teams
+566,1998,Round of 16,Brazil,Chile,4,1,Win,1,0,0,0,Other teams
+566,1998,Round of 16,Chile,Brazil,1,4,Loss,0,0,0,0,Other teams
+567,1998,Round of 16,France,Paraguay,1,0,Win,1,0,0,1,Host
+567,1998,Round of 16,Paraguay,France,0,1,Loss,0,0,0,0,Other teams
+568,1998,Round of 16,Nigeria,Denmark,1,4,Loss,0,0,0,0,Other teams
+568,1998,Round of 16,Denmark,Nigeria,4,1,Win,1,0,0,0,Other teams
+569,1998,Round of 16,Germany,Mexico,2,1,Win,1,0,0,0,Other teams
+569,1998,Round of 16,Mexico,Germany,1,2,Loss,0,0,0,0,Other teams
+570,1998,Round of 16,Netherlands,Yugoslavia,2,1,Win,1,0,0,0,Other teams
+570,1998,Round of 16,Yugoslavia,Netherlands,1,2,Loss,0,0,0,0,Other teams
+571,1998,Round of 16,Romania,Croatia,0,1,Loss,0,0,0,0,Other teams
+571,1998,Round of 16,Croatia,Romania,1,0,Win,1,0,0,0,Other teams
+572,1998,Round of 16,Argentina,England,2,2,Draw,0,1,1,0,Other teams
+572,1998,Round of 16,England,Argentina,2,2,Draw,0,0,1,0,Other teams
+573,1998,Quarter-finals,France,Italy,0,0,Draw,0,1,1,1,Host
+573,1998,Quarter-finals,Italy,France,0,0,Draw,0,0,1,0,Other teams
+574,1998,Quarter-finals,Brazil,Denmark,3,2,Win,1,0,0,0,Other teams
+574,1998,Quarter-finals,Denmark,Brazil,2,3,Loss,0,0,0,0,Other teams
+575,1998,Quarter-finals,Netherlands,Argentina,2,1,Win,1,0,0,0,Other teams
+575,1998,Quarter-finals,Argentina,Netherlands,1,2,Loss,0,0,0,0,Other teams
+576,1998,Quarter-finals,Germany,Croatia,0,3,Loss,0,0,0,0,Other teams
+576,1998,Quarter-finals,Croatia,Germany,3,0,Win,1,0,0,0,Other teams
+577,1998,Semi-finals,Brazil,Netherlands,1,1,Draw,0,1,1,0,Other teams
+577,1998,Semi-finals,Netherlands,Brazil,1,1,Draw,0,0,1,0,Other teams
+578,1998,Semi-finals,France,Croatia,2,1,Win,1,0,0,1,Host
+578,1998,Semi-finals,Croatia,France,1,2,Loss,0,0,0,0,Other teams
+579,1998,Third place,Netherlands,Croatia,1,2,Loss,0,0,0,0,Other teams
+579,1998,Third place,Croatia,Netherlands,2,1,Win,1,0,0,0,Other teams
+580,1998,Final,France,Brazil,3,0,Win,1,0,0,1,Host
+580,1998,Final,Brazil,France,0,3,Loss,0,0,0,0,Other teams
+581,2002,Group stage,France,Senegal,0,1,Loss,0,0,0,0,Other teams
+581,2002,Group stage,Senegal,France,1,0,Win,1,0,0,0,Other teams
+582,2002,Group stage,Republic of Ireland,Cameroon,1,1,Draw,0,0,0,0,Other teams
+582,2002,Group stage,Cameroon,Republic of Ireland,1,1,Draw,0,0,0,0,Other teams
+583,2002,Group stage,Uruguay,Denmark,1,2,Loss,0,0,0,0,Other teams
+583,2002,Group stage,Denmark,Uruguay,2,1,Win,1,0,0,0,Other teams
+584,2002,Group stage,Germany,Saudi Arabia,8,0,Win,1,0,0,0,Other teams
+584,2002,Group stage,Saudi Arabia,Germany,0,8,Loss,0,0,0,0,Other teams
+585,2002,Group stage,Argentina,Nigeria,1,0,Win,1,0,0,0,Other teams
+585,2002,Group stage,Nigeria,Argentina,0,1,Loss,0,0,0,0,Other teams
+586,2002,Group stage,Paraguay,South Africa,2,2,Draw,0,0,0,0,Other teams
+586,2002,Group stage,South Africa,Paraguay,2,2,Draw,0,0,0,0,Other teams
+587,2002,Group stage,England,Sweden,1,1,Draw,0,0,0,0,Other teams
+587,2002,Group stage,Sweden,England,1,1,Draw,0,0,0,0,Other teams
+588,2002,Group stage,Spain,Slovenia,3,1,Win,1,0,0,0,Other teams
+588,2002,Group stage,Slovenia,Spain,1,3,Loss,0,0,0,0,Other teams
+589,2002,Group stage,Croatia,Mexico,0,1,Loss,0,0,0,0,Other teams
+589,2002,Group stage,Mexico,Croatia,1,0,Win,1,0,0,0,Other teams
+590,2002,Group stage,Brazil,Turkey,2,1,Win,1,0,0,0,Other teams
+590,2002,Group stage,Turkey,Brazil,1,2,Loss,0,0,0,0,Other teams
+591,2002,Group stage,Italy,Ecuador,2,0,Win,1,0,0,0,Other teams
+591,2002,Group stage,Ecuador,Italy,0,2,Loss,0,0,0,0,Other teams
+592,2002,Group stage,China,Costa Rica,0,2,Loss,0,0,0,0,Other teams
+592,2002,Group stage,Costa Rica,China,2,0,Win,1,0,0,0,Other teams
+593,2002,Group stage,Japan,Belgium,2,2,Draw,0,0,0,1,Host
+593,2002,Group stage,Belgium,Japan,2,2,Draw,0,0,0,0,Other teams
+594,2002,Group stage,South Korea,Poland,2,0,Win,1,0,0,1,Host
+594,2002,Group stage,Poland,South Korea,0,2,Loss,0,0,0,0,Other teams
+595,2002,Group stage,Russia,Tunisia,2,0,Win,1,0,0,0,Other teams
+595,2002,Group stage,Tunisia,Russia,0,2,Loss,0,0,0,0,Other teams
+596,2002,Group stage,United States,Portugal,3,2,Win,1,0,0,0,Other teams
+596,2002,Group stage,Portugal,United States,2,3,Loss,0,0,0,0,Other teams
+597,2002,Group stage,Germany,Republic of Ireland,1,1,Draw,0,0,0,0,Other teams
+597,2002,Group stage,Republic of Ireland,Germany,1,1,Draw,0,0,0,0,Other teams
+598,2002,Group stage,Denmark,Senegal,1,1,Draw,0,0,0,0,Other teams
+598,2002,Group stage,Senegal,Denmark,1,1,Draw,0,0,0,0,Other teams
+599,2002,Group stage,Cameroon,Saudi Arabia,1,0,Win,1,0,0,0,Other teams
+599,2002,Group stage,Saudi Arabia,Cameroon,0,1,Loss,0,0,0,0,Other teams
+600,2002,Group stage,France,Uruguay,0,0,Draw,0,0,0,0,Other teams
+600,2002,Group stage,Uruguay,France,0,0,Draw,0,0,0,0,Other teams
+601,2002,Group stage,Sweden,Nigeria,2,1,Win,1,0,0,0,Other teams
+601,2002,Group stage,Nigeria,Sweden,1,2,Loss,0,0,0,0,Other teams
+602,2002,Group stage,Spain,Paraguay,3,1,Win,1,0,0,0,Other teams
+602,2002,Group stage,Paraguay,Spain,1,3,Loss,0,0,0,0,Other teams
+603,2002,Group stage,Argentina,England,0,1,Loss,0,0,0,0,Other teams
+603,2002,Group stage,England,Argentina,1,0,Win,1,0,0,0,Other teams
+604,2002,Group stage,South Africa,Slovenia,1,0,Win,1,0,0,0,Other teams
+604,2002,Group stage,Slovenia,South Africa,0,1,Loss,0,0,0,0,Other teams
+605,2002,Group stage,Italy,Croatia,1,2,Loss,0,0,0,0,Other teams
+605,2002,Group stage,Croatia,Italy,2,1,Win,1,0,0,0,Other teams
+606,2002,Group stage,Brazil,China,4,0,Win,1,0,0,0,Other teams
+606,2002,Group stage,China,Brazil,0,4,Loss,0,0,0,0,Other teams
+607,2002,Group stage,Mexico,Ecuador,2,1,Win,1,0,0,0,Other teams
+607,2002,Group stage,Ecuador,Mexico,1,2,Loss,0,0,0,0,Other teams
+608,2002,Group stage,Costa Rica,Turkey,1,1,Draw,0,0,0,0,Other teams
+608,2002,Group stage,Turkey,Costa Rica,1,1,Draw,0,0,0,0,Other teams
+609,2002,Group stage,Japan,Russia,1,0,Win,1,0,0,1,Host
+609,2002,Group stage,Russia,Japan,0,1,Loss,0,0,0,0,Other teams
+610,2002,Group stage,South Korea,United States,1,1,Draw,0,0,0,1,Host
+610,2002,Group stage,United States,South Korea,1,1,Draw,0,0,0,0,Other teams
+611,2002,Group stage,Tunisia,Belgium,1,1,Draw,0,0,0,0,Other teams
+611,2002,Group stage,Belgium,Tunisia,1,1,Draw,0,0,0,0,Other teams
+612,2002,Group stage,Portugal,Poland,4,0,Win,1,0,0,0,Other teams
+612,2002,Group stage,Poland,Portugal,0,4,Loss,0,0,0,0,Other teams
+613,2002,Group stage,Denmark,France,2,0,Win,1,0,0,0,Other teams
+613,2002,Group stage,France,Denmark,0,2,Loss,0,0,0,0,Other teams
+614,2002,Group stage,Senegal,Uruguay,3,3,Draw,0,0,0,0,Other teams
+614,2002,Group stage,Uruguay,Senegal,3,3,Draw,0,0,0,0,Other teams
+615,2002,Group stage,Saudi Arabia,Republic of Ireland,0,3,Loss,0,0,0,0,Other teams
+615,2002,Group stage,Republic of Ireland,Saudi Arabia,3,0,Win,1,0,0,0,Other teams
+616,2002,Group stage,Cameroon,Germany,0,2,Loss,0,0,0,0,Other teams
+616,2002,Group stage,Germany,Cameroon,2,0,Win,1,0,0,0,Other teams
+617,2002,Group stage,Sweden,Argentina,1,1,Draw,0,0,0,0,Other teams
+617,2002,Group stage,Argentina,Sweden,1,1,Draw,0,0,0,0,Other teams
+618,2002,Group stage,Nigeria,England,0,0,Draw,0,0,0,0,Other teams
+618,2002,Group stage,England,Nigeria,0,0,Draw,0,0,0,0,Other teams
+619,2002,Group stage,Slovenia,Paraguay,1,3,Loss,0,0,0,0,Other teams
+619,2002,Group stage,Paraguay,Slovenia,3,1,Win,1,0,0,0,Other teams
+620,2002,Group stage,South Africa,Spain,2,3,Loss,0,0,0,0,Other teams
+620,2002,Group stage,Spain,South Africa,3,2,Win,1,0,0,0,Other teams
+621,2002,Group stage,Costa Rica,Brazil,2,5,Loss,0,0,0,0,Other teams
+621,2002,Group stage,Brazil,Costa Rica,5,2,Win,1,0,0,0,Other teams
+622,2002,Group stage,Turkey,China,3,0,Win,1,0,0,0,Other teams
+622,2002,Group stage,China,Turkey,0,3,Loss,0,0,0,0,Other teams
+623,2002,Group stage,Ecuador,Croatia,1,0,Win,1,0,0,0,Other teams
+623,2002,Group stage,Croatia,Ecuador,0,1,Loss,0,0,0,0,Other teams
+624,2002,Group stage,Mexico,Italy,1,1,Draw,0,0,0,0,Other teams
+624,2002,Group stage,Italy,Mexico,1,1,Draw,0,0,0,0,Other teams
+625,2002,Group stage,Japan,Tunisia,2,0,Win,1,0,0,1,Host
+625,2002,Group stage,Tunisia,Japan,0,2,Loss,0,0,0,0,Other teams
+626,2002,Group stage,Belgium,Russia,3,2,Win,1,0,0,0,Other teams
+626,2002,Group stage,Russia,Belgium,2,3,Loss,0,0,0,0,Other teams
+627,2002,Group stage,South Korea,Portugal,1,0,Win,1,0,0,1,Host
+627,2002,Group stage,Portugal,South Korea,0,1,Loss,0,0,0,0,Other teams
+628,2002,Group stage,Poland,United States,3,1,Win,1,0,0,0,Other teams
+628,2002,Group stage,United States,Poland,1,3,Loss,0,0,0,0,Other teams
+629,2002,Round of 16,Germany,Paraguay,1,0,Win,1,0,0,0,Other teams
+629,2002,Round of 16,Paraguay,Germany,0,1,Loss,0,0,0,0,Other teams
+630,2002,Round of 16,Denmark,England,0,3,Loss,0,0,0,0,Other teams
+630,2002,Round of 16,England,Denmark,3,0,Win,1,0,0,0,Other teams
+631,2002,Round of 16,Sweden,Senegal,1,2,Loss,0,0,0,0,Other teams
+631,2002,Round of 16,Senegal,Sweden,2,1,Win,1,0,0,0,Other teams
+632,2002,Round of 16,Spain,Republic of Ireland,1,1,Draw,0,1,1,0,Other teams
+632,2002,Round of 16,Republic of Ireland,Spain,1,1,Draw,0,0,1,0,Other teams
+633,2002,Round of 16,Mexico,United States,0,2,Loss,0,0,0,0,Other teams
+633,2002,Round of 16,United States,Mexico,2,0,Win,1,0,0,0,Other teams
+634,2002,Round of 16,Brazil,Belgium,2,0,Win,1,0,0,0,Other teams
+634,2002,Round of 16,Belgium,Brazil,0,2,Loss,0,0,0,0,Other teams
+635,2002,Round of 16,Japan,Turkey,0,1,Loss,0,0,0,1,Host
+635,2002,Round of 16,Turkey,Japan,1,0,Win,1,0,0,0,Other teams
+636,2002,Round of 16,South Korea,Italy,2,1,Win,1,0,0,1,Host
+636,2002,Round of 16,Italy,South Korea,1,2,Loss,0,0,0,0,Other teams
+637,2002,Quarter-finals,England,Brazil,1,2,Loss,0,0,0,0,Other teams
+637,2002,Quarter-finals,Brazil,England,2,1,Win,1,0,0,0,Other teams
+638,2002,Quarter-finals,Germany,United States,1,0,Win,1,0,0,0,Other teams
+638,2002,Quarter-finals,United States,Germany,0,1,Loss,0,0,0,0,Other teams
+639,2002,Quarter-finals,South Korea,Spain,0,0,Draw,0,1,1,1,Host
+639,2002,Quarter-finals,Spain,South Korea,0,0,Draw,0,0,1,0,Other teams
+640,2002,Quarter-finals,Senegal,Turkey,0,1,Loss,0,0,0,0,Other teams
+640,2002,Quarter-finals,Turkey,Senegal,1,0,Win,1,0,0,0,Other teams
+641,2002,Semi-finals,South Korea,Germany,0,1,Loss,0,0,0,1,Host
+641,2002,Semi-finals,Germany,South Korea,1,0,Win,1,0,0,0,Other teams
+642,2002,Semi-finals,Brazil,Turkey,1,0,Win,1,0,0,0,Other teams
+642,2002,Semi-finals,Turkey,Brazil,0,1,Loss,0,0,0,0,Other teams
+643,2002,Third place,South Korea,Turkey,2,3,Loss,0,0,0,1,Host
+643,2002,Third place,Turkey,South Korea,3,2,Win,1,0,0,0,Other teams
+644,2002,Final,Germany,Brazil,0,2,Loss,0,0,0,0,Other teams
+644,2002,Final,Brazil,Germany,2,0,Win,1,0,0,0,Other teams
+645,2006,Group stage,Germany,Costa Rica,4,2,Win,1,0,0,1,Host
+645,2006,Group stage,Costa Rica,Germany,2,4,Loss,0,0,0,0,Other teams
+646,2006,Group stage,Poland,Ecuador,0,2,Loss,0,0,0,0,Other teams
+646,2006,Group stage,Ecuador,Poland,2,0,Win,1,0,0,0,Other teams
+647,2006,Group stage,England,Paraguay,1,0,Win,1,0,0,0,Other teams
+647,2006,Group stage,Paraguay,England,0,1,Loss,0,0,0,0,Other teams
+648,2006,Group stage,Trinidad and Tobago,Sweden,0,0,Draw,0,0,0,0,Other teams
+648,2006,Group stage,Sweden,Trinidad and Tobago,0,0,Draw,0,0,0,0,Other teams
+649,2006,Group stage,Argentina,Ivory Coast,2,1,Win,1,0,0,0,Other teams
+649,2006,Group stage,Ivory Coast,Argentina,1,2,Loss,0,0,0,0,Other teams
+650,2006,Group stage,Serbia,Netherlands,0,1,Loss,0,0,0,0,Other teams
+650,2006,Group stage,Netherlands,Serbia,1,0,Win,1,0,0,0,Other teams
+651,2006,Group stage,Mexico,Iran,3,1,Win,1,0,0,0,Other teams
+651,2006,Group stage,Iran,Mexico,1,3,Loss,0,0,0,0,Other teams
+652,2006,Group stage,Angola,Portugal,0,1,Loss,0,0,0,0,Other teams
+652,2006,Group stage,Portugal,Angola,1,0,Win,1,0,0,0,Other teams
+653,2006,Group stage,Australia,Japan,3,1,Win,1,0,0,0,Other teams
+653,2006,Group stage,Japan,Australia,1,3,Loss,0,0,0,0,Other teams
+654,2006,Group stage,United States,Czech Republic,0,3,Loss,0,0,0,0,Other teams
+654,2006,Group stage,Czech Republic,United States,3,0,Win,1,0,0,0,Other teams
+655,2006,Group stage,Italy,Ghana,2,0,Win,1,0,0,0,Other teams
+655,2006,Group stage,Ghana,Italy,0,2,Loss,0,0,0,0,Other teams
+656,2006,Group stage,South Korea,Togo,2,1,Win,1,0,0,0,Other teams
+656,2006,Group stage,Togo,South Korea,1,2,Loss,0,0,0,0,Other teams
+657,2006,Group stage,France,Switzerland,0,0,Draw,0,0,0,0,Other teams
+657,2006,Group stage,Switzerland,France,0,0,Draw,0,0,0,0,Other teams
+658,2006,Group stage,Brazil,Croatia,1,0,Win,1,0,0,0,Other teams
+658,2006,Group stage,Croatia,Brazil,0,1,Loss,0,0,0,0,Other teams
+659,2006,Group stage,Spain,Ukraine,4,0,Win,1,0,0,0,Other teams
+659,2006,Group stage,Ukraine,Spain,0,4,Loss,0,0,0,0,Other teams
+660,2006,Group stage,Tunisia,Saudi Arabia,2,2,Draw,0,0,0,0,Other teams
+660,2006,Group stage,Saudi Arabia,Tunisia,2,2,Draw,0,0,0,0,Other teams
+661,2006,Group stage,Germany,Poland,1,0,Win,1,0,0,1,Host
+661,2006,Group stage,Poland,Germany,0,1,Loss,0,0,0,0,Other teams
+662,2006,Group stage,Ecuador,Costa Rica,3,0,Win,1,0,0,0,Other teams
+662,2006,Group stage,Costa Rica,Ecuador,0,3,Loss,0,0,0,0,Other teams
+663,2006,Group stage,England,Trinidad and Tobago,2,0,Win,1,0,0,0,Other teams
+663,2006,Group stage,Trinidad and Tobago,England,0,2,Loss,0,0,0,0,Other teams
+664,2006,Group stage,Sweden,Paraguay,1,0,Win,1,0,0,0,Other teams
+664,2006,Group stage,Paraguay,Sweden,0,1,Loss,0,0,0,0,Other teams
+665,2006,Group stage,Argentina,Serbia,6,0,Win,1,0,0,0,Other teams
+665,2006,Group stage,Serbia,Argentina,0,6,Loss,0,0,0,0,Other teams
+666,2006,Group stage,Netherlands,Ivory Coast,2,1,Win,1,0,0,0,Other teams
+666,2006,Group stage,Ivory Coast,Netherlands,1,2,Loss,0,0,0,0,Other teams
+667,2006,Group stage,Mexico,Angola,0,0,Draw,0,0,0,0,Other teams
+667,2006,Group stage,Angola,Mexico,0,0,Draw,0,0,0,0,Other teams
+668,2006,Group stage,Portugal,Iran,2,0,Win,1,0,0,0,Other teams
+668,2006,Group stage,Iran,Portugal,0,2,Loss,0,0,0,0,Other teams
+669,2006,Group stage,Czech Republic,Ghana,0,2,Loss,0,0,0,0,Other teams
+669,2006,Group stage,Ghana,Czech Republic,2,0,Win,1,0,0,0,Other teams
+670,2006,Group stage,Italy,United States,1,1,Draw,0,0,0,0,Other teams
+670,2006,Group stage,United States,Italy,1,1,Draw,0,0,0,0,Other teams
+671,2006,Group stage,Japan,Croatia,0,0,Draw,0,0,0,0,Other teams
+671,2006,Group stage,Croatia,Japan,0,0,Draw,0,0,0,0,Other teams
+672,2006,Group stage,Brazil,Australia,2,0,Win,1,0,0,0,Other teams
+672,2006,Group stage,Australia,Brazil,0,2,Loss,0,0,0,0,Other teams
+673,2006,Group stage,France,South Korea,1,1,Draw,0,0,0,0,Other teams
+673,2006,Group stage,South Korea,France,1,1,Draw,0,0,0,0,Other teams
+674,2006,Group stage,Togo,Switzerland,0,2,Loss,0,0,0,0,Other teams
+674,2006,Group stage,Switzerland,Togo,2,0,Win,1,0,0,0,Other teams
+675,2006,Group stage,Saudi Arabia,Ukraine,0,4,Loss,0,0,0,0,Other teams
+675,2006,Group stage,Ukraine,Saudi Arabia,4,0,Win,1,0,0,0,Other teams
+676,2006,Group stage,Spain,Tunisia,3,1,Win,1,0,0,0,Other teams
+676,2006,Group stage,Tunisia,Spain,1,3,Loss,0,0,0,0,Other teams
+677,2006,Group stage,Germany,Ecuador,3,0,Win,1,0,0,1,Host
+677,2006,Group stage,Ecuador,Germany,0,3,Loss,0,0,0,0,Other teams
+678,2006,Group stage,Costa Rica,Poland,1,2,Loss,0,0,0,0,Other teams
+678,2006,Group stage,Poland,Costa Rica,2,1,Win,1,0,0,0,Other teams
+679,2006,Group stage,Sweden,England,2,2,Draw,0,0,0,0,Other teams
+679,2006,Group stage,England,Sweden,2,2,Draw,0,0,0,0,Other teams
+680,2006,Group stage,Paraguay,Trinidad and Tobago,2,0,Win,1,0,0,0,Other teams
+680,2006,Group stage,Trinidad and Tobago,Paraguay,0,2,Loss,0,0,0,0,Other teams
+681,2006,Group stage,Iran,Angola,1,1,Draw,0,0,0,0,Other teams
+681,2006,Group stage,Angola,Iran,1,1,Draw,0,0,0,0,Other teams
+682,2006,Group stage,Portugal,Mexico,2,1,Win,1,0,0,0,Other teams
+682,2006,Group stage,Mexico,Portugal,1,2,Loss,0,0,0,0,Other teams
+683,2006,Group stage,Netherlands,Argentina,0,0,Draw,0,0,0,0,Other teams
+683,2006,Group stage,Argentina,Netherlands,0,0,Draw,0,0,0,0,Other teams
+684,2006,Group stage,Ivory Coast,Serbia,3,2,Win,1,0,0,0,Other teams
+684,2006,Group stage,Serbia,Ivory Coast,2,3,Loss,0,0,0,0,Other teams
+685,2006,Group stage,Czech Republic,Italy,0,2,Loss,0,0,0,0,Other teams
+685,2006,Group stage,Italy,Czech Republic,2,0,Win,1,0,0,0,Other teams
+686,2006,Group stage,Ghana,United States,2,1,Win,1,0,0,0,Other teams
+686,2006,Group stage,United States,Ghana,1,2,Loss,0,0,0,0,Other teams
+687,2006,Group stage,Japan,Brazil,1,4,Loss,0,0,0,0,Other teams
+687,2006,Group stage,Brazil,Japan,4,1,Win,1,0,0,0,Other teams
+688,2006,Group stage,Croatia,Australia,2,2,Draw,0,0,0,0,Other teams
+688,2006,Group stage,Australia,Croatia,2,2,Draw,0,0,0,0,Other teams
+689,2006,Group stage,Ukraine,Tunisia,1,0,Win,1,0,0,0,Other teams
+689,2006,Group stage,Tunisia,Ukraine,0,1,Loss,0,0,0,0,Other teams
+690,2006,Group stage,Saudi Arabia,Spain,0,1,Loss,0,0,0,0,Other teams
+690,2006,Group stage,Spain,Saudi Arabia,1,0,Win,1,0,0,0,Other teams
+691,2006,Group stage,Togo,France,0,2,Loss,0,0,0,0,Other teams
+691,2006,Group stage,France,Togo,2,0,Win,1,0,0,0,Other teams
+692,2006,Group stage,Switzerland,South Korea,2,0,Win,1,0,0,0,Other teams
+692,2006,Group stage,South Korea,Switzerland,0,2,Loss,0,0,0,0,Other teams
+693,2006,Round of 16,Germany,Sweden,2,0,Win,1,0,0,1,Host
+693,2006,Round of 16,Sweden,Germany,0,2,Loss,0,0,0,0,Other teams
+694,2006,Round of 16,Argentina,Mexico,2,1,Win,1,0,0,0,Other teams
+694,2006,Round of 16,Mexico,Argentina,1,2,Loss,0,0,0,0,Other teams
+695,2006,Round of 16,England,Ecuador,1,0,Win,1,0,0,0,Other teams
+695,2006,Round of 16,Ecuador,England,0,1,Loss,0,0,0,0,Other teams
+696,2006,Round of 16,Portugal,Netherlands,1,0,Win,1,0,0,0,Other teams
+696,2006,Round of 16,Netherlands,Portugal,0,1,Loss,0,0,0,0,Other teams
+697,2006,Round of 16,Italy,Australia,1,0,Win,1,0,0,0,Other teams
+697,2006,Round of 16,Australia,Italy,0,1,Loss,0,0,0,0,Other teams
+698,2006,Round of 16,Switzerland,Ukraine,0,0,Draw,0,0,1,0,Other teams
+698,2006,Round of 16,Ukraine,Switzerland,0,0,Draw,0,1,1,0,Other teams
+699,2006,Round of 16,Brazil,Ghana,3,0,Win,1,0,0,0,Other teams
+699,2006,Round of 16,Ghana,Brazil,0,3,Loss,0,0,0,0,Other teams
+700,2006,Round of 16,Spain,France,1,3,Loss,0,0,0,0,Other teams
+700,2006,Round of 16,France,Spain,3,1,Win,1,0,0,0,Other teams
+701,2006,Quarter-finals,Germany,Argentina,1,1,Draw,0,1,1,1,Host
+701,2006,Quarter-finals,Argentina,Germany,1,1,Draw,0,0,1,0,Other teams
+702,2006,Quarter-finals,Italy,Ukraine,3,0,Win,1,0,0,0,Other teams
+702,2006,Quarter-finals,Ukraine,Italy,0,3,Loss,0,0,0,0,Other teams
+703,2006,Quarter-finals,England,Portugal,0,0,Draw,0,0,1,0,Other teams
+703,2006,Quarter-finals,Portugal,England,0,0,Draw,0,1,1,0,Other teams
+704,2006,Quarter-finals,Brazil,France,0,1,Loss,0,0,0,0,Other teams
+704,2006,Quarter-finals,France,Brazil,1,0,Win,1,0,0,0,Other teams
+705,2006,Semi-finals,Germany,Italy,0,2,Loss,0,0,0,1,Host
+705,2006,Semi-finals,Italy,Germany,2,0,Win,1,0,0,0,Other teams
+706,2006,Semi-finals,Portugal,France,0,1,Loss,0,0,0,0,Other teams
+706,2006,Semi-finals,France,Portugal,1,0,Win,1,0,0,0,Other teams
+707,2006,Third place,Germany,Portugal,3,1,Win,1,0,0,1,Host
+707,2006,Third place,Portugal,Germany,1,3,Loss,0,0,0,0,Other teams
+708,2006,Final,Italy,France,1,1,Draw,0,1,1,0,Other teams
+708,2006,Final,France,Italy,1,1,Draw,0,0,1,0,Other teams
+709,2010,Group stage,South Africa,Mexico,1,1,Draw,0,0,0,1,Host
+709,2010,Group stage,Mexico,South Africa,1,1,Draw,0,0,0,0,Other teams
+710,2010,Group stage,Uruguay,France,0,0,Draw,0,0,0,0,Other teams
+710,2010,Group stage,France,Uruguay,0,0,Draw,0,0,0,0,Other teams
+711,2010,Group stage,South Korea,Greece,2,0,Win,1,0,0,0,Other teams
+711,2010,Group stage,Greece,South Korea,0,2,Loss,0,0,0,0,Other teams
+712,2010,Group stage,Argentina,Nigeria,1,0,Win,1,0,0,0,Other teams
+712,2010,Group stage,Nigeria,Argentina,0,1,Loss,0,0,0,0,Other teams
+713,2010,Group stage,England,United States,1,1,Draw,0,0,0,0,Other teams
+713,2010,Group stage,United States,England,1,1,Draw,0,0,0,0,Other teams
+714,2010,Group stage,Algeria,Slovenia,0,1,Loss,0,0,0,0,Other teams
+714,2010,Group stage,Slovenia,Algeria,1,0,Win,1,0,0,0,Other teams
+715,2010,Group stage,Serbia,Ghana,0,1,Loss,0,0,0,0,Other teams
+715,2010,Group stage,Ghana,Serbia,1,0,Win,1,0,0,0,Other teams
+716,2010,Group stage,Germany,Australia,4,0,Win,1,0,0,0,Other teams
+716,2010,Group stage,Australia,Germany,0,4,Loss,0,0,0,0,Other teams
+717,2010,Group stage,Netherlands,Denmark,2,0,Win,1,0,0,0,Other teams
+717,2010,Group stage,Denmark,Netherlands,0,2,Loss,0,0,0,0,Other teams
+718,2010,Group stage,Japan,Cameroon,1,0,Win,1,0,0,0,Other teams
+718,2010,Group stage,Cameroon,Japan,0,1,Loss,0,0,0,0,Other teams
+719,2010,Group stage,Italy,Paraguay,1,1,Draw,0,0,0,0,Other teams
+719,2010,Group stage,Paraguay,Italy,1,1,Draw,0,0,0,0,Other teams
+720,2010,Group stage,New Zealand,Slovakia,1,1,Draw,0,0,0,0,Other teams
+720,2010,Group stage,Slovakia,New Zealand,1,1,Draw,0,0,0,0,Other teams
+721,2010,Group stage,Ivory Coast,Portugal,0,0,Draw,0,0,0,0,Other teams
+721,2010,Group stage,Portugal,Ivory Coast,0,0,Draw,0,0,0,0,Other teams
+722,2010,Group stage,Brazil,North Korea,2,1,Win,1,0,0,0,Other teams
+722,2010,Group stage,North Korea,Brazil,1,2,Loss,0,0,0,0,Other teams
+723,2010,Group stage,Honduras,Chile,0,1,Loss,0,0,0,0,Other teams
+723,2010,Group stage,Chile,Honduras,1,0,Win,1,0,0,0,Other teams
+724,2010,Group stage,Spain,Switzerland,0,1,Loss,0,0,0,0,Other teams
+724,2010,Group stage,Switzerland,Spain,1,0,Win,1,0,0,0,Other teams
+725,2010,Group stage,South Africa,Uruguay,0,3,Loss,0,0,0,1,Host
+725,2010,Group stage,Uruguay,South Africa,3,0,Win,1,0,0,0,Other teams
+726,2010,Group stage,Argentina,South Korea,4,1,Win,1,0,0,0,Other teams
+726,2010,Group stage,South Korea,Argentina,1,4,Loss,0,0,0,0,Other teams
+727,2010,Group stage,Greece,Nigeria,2,1,Win,1,0,0,0,Other teams
+727,2010,Group stage,Nigeria,Greece,1,2,Loss,0,0,0,0,Other teams
+728,2010,Group stage,France,Mexico,0,2,Loss,0,0,0,0,Other teams
+728,2010,Group stage,Mexico,France,2,0,Win,1,0,0,0,Other teams
+729,2010,Group stage,Germany,Serbia,0,1,Loss,0,0,0,0,Other teams
+729,2010,Group stage,Serbia,Germany,1,0,Win,1,0,0,0,Other teams
+730,2010,Group stage,Slovenia,United States,2,2,Draw,0,0,0,0,Other teams
+730,2010,Group stage,United States,Slovenia,2,2,Draw,0,0,0,0,Other teams
+731,2010,Group stage,England,Algeria,0,0,Draw,0,0,0,0,Other teams
+731,2010,Group stage,Algeria,England,0,0,Draw,0,0,0,0,Other teams
+732,2010,Group stage,Netherlands,Japan,1,0,Win,1,0,0,0,Other teams
+732,2010,Group stage,Japan,Netherlands,0,1,Loss,0,0,0,0,Other teams
+733,2010,Group stage,Ghana,Australia,1,1,Draw,0,0,0,0,Other teams
+733,2010,Group stage,Australia,Ghana,1,1,Draw,0,0,0,0,Other teams
+734,2010,Group stage,Cameroon,Denmark,1,2,Loss,0,0,0,0,Other teams
+734,2010,Group stage,Denmark,Cameroon,2,1,Win,1,0,0,0,Other teams
+735,2010,Group stage,Slovakia,Paraguay,0,2,Loss,0,0,0,0,Other teams
+735,2010,Group stage,Paraguay,Slovakia,2,0,Win,1,0,0,0,Other teams
+736,2010,Group stage,Italy,New Zealand,1,1,Draw,0,0,0,0,Other teams
+736,2010,Group stage,New Zealand,Italy,1,1,Draw,0,0,0,0,Other teams
+737,2010,Group stage,Brazil,Ivory Coast,3,1,Win,1,0,0,0,Other teams
+737,2010,Group stage,Ivory Coast,Brazil,1,3,Loss,0,0,0,0,Other teams
+738,2010,Group stage,Portugal,North Korea,7,0,Win,1,0,0,0,Other teams
+738,2010,Group stage,North Korea,Portugal,0,7,Loss,0,0,0,0,Other teams
+739,2010,Group stage,Chile,Switzerland,1,0,Win,1,0,0,0,Other teams
+739,2010,Group stage,Switzerland,Chile,0,1,Loss,0,0,0,0,Other teams
+740,2010,Group stage,Spain,Honduras,2,0,Win,1,0,0,0,Other teams
+740,2010,Group stage,Honduras,Spain,0,2,Loss,0,0,0,0,Other teams
+741,2010,Group stage,Mexico,Uruguay,0,1,Loss,0,0,0,0,Other teams
+741,2010,Group stage,Uruguay,Mexico,1,0,Win,1,0,0,0,Other teams
+742,2010,Group stage,South Africa,France,2,1,Win,1,0,0,1,Host
+742,2010,Group stage,France,South Africa,1,2,Loss,0,0,0,0,Other teams
+743,2010,Group stage,Nigeria,South Korea,2,2,Draw,0,0,0,0,Other teams
+743,2010,Group stage,South Korea,Nigeria,2,2,Draw,0,0,0,0,Other teams
+744,2010,Group stage,Greece,Argentina,0,2,Loss,0,0,0,0,Other teams
+744,2010,Group stage,Argentina,Greece,2,0,Win,1,0,0,0,Other teams
+745,2010,Group stage,Slovenia,England,0,1,Loss,0,0,0,0,Other teams
+745,2010,Group stage,England,Slovenia,1,0,Win,1,0,0,0,Other teams
+746,2010,Group stage,United States,Algeria,1,0,Win,1,0,0,0,Other teams
+746,2010,Group stage,Algeria,United States,0,1,Loss,0,0,0,0,Other teams
+747,2010,Group stage,Ghana,Germany,0,1,Loss,0,0,0,0,Other teams
+747,2010,Group stage,Germany,Ghana,1,0,Win,1,0,0,0,Other teams
+748,2010,Group stage,Australia,Serbia,2,1,Win,1,0,0,0,Other teams
+748,2010,Group stage,Serbia,Australia,1,2,Loss,0,0,0,0,Other teams
+749,2010,Group stage,Slovakia,Italy,3,2,Win,1,0,0,0,Other teams
+749,2010,Group stage,Italy,Slovakia,2,3,Loss,0,0,0,0,Other teams
+750,2010,Group stage,Paraguay,New Zealand,0,0,Draw,0,0,0,0,Other teams
+750,2010,Group stage,New Zealand,Paraguay,0,0,Draw,0,0,0,0,Other teams
+751,2010,Group stage,Denmark,Japan,1,3,Loss,0,0,0,0,Other teams
+751,2010,Group stage,Japan,Denmark,3,1,Win,1,0,0,0,Other teams
+752,2010,Group stage,Cameroon,Netherlands,1,2,Loss,0,0,0,0,Other teams
+752,2010,Group stage,Netherlands,Cameroon,2,1,Win,1,0,0,0,Other teams
+753,2010,Group stage,Portugal,Brazil,0,0,Draw,0,0,0,0,Other teams
+753,2010,Group stage,Brazil,Portugal,0,0,Draw,0,0,0,0,Other teams
+754,2010,Group stage,North Korea,Ivory Coast,0,3,Loss,0,0,0,0,Other teams
+754,2010,Group stage,Ivory Coast,North Korea,3,0,Win,1,0,0,0,Other teams
+755,2010,Group stage,Chile,Spain,1,2,Loss,0,0,0,0,Other teams
+755,2010,Group stage,Spain,Chile,2,1,Win,1,0,0,0,Other teams
+756,2010,Group stage,Switzerland,Honduras,0,0,Draw,0,0,0,0,Other teams
+756,2010,Group stage,Honduras,Switzerland,0,0,Draw,0,0,0,0,Other teams
+757,2010,Round of 16,Uruguay,South Korea,2,1,Win,1,0,0,0,Other teams
+757,2010,Round of 16,South Korea,Uruguay,1,2,Loss,0,0,0,0,Other teams
+758,2010,Round of 16,United States,Ghana,1,2,Loss,0,0,0,0,Other teams
+758,2010,Round of 16,Ghana,United States,2,1,Win,1,0,0,0,Other teams
+759,2010,Round of 16,Germany,England,4,1,Win,1,0,0,0,Other teams
+759,2010,Round of 16,England,Germany,1,4,Loss,0,0,0,0,Other teams
+760,2010,Round of 16,Argentina,Mexico,3,1,Win,1,0,0,0,Other teams
+760,2010,Round of 16,Mexico,Argentina,1,3,Loss,0,0,0,0,Other teams
+761,2010,Round of 16,Netherlands,Slovakia,2,1,Win,1,0,0,0,Other teams
+761,2010,Round of 16,Slovakia,Netherlands,1,2,Loss,0,0,0,0,Other teams
+762,2010,Round of 16,Brazil,Chile,3,0,Win,1,0,0,0,Other teams
+762,2010,Round of 16,Chile,Brazil,0,3,Loss,0,0,0,0,Other teams
+763,2010,Round of 16,Paraguay,Japan,0,0,Draw,0,1,1,0,Other teams
+763,2010,Round of 16,Japan,Paraguay,0,0,Draw,0,0,1,0,Other teams
+764,2010,Round of 16,Spain,Portugal,1,0,Win,1,0,0,0,Other teams
+764,2010,Round of 16,Portugal,Spain,0,1,Loss,0,0,0,0,Other teams
+765,2010,Quarter-finals,Netherlands,Brazil,2,1,Win,1,0,0,0,Other teams
+765,2010,Quarter-finals,Brazil,Netherlands,1,2,Loss,0,0,0,0,Other teams
+766,2010,Quarter-finals,Uruguay,Ghana,1,1,Draw,0,1,1,0,Other teams
+766,2010,Quarter-finals,Ghana,Uruguay,1,1,Draw,0,0,1,0,Other teams
+767,2010,Quarter-finals,Argentina,Germany,0,4,Loss,0,0,0,0,Other teams
+767,2010,Quarter-finals,Germany,Argentina,4,0,Win,1,0,0,0,Other teams
+768,2010,Quarter-finals,Paraguay,Spain,0,1,Loss,0,0,0,0,Other teams
+768,2010,Quarter-finals,Spain,Paraguay,1,0,Win,1,0,0,0,Other teams
+769,2010,Semi-finals,Uruguay,Netherlands,2,3,Loss,0,0,0,0,Other teams
+769,2010,Semi-finals,Netherlands,Uruguay,3,2,Win,1,0,0,0,Other teams
+770,2010,Semi-finals,Germany,Spain,0,1,Loss,0,0,0,0,Other teams
+770,2010,Semi-finals,Spain,Germany,1,0,Win,1,0,0,0,Other teams
+771,2010,Third place,Uruguay,Germany,2,3,Loss,0,0,0,0,Other teams
+771,2010,Third place,Germany,Uruguay,3,2,Win,1,0,0,0,Other teams
+772,2010,Final,Netherlands,Spain,0,1,Loss,0,0,0,0,Other teams
+772,2010,Final,Spain,Netherlands,1,0,Win,1,0,0,0,Other teams
+773,2014,Group stage,Brazil,Croatia,3,1,Win,1,0,0,1,Host
+773,2014,Group stage,Croatia,Brazil,1,3,Loss,0,0,0,0,Other teams
+774,2014,Group stage,Mexico,Cameroon,1,0,Win,1,0,0,0,Other teams
+774,2014,Group stage,Cameroon,Mexico,0,1,Loss,0,0,0,0,Other teams
+775,2014,Group stage,Spain,Netherlands,1,5,Loss,0,0,0,0,Other teams
+775,2014,Group stage,Netherlands,Spain,5,1,Win,1,0,0,0,Other teams
+776,2014,Group stage,Chile,Australia,3,1,Win,1,0,0,0,Other teams
+776,2014,Group stage,Australia,Chile,1,3,Loss,0,0,0,0,Other teams
+777,2014,Group stage,Colombia,Greece,3,0,Win,1,0,0,0,Other teams
+777,2014,Group stage,Greece,Colombia,0,3,Loss,0,0,0,0,Other teams
+778,2014,Group stage,Uruguay,Costa Rica,1,3,Loss,0,0,0,0,Other teams
+778,2014,Group stage,Costa Rica,Uruguay,3,1,Win,1,0,0,0,Other teams
+779,2014,Group stage,England,Italy,1,2,Loss,0,0,0,0,Other teams
+779,2014,Group stage,Italy,England,2,1,Win,1,0,0,0,Other teams
+780,2014,Group stage,Ivory Coast,Japan,2,1,Win,1,0,0,0,Other teams
+780,2014,Group stage,Japan,Ivory Coast,1,2,Loss,0,0,0,0,Other teams
+781,2014,Group stage,Switzerland,Ecuador,2,1,Win,1,0,0,0,Other teams
+781,2014,Group stage,Ecuador,Switzerland,1,2,Loss,0,0,0,0,Other teams
+782,2014,Group stage,France,Honduras,3,0,Win,1,0,0,0,Other teams
+782,2014,Group stage,Honduras,France,0,3,Loss,0,0,0,0,Other teams
+783,2014,Group stage,Argentina,Bosnia and Herzegovina,2,1,Win,1,0,0,0,Other teams
+783,2014,Group stage,Bosnia and Herzegovina,Argentina,1,2,Loss,0,0,0,0,Other teams
+784,2014,Group stage,Germany,Portugal,4,0,Win,1,0,0,0,Other teams
+784,2014,Group stage,Portugal,Germany,0,4,Loss,0,0,0,0,Other teams
+785,2014,Group stage,Iran,Nigeria,0,0,Draw,0,0,0,0,Other teams
+785,2014,Group stage,Nigeria,Iran,0,0,Draw,0,0,0,0,Other teams
+786,2014,Group stage,Ghana,United States,1,2,Loss,0,0,0,0,Other teams
+786,2014,Group stage,United States,Ghana,2,1,Win,1,0,0,0,Other teams
+787,2014,Group stage,Belgium,Algeria,2,1,Win,1,0,0,0,Other teams
+787,2014,Group stage,Algeria,Belgium,1,2,Loss,0,0,0,0,Other teams
+788,2014,Group stage,Brazil,Mexico,0,0,Draw,0,0,0,1,Host
+788,2014,Group stage,Mexico,Brazil,0,0,Draw,0,0,0,0,Other teams
+789,2014,Group stage,Russia,South Korea,1,1,Draw,0,0,0,0,Other teams
+789,2014,Group stage,South Korea,Russia,1,1,Draw,0,0,0,0,Other teams
+790,2014,Group stage,Australia,Netherlands,2,3,Loss,0,0,0,0,Other teams
+790,2014,Group stage,Netherlands,Australia,3,2,Win,1,0,0,0,Other teams
+791,2014,Group stage,Spain,Chile,0,2,Loss,0,0,0,0,Other teams
+791,2014,Group stage,Chile,Spain,2,0,Win,1,0,0,0,Other teams
+792,2014,Group stage,Cameroon,Croatia,0,4,Loss,0,0,0,0,Other teams
+792,2014,Group stage,Croatia,Cameroon,4,0,Win,1,0,0,0,Other teams
+793,2014,Group stage,Colombia,Ivory Coast,2,1,Win,1,0,0,0,Other teams
+793,2014,Group stage,Ivory Coast,Colombia,1,2,Loss,0,0,0,0,Other teams
+794,2014,Group stage,Uruguay,England,2,1,Win,1,0,0,0,Other teams
+794,2014,Group stage,England,Uruguay,1,2,Loss,0,0,0,0,Other teams
+795,2014,Group stage,Japan,Greece,0,0,Draw,0,0,0,0,Other teams
+795,2014,Group stage,Greece,Japan,0,0,Draw,0,0,0,0,Other teams
+796,2014,Group stage,Italy,Costa Rica,0,1,Loss,0,0,0,0,Other teams
+796,2014,Group stage,Costa Rica,Italy,1,0,Win,1,0,0,0,Other teams
+797,2014,Group stage,Switzerland,France,2,5,Loss,0,0,0,0,Other teams
+797,2014,Group stage,France,Switzerland,5,2,Win,1,0,0,0,Other teams
+798,2014,Group stage,Honduras,Ecuador,1,2,Loss,0,0,0,0,Other teams
+798,2014,Group stage,Ecuador,Honduras,2,1,Win,1,0,0,0,Other teams
+799,2014,Group stage,Argentina,Iran,1,0,Win,1,0,0,0,Other teams
+799,2014,Group stage,Iran,Argentina,0,1,Loss,0,0,0,0,Other teams
+800,2014,Group stage,Germany,Ghana,2,2,Draw,0,0,0,0,Other teams
+800,2014,Group stage,Ghana,Germany,2,2,Draw,0,0,0,0,Other teams
+801,2014,Group stage,Nigeria,Bosnia and Herzegovina,1,0,Win,1,0,0,0,Other teams
+801,2014,Group stage,Bosnia and Herzegovina,Nigeria,0,1,Loss,0,0,0,0,Other teams
+802,2014,Group stage,Belgium,Russia,1,0,Win,1,0,0,0,Other teams
+802,2014,Group stage,Russia,Belgium,0,1,Loss,0,0,0,0,Other teams
+803,2014,Group stage,South Korea,Algeria,2,4,Loss,0,0,0,0,Other teams
+803,2014,Group stage,Algeria,South Korea,4,2,Win,1,0,0,0,Other teams
+804,2014,Group stage,United States,Portugal,2,2,Draw,0,0,0,0,Other teams
+804,2014,Group stage,Portugal,United States,2,2,Draw,0,0,0,0,Other teams
+805,2014,Group stage,Australia,Spain,0,3,Loss,0,0,0,0,Other teams
+805,2014,Group stage,Spain,Australia,3,0,Win,1,0,0,0,Other teams
+806,2014,Group stage,Netherlands,Chile,2,0,Win,1,0,0,0,Other teams
+806,2014,Group stage,Chile,Netherlands,0,2,Loss,0,0,0,0,Other teams
+807,2014,Group stage,Brazil,Cameroon,4,1,Win,1,0,0,1,Host
+807,2014,Group stage,Cameroon,Brazil,1,4,Loss,0,0,0,0,Other teams
+808,2014,Group stage,Croatia,Mexico,1,3,Loss,0,0,0,0,Other teams
+808,2014,Group stage,Mexico,Croatia,3,1,Win,1,0,0,0,Other teams
+809,2014,Group stage,Italy,Uruguay,0,1,Loss,0,0,0,0,Other teams
+809,2014,Group stage,Uruguay,Italy,1,0,Win,1,0,0,0,Other teams
+810,2014,Group stage,Costa Rica,England,0,0,Draw,0,0,0,0,Other teams
+810,2014,Group stage,England,Costa Rica,0,0,Draw,0,0,0,0,Other teams
+811,2014,Group stage,Japan,Colombia,1,4,Loss,0,0,0,0,Other teams
+811,2014,Group stage,Colombia,Japan,4,1,Win,1,0,0,0,Other teams
+812,2014,Group stage,Greece,Ivory Coast,2,1,Win,1,0,0,0,Other teams
+812,2014,Group stage,Ivory Coast,Greece,1,2,Loss,0,0,0,0,Other teams
+813,2014,Group stage,Nigeria,Argentina,2,3,Loss,0,0,0,0,Other teams
+813,2014,Group stage,Argentina,Nigeria,3,2,Win,1,0,0,0,Other teams
+814,2014,Group stage,Bosnia and Herzegovina,Iran,3,1,Win,1,0,0,0,Other teams
+814,2014,Group stage,Iran,Bosnia and Herzegovina,1,3,Loss,0,0,0,0,Other teams
+815,2014,Group stage,Honduras,Switzerland,0,3,Loss,0,0,0,0,Other teams
+815,2014,Group stage,Switzerland,Honduras,3,0,Win,1,0,0,0,Other teams
+816,2014,Group stage,Ecuador,France,0,0,Draw,0,0,0,0,Other teams
+816,2014,Group stage,France,Ecuador,0,0,Draw,0,0,0,0,Other teams
+817,2014,Group stage,United States,Germany,0,1,Loss,0,0,0,0,Other teams
+817,2014,Group stage,Germany,United States,1,0,Win,1,0,0,0,Other teams
+818,2014,Group stage,Portugal,Ghana,2,1,Win,1,0,0,0,Other teams
+818,2014,Group stage,Ghana,Portugal,1,2,Loss,0,0,0,0,Other teams
+819,2014,Group stage,South Korea,Belgium,0,1,Loss,0,0,0,0,Other teams
+819,2014,Group stage,Belgium,South Korea,1,0,Win,1,0,0,0,Other teams
+820,2014,Group stage,Algeria,Russia,1,1,Draw,0,0,0,0,Other teams
+820,2014,Group stage,Russia,Algeria,1,1,Draw,0,0,0,0,Other teams
+821,2014,Round of 16,Brazil,Chile,1,1,Draw,0,1,1,1,Host
+821,2014,Round of 16,Chile,Brazil,1,1,Draw,0,0,1,0,Other teams
+822,2014,Round of 16,Colombia,Uruguay,2,0,Win,1,0,0,0,Other teams
+822,2014,Round of 16,Uruguay,Colombia,0,2,Loss,0,0,0,0,Other teams
+823,2014,Round of 16,Netherlands,Mexico,2,1,Win,1,0,0,0,Other teams
+823,2014,Round of 16,Mexico,Netherlands,1,2,Loss,0,0,0,0,Other teams
+824,2014,Round of 16,Costa Rica,Greece,1,1,Draw,0,1,1,0,Other teams
+824,2014,Round of 16,Greece,Costa Rica,1,1,Draw,0,0,1,0,Other teams
+825,2014,Round of 16,France,Nigeria,2,0,Win,1,0,0,0,Other teams
+825,2014,Round of 16,Nigeria,France,0,2,Loss,0,0,0,0,Other teams
+826,2014,Round of 16,Germany,Algeria,2,1,Win,1,0,0,0,Other teams
+826,2014,Round of 16,Algeria,Germany,1,2,Loss,0,0,0,0,Other teams
+827,2014,Round of 16,Argentina,Switzerland,1,0,Win,1,0,0,0,Other teams
+827,2014,Round of 16,Switzerland,Argentina,0,1,Loss,0,0,0,0,Other teams
+828,2014,Round of 16,Belgium,United States,2,1,Win,1,0,0,0,Other teams
+828,2014,Round of 16,United States,Belgium,1,2,Loss,0,0,0,0,Other teams
+829,2014,Quarter-finals,France,Germany,0,1,Loss,0,0,0,0,Other teams
+829,2014,Quarter-finals,Germany,France,1,0,Win,1,0,0,0,Other teams
+830,2014,Quarter-finals,Brazil,Colombia,2,1,Win,1,0,0,1,Host
+830,2014,Quarter-finals,Colombia,Brazil,1,2,Loss,0,0,0,0,Other teams
+831,2014,Quarter-finals,Argentina,Belgium,1,0,Win,1,0,0,0,Other teams
+831,2014,Quarter-finals,Belgium,Argentina,0,1,Loss,0,0,0,0,Other teams
+832,2014,Quarter-finals,Netherlands,Costa Rica,0,0,Draw,0,1,1,0,Other teams
+832,2014,Quarter-finals,Costa Rica,Netherlands,0,0,Draw,0,0,1,0,Other teams
+833,2014,Semi-finals,Brazil,Germany,1,7,Loss,0,0,0,1,Host
+833,2014,Semi-finals,Germany,Brazil,7,1,Win,1,0,0,0,Other teams
+834,2014,Semi-finals,Netherlands,Argentina,0,0,Draw,0,0,1,0,Other teams
+834,2014,Semi-finals,Argentina,Netherlands,0,0,Draw,0,1,1,0,Other teams
+835,2014,Third place,Brazil,Netherlands,0,3,Loss,0,0,0,1,Host
+835,2014,Third place,Netherlands,Brazil,3,0,Win,1,0,0,0,Other teams
+836,2014,Final,Germany,Argentina,1,0,Win,1,0,0,0,Other teams
+836,2014,Final,Argentina,Germany,0,1,Loss,0,0,0,0,Other teams
+837,2018,Group stage,Russia,Saudi Arabia,5,0,Win,1,0,0,1,Host
+837,2018,Group stage,Saudi Arabia,Russia,0,5,Loss,0,0,0,0,Other teams
+838,2018,Group stage,Egypt,Uruguay,0,1,Loss,0,0,0,0,Other teams
+838,2018,Group stage,Uruguay,Egypt,1,0,Win,1,0,0,0,Other teams
+839,2018,Group stage,Morocco,Iran,0,1,Loss,0,0,0,0,Other teams
+839,2018,Group stage,Iran,Morocco,1,0,Win,1,0,0,0,Other teams
+840,2018,Group stage,Portugal,Spain,3,3,Draw,0,0,0,0,Other teams
+840,2018,Group stage,Spain,Portugal,3,3,Draw,0,0,0,0,Other teams
+841,2018,Group stage,France,Australia,2,1,Win,1,0,0,0,Other teams
+841,2018,Group stage,Australia,France,1,2,Loss,0,0,0,0,Other teams
+842,2018,Group stage,Argentina,Iceland,1,1,Draw,0,0,0,0,Other teams
+842,2018,Group stage,Iceland,Argentina,1,1,Draw,0,0,0,0,Other teams
+843,2018,Group stage,Peru,Denmark,0,1,Loss,0,0,0,0,Other teams
+843,2018,Group stage,Denmark,Peru,1,0,Win,1,0,0,0,Other teams
+844,2018,Group stage,Croatia,Nigeria,2,0,Win,1,0,0,0,Other teams
+844,2018,Group stage,Nigeria,Croatia,0,2,Loss,0,0,0,0,Other teams
+845,2018,Group stage,Costa Rica,Serbia,0,1,Loss,0,0,0,0,Other teams
+845,2018,Group stage,Serbia,Costa Rica,1,0,Win,1,0,0,0,Other teams
+846,2018,Group stage,Germany,Mexico,0,1,Loss,0,0,0,0,Other teams
+846,2018,Group stage,Mexico,Germany,1,0,Win,1,0,0,0,Other teams
+847,2018,Group stage,Brazil,Switzerland,1,1,Draw,0,0,0,0,Other teams
+847,2018,Group stage,Switzerland,Brazil,1,1,Draw,0,0,0,0,Other teams
+848,2018,Group stage,Sweden,South Korea,1,0,Win,1,0,0,0,Other teams
+848,2018,Group stage,South Korea,Sweden,0,1,Loss,0,0,0,0,Other teams
+849,2018,Group stage,Belgium,Panama,3,0,Win,1,0,0,0,Other teams
+849,2018,Group stage,Panama,Belgium,0,3,Loss,0,0,0,0,Other teams
+850,2018,Group stage,Tunisia,England,1,2,Loss,0,0,0,0,Other teams
+850,2018,Group stage,England,Tunisia,2,1,Win,1,0,0,0,Other teams
+851,2018,Group stage,Colombia,Japan,1,2,Loss,0,0,0,0,Other teams
+851,2018,Group stage,Japan,Colombia,2,1,Win,1,0,0,0,Other teams
+852,2018,Group stage,Poland,Senegal,1,2,Loss,0,0,0,0,Other teams
+852,2018,Group stage,Senegal,Poland,2,1,Win,1,0,0,0,Other teams
+853,2018,Group stage,Russia,Egypt,3,1,Win,1,0,0,1,Host
+853,2018,Group stage,Egypt,Russia,1,3,Loss,0,0,0,0,Other teams
+854,2018,Group stage,Portugal,Morocco,1,0,Win,1,0,0,0,Other teams
+854,2018,Group stage,Morocco,Portugal,0,1,Loss,0,0,0,0,Other teams
+855,2018,Group stage,Uruguay,Saudi Arabia,1,0,Win,1,0,0,0,Other teams
+855,2018,Group stage,Saudi Arabia,Uruguay,0,1,Loss,0,0,0,0,Other teams
+856,2018,Group stage,Iran,Spain,0,1,Loss,0,0,0,0,Other teams
+856,2018,Group stage,Spain,Iran,1,0,Win,1,0,0,0,Other teams
+857,2018,Group stage,Denmark,Australia,1,1,Draw,0,0,0,0,Other teams
+857,2018,Group stage,Australia,Denmark,1,1,Draw,0,0,0,0,Other teams
+858,2018,Group stage,France,Peru,1,0,Win,1,0,0,0,Other teams
+858,2018,Group stage,Peru,France,0,1,Loss,0,0,0,0,Other teams
+859,2018,Group stage,Argentina,Croatia,0,3,Loss,0,0,0,0,Other teams
+859,2018,Group stage,Croatia,Argentina,3,0,Win,1,0,0,0,Other teams
+860,2018,Group stage,Brazil,Costa Rica,2,0,Win,1,0,0,0,Other teams
+860,2018,Group stage,Costa Rica,Brazil,0,2,Loss,0,0,0,0,Other teams
+861,2018,Group stage,Nigeria,Iceland,2,0,Win,1,0,0,0,Other teams
+861,2018,Group stage,Iceland,Nigeria,0,2,Loss,0,0,0,0,Other teams
+862,2018,Group stage,Serbia,Switzerland,1,2,Loss,0,0,0,0,Other teams
+862,2018,Group stage,Switzerland,Serbia,2,1,Win,1,0,0,0,Other teams
+863,2018,Group stage,Belgium,Tunisia,5,2,Win,1,0,0,0,Other teams
+863,2018,Group stage,Tunisia,Belgium,2,5,Loss,0,0,0,0,Other teams
+864,2018,Group stage,South Korea,Mexico,1,2,Loss,0,0,0,0,Other teams
+864,2018,Group stage,Mexico,South Korea,2,1,Win,1,0,0,0,Other teams
+865,2018,Group stage,Germany,Sweden,2,1,Win,1,0,0,0,Other teams
+865,2018,Group stage,Sweden,Germany,1,2,Loss,0,0,0,0,Other teams
+866,2018,Group stage,England,Panama,6,1,Win,1,0,0,0,Other teams
+866,2018,Group stage,Panama,England,1,6,Loss,0,0,0,0,Other teams
+867,2018,Group stage,Japan,Senegal,2,2,Draw,0,0,0,0,Other teams
+867,2018,Group stage,Senegal,Japan,2,2,Draw,0,0,0,0,Other teams
+868,2018,Group stage,Poland,Colombia,0,3,Loss,0,0,0,0,Other teams
+868,2018,Group stage,Colombia,Poland,3,0,Win,1,0,0,0,Other teams
+869,2018,Group stage,Russia,Uruguay,0,3,Loss,0,0,0,1,Host
+869,2018,Group stage,Uruguay,Russia,3,0,Win,1,0,0,0,Other teams
+870,2018,Group stage,Saudi Arabia,Egypt,2,1,Win,1,0,0,0,Other teams
+870,2018,Group stage,Egypt,Saudi Arabia,1,2,Loss,0,0,0,0,Other teams
+871,2018,Group stage,Spain,Morocco,2,2,Draw,0,0,0,0,Other teams
+871,2018,Group stage,Morocco,Spain,2,2,Draw,0,0,0,0,Other teams
+872,2018,Group stage,Iran,Portugal,1,1,Draw,0,0,0,0,Other teams
+872,2018,Group stage,Portugal,Iran,1,1,Draw,0,0,0,0,Other teams
+873,2018,Group stage,Australia,Peru,0,2,Loss,0,0,0,0,Other teams
+873,2018,Group stage,Peru,Australia,2,0,Win,1,0,0,0,Other teams
+874,2018,Group stage,Denmark,France,0,0,Draw,0,0,0,0,Other teams
+874,2018,Group stage,France,Denmark,0,0,Draw,0,0,0,0,Other teams
+875,2018,Group stage,Nigeria,Argentina,1,2,Loss,0,0,0,0,Other teams
+875,2018,Group stage,Argentina,Nigeria,2,1,Win,1,0,0,0,Other teams
+876,2018,Group stage,Iceland,Croatia,1,2,Loss,0,0,0,0,Other teams
+876,2018,Group stage,Croatia,Iceland,2,1,Win,1,0,0,0,Other teams
+877,2018,Group stage,South Korea,Germany,2,0,Win,1,0,0,0,Other teams
+877,2018,Group stage,Germany,South Korea,0,2,Loss,0,0,0,0,Other teams
+878,2018,Group stage,Mexico,Sweden,0,3,Loss,0,0,0,0,Other teams
+878,2018,Group stage,Sweden,Mexico,3,0,Win,1,0,0,0,Other teams
+879,2018,Group stage,Serbia,Brazil,0,2,Loss,0,0,0,0,Other teams
+879,2018,Group stage,Brazil,Serbia,2,0,Win,1,0,0,0,Other teams
+880,2018,Group stage,Switzerland,Costa Rica,2,2,Draw,0,0,0,0,Other teams
+880,2018,Group stage,Costa Rica,Switzerland,2,2,Draw,0,0,0,0,Other teams
+881,2018,Group stage,Japan,Poland,0,1,Loss,0,0,0,0,Other teams
+881,2018,Group stage,Poland,Japan,1,0,Win,1,0,0,0,Other teams
+882,2018,Group stage,Senegal,Colombia,0,1,Loss,0,0,0,0,Other teams
+882,2018,Group stage,Colombia,Senegal,1,0,Win,1,0,0,0,Other teams
+883,2018,Group stage,Panama,Tunisia,1,2,Loss,0,0,0,0,Other teams
+883,2018,Group stage,Tunisia,Panama,2,1,Win,1,0,0,0,Other teams
+884,2018,Group stage,England,Belgium,0,1,Loss,0,0,0,0,Other teams
+884,2018,Group stage,Belgium,England,1,0,Win,1,0,0,0,Other teams
+885,2018,Round of 16,France,Argentina,4,3,Win,1,0,0,0,Other teams
+885,2018,Round of 16,Argentina,France,3,4,Loss,0,0,0,0,Other teams
+886,2018,Round of 16,Uruguay,Portugal,2,1,Win,1,0,0,0,Other teams
+886,2018,Round of 16,Portugal,Uruguay,1,2,Loss,0,0,0,0,Other teams
+887,2018,Round of 16,Russia,Spain,1,1,Draw,0,1,1,1,Host
+887,2018,Round of 16,Spain,Russia,1,1,Draw,0,0,1,0,Other teams
+888,2018,Round of 16,Croatia,Denmark,1,1,Draw,0,1,1,0,Other teams
+888,2018,Round of 16,Denmark,Croatia,1,1,Draw,0,0,1,0,Other teams
+889,2018,Round of 16,Brazil,Mexico,2,0,Win,1,0,0,0,Other teams
+889,2018,Round of 16,Mexico,Brazil,0,2,Loss,0,0,0,0,Other teams
+890,2018,Round of 16,Belgium,Japan,3,2,Win,1,0,0,0,Other teams
+890,2018,Round of 16,Japan,Belgium,2,3,Loss,0,0,0,0,Other teams
+891,2018,Round of 16,Sweden,Switzerland,1,0,Win,1,0,0,0,Other teams
+891,2018,Round of 16,Switzerland,Sweden,0,1,Loss,0,0,0,0,Other teams
+892,2018,Round of 16,Colombia,England,1,1,Draw,0,0,1,0,Other teams
+892,2018,Round of 16,England,Colombia,1,1,Draw,0,1,1,0,Other teams
+893,2018,Quarter-finals,Uruguay,France,0,2,Loss,0,0,0,0,Other teams
+893,2018,Quarter-finals,France,Uruguay,2,0,Win,1,0,0,0,Other teams
+894,2018,Quarter-finals,Brazil,Belgium,1,2,Loss,0,0,0,0,Other teams
+894,2018,Quarter-finals,Belgium,Brazil,2,1,Win,1,0,0,0,Other teams
+895,2018,Quarter-finals,Sweden,England,0,2,Loss,0,0,0,0,Other teams
+895,2018,Quarter-finals,England,Sweden,2,0,Win,1,0,0,0,Other teams
+896,2018,Quarter-finals,Russia,Croatia,2,2,Draw,0,0,1,1,Host
+896,2018,Quarter-finals,Croatia,Russia,2,2,Draw,0,1,1,0,Other teams
+897,2018,Semi-finals,France,Belgium,1,0,Win,1,0,0,0,Other teams
+897,2018,Semi-finals,Belgium,France,0,1,Loss,0,0,0,0,Other teams
+898,2018,Semi-finals,Croatia,England,2,1,Win,1,0,0,0,Other teams
+898,2018,Semi-finals,England,Croatia,1,2,Loss,0,0,0,0,Other teams
+899,2018,Third place,Belgium,England,2,0,Win,1,0,0,0,Other teams
+899,2018,Third place,England,Belgium,0,2,Loss,0,0,0,0,Other teams
+900,2018,Final,France,Croatia,4,2,Win,1,0,0,0,Other teams
+900,2018,Final,Croatia,France,2,4,Loss,0,0,0,0,Other teams

@@ -1,0 +1,83 @@
+table Groups
+	lineageTag: abcd3864-28c7-42ac-981c-f2902d6539ab
+
+	column group_name
+		dataType: string
+		lineageTag: 5038014d-723e-4128-8152-afdada9b8010
+		summarizeBy: none
+		sourceColumn: group_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: 967044e8-af77-4473-b16d-edb22ed99415
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column fifa_ranking
+		dataType: int64
+		formatString: 0
+		lineageTag: 22bb2ec3-bad8-43cf-8b44-77343857a880
+		summarizeBy: none
+		sourceColumn: fifa_ranking
+
+		annotation SummarizationSetBy = Automatic
+
+	column players
+		dataType: int64
+		formatString: 0
+		lineageTag: 167f2d28-ef71-4c35-a61d-debdde0cc765
+		summarizeBy: none
+		sourceColumn: players
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_age
+		dataType: double
+		formatString: 0.0
+		lineageTag: e829ad52-8a70-4395-b688-d8426281d3d2
+		summarizeBy: none
+		sourceColumn: avg_age
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_caps
+		dataType: double
+		formatString: 0.0
+		lineageTag: 72d71ef4-563a-49b8-a3e9-4c74db330c3f
+		summarizeBy: none
+		sourceColumn: avg_caps
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_based
+		dataType: int64
+		formatString: 0
+		lineageTag: b80a03e9-37ce-454d-8d1e-9e8fdad78cfd
+		summarizeBy: none
+		sourceColumn: home_based
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: b70d7afa-44c6-4e41-b55f-ff58b8b82782
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Groups = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "groups_2022.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"group_name", type text}, {"team", type text}, {"fifa_ranking", Int64.Type}, {"players", Int64.Type}, {"avg_age", type number}, {"avg_caps", type number}, {"home_based", Int64.Type}, {"label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,48 @@
+relationship 4ac692c3-3498-4486-8a6e-0ed80b3e43e0
+	fromColumn: Tournaments.year
+	toColumn: Years.year
+
+relationship 42cc0276-4a4b-40ef-8073-4fef15f6df3b
+	fromColumn: 'Team Matches'.year
+	toColumn: Years.year
+
+relationship bdf6cabb-e27a-4224-977c-5f090bccbd33
+	fromColumn: 'Team Matches'.team
+	toColumn: Teams.team
+
+relationship 6bc2bbe0-0066-47cb-a996-c19c152c2700
+	fromColumn: Placings.year
+	toColumn: Years.year
+
+relationship 43127d7e-3ce6-4cac-b006-71c379a7e642
+	fromColumn: Placings.team
+	toColumn: Teams.team
+
+relationship a98ffa16-e178-46ab-b625-1001d8ab549e
+	fromColumn: Hosts.year
+	toColumn: Years.year
+
+relationship f1d25851-7fc5-44b0-ac26-fd3c574b1e57
+	fromColumn: Hosts.team
+	toColumn: Teams.team
+
+relationship de8f23d8-93b9-4bee-879f-813a1a828bd9
+	fromColumn: Matches.year
+	toColumn: Years.year
+
+relationship dc4ddb8e-fa76-4f06-b37d-b45871171e16
+	fromColumn: Matches.decided_by
+	toColumn: Decided.decided_by
+
+relationship b2e94289-67c1-4695-a15a-659f672d4035
+	fromColumn: Squads.team
+	toColumn: Groups.team
+
+relationship a8ecf121-cbce-4b09-908f-444e5c5b8404
+	fromColumn: Matches.margin_band
+	toColumn: Margins.margin_band
+
+relationship 83812b47-29e9-4efb-be81-65df30f059d1
+	fromColumn: Teams.confederation
+	toColumn: Confederations.confederation
+

@@ -1,0 +1,292 @@
+table 'Team Matches'
+	lineageTag: 0a91149d-2d5c-42db-9594-715000b6bda0
+
+	measure 'Team Match Count' = COUNTROWS ( 'Team Matches' )
+		formatString: #,0
+		displayFolder: Teams
+		lineageTag: c26d99a1-e4cc-42e6-bbf4-915d80cfbb7a
+
+	measure Wins = SUM ( 'Team Matches'[is_win] )
+		formatString: #,0
+		displayFolder: Teams
+		lineageTag: 87f56dac-43c6-47bf-9db2-86e44b076a93
+
+	measure 'Win Rate' = DIVIDE ( [Wins], [Team Match Count] )
+		formatString: 0.0%
+		displayFolder: Teams
+		lineageTag: 5472dbb0-ed8d-4fc4-9057-4aff81aab6dd
+
+	measure 'Goals For Per Match' = DIVIDE ( SUM ( 'Team Matches'[goals_for] ), [Team Match Count] )
+		formatString: 0.00
+		displayFolder: Teams
+		lineageTag: bf033cbc-89fd-4b6b-bdcd-36c2f374ba7e
+
+	measure 'Goals Against Per Match' = DIVIDE ( SUM ( 'Team Matches'[goals_against] ), [Team Match Count] )
+		formatString: 0.00
+		displayFolder: Teams
+		lineageTag: 9dd952af-a320-47d2-964b-82d34cf875f0
+
+	measure 'Matches To Date' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( [Team Match Count], Years[year] <= y )
+		formatString: #,0
+		displayFolder: Map
+		lineageTag: 9b9b0618-78ea-46a8-b3ee-2f7796d1a965
+
+	measure 'Wins To Date' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( [Wins], Years[year] <= y )
+		formatString: #,0
+		displayFolder: Map
+		lineageTag: ba1fa7c8-308c-4789-99d9-1558ee2690fc
+
+	measure 'Titles To Date' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( COUNTROWS ( Placings ), Placings[place] = 1, Years[year] <= y ) + 0
+		formatString: 0
+		displayFolder: Map
+		lineageTag: 96b24bdf-928f-4e3b-965d-e58d2eae23ff
+
+	measure 'Team Longitude' = IF ( [Matches To Date] > 0, MAX ( Teams[lon] ) )
+		formatString: 0.00
+		displayFolder: Map
+		lineageTag: 0a81fc57-a7c5-459b-8bcf-7597d1b48652
+
+	measure 'Team Latitude' = IF ( [Matches To Date] > 0, MAX ( Teams[lat] ) )
+		formatString: 0.00
+		displayFolder: Map
+		lineageTag: c5256cc7-40da-4c5c-a035-8b89d308b789
+
+	measure 'Team Colour' =
+			VAR y = [Year Shown]
+			VAR isHost = CALCULATE ( COUNTROWS ( Hosts ), Years[year] = y ) > 0
+			RETURN SWITCH ( TRUE (), isHost, "#FF6B5B", [Titles To Date] > 0, "#F2C14E", "#7FDDB0" )
+		displayFolder: Map
+		lineageTag: e13ef974-23ee-48f0-b39e-810e072ebd21
+
+	measure 'Title Colour' =
+			VAR y = [Year Shown]
+			RETURN IF ( CALCULATE ( COUNTROWS ( Placings ), Placings[place] = 1, Years[year] = y ) > 0, "#F2C14E", "#2FA36B" )
+		displayFolder: Map
+		lineageTag: 85125494-7df0-4886-b9bd-4770acde237e
+
+	measure 'Host Win Rate' = CALCULATE ( [Win Rate], REMOVEFILTERS ( 'Team Matches' ), 'Team Matches'[is_host] = 1 )
+		formatString: 0.0%
+		displayFolder: Host
+		lineageTag: 982424fa-4cbb-4c58-afd1-db3d359efa18
+
+	measure 'Other Win Rate' = CALCULATE ( [Win Rate], REMOVEFILTERS ( 'Team Matches' ), 'Team Matches'[is_host] = 0 )
+		formatString: 0.0%
+		displayFolder: Host
+		lineageTag: 18c12440-ebf8-4812-9f4e-0d92a96b8242
+
+	measure 'Host Win Rate By Year' = CALCULATE ( [Win Rate], 'Team Matches'[is_host] = 1 )
+		formatString: 0%
+		displayFolder: Host
+		lineageTag: cf04cfce-7caa-40e3-bad4-e0ebfdc58a8f
+
+	measure 'Host Era Colour' = IF ( MAX ( Years[year] ) >= 2002, "#F2C14E", "#2FA36B" )
+		displayFolder: Host
+		lineageTag: 62b981fa-f673-44b0-aa21-c9b8e1a08055
+
+	measure 'Side Colour' = IF ( MAX ( 'Team Matches'[side] ) = "Host", "#F2C14E", "#2FA36B" )
+		displayFolder: Host
+		lineageTag: eef1f465-b4fa-44fa-a360-72c0a5d61f32
+
+	measure Titles = CALCULATE ( COUNTROWS ( Placings ), Placings[place] = 1 ) + 0
+		formatString: 0
+		displayFolder: Teams
+		lineageTag: 8b3be06b-8482-4e69-9ee8-384f6fddc4c9
+
+	measure 'Top Four Places' = COUNTROWS ( Placings ) + 0
+		formatString: 0
+		displayFolder: Teams
+		lineageTag: 8d5a100d-0a2b-4b9c-b6c5-3328273a4697
+
+	measure 'Shootouts Played' = SUM ( 'Team Matches'[in_shootout] )
+		formatString: 0
+		displayFolder: Teams
+		lineageTag: d6d11f20-95e9-437f-89d6-9986482f1503
+
+	measure 'Shootouts Won' = SUM ( 'Team Matches'[shootout_win] )
+		formatString: 0
+		displayFolder: Teams
+		lineageTag: 57b173a1-8825-4945-91be-553cde8eed3a
+
+	measure 'Teams Taking Part' = DISTINCTCOUNT ( 'Team Matches'[team] )
+		formatString: 0
+		displayFolder: Confederations
+		lineageTag: 92e84887-b9ff-41f0-9bf5-890178377872
+
+	measure 'Team Appearances' = SUMX ( VALUES ( Years[year] ), CALCULATE ( DISTINCTCOUNT ( 'Team Matches'[team] ) ) )
+		formatString: #,0
+		displayFolder: Confederations
+		lineageTag: 22a12d94-486d-475c-bc41-5e17349901c0
+
+	measure 'UEFA Appearance Share' = DIVIDE ( CALCULATE ( [Team Appearances], REMOVEFILTERS (), Teams[confederation] = "UEFA" ), CALCULATE ( [Team Appearances], REMOVEFILTERS () ) )
+		formatString: 0.0%
+		displayFolder: Confederations
+		lineageTag: ccc47e2d-d6f3-4c8c-9778-67067e92716f
+
+	measure 'CONMEBOL Win Rate' = CALCULATE ( [Win Rate], REMOVEFILTERS (), Teams[confederation] = "CONMEBOL" )
+		formatString: 0.0%
+		displayFolder: Confederations
+		lineageTag: 5876092e-229d-454a-845e-aa02a745e870
+
+	measure 'Confederation Count' = CALCULATE ( DISTINCTCOUNT ( Teams[confederation] ), REMOVEFILTERS () )
+		formatString: 0
+		displayFolder: Confederations
+		lineageTag: 00a751a1-54a7-4222-b4c6-820eee872e18
+
+	measure 'Outside Top Four' = CALCULATE ( COUNTROWS ( Placings ), REMOVEFILTERS (), NOT Teams[confederation] IN { "UEFA", "CONMEBOL" } )
+		formatString: 0
+		displayFolder: Confederations
+		lineageTag: 5109e46f-d23f-4505-8df9-6c8095c5770c
+
+	measure 'Africa Asia 2018' = CALCULATE ( DISTINCTCOUNT ( 'Team Matches'[team] ), REMOVEFILTERS (), Years[year] = 2018, Teams[confederation] IN { "CAF", "AFC" } )
+		formatString: 0
+		displayFolder: Confederations
+		lineageTag: 4eb4ef20-5937-4301-b711-1f6ef3197771
+
+	measure 'Conf Colour' = IF ( MAX ( Teams[confederation] ) = "CONMEBOL", "#F2C14E", "#2FA36B" )
+		displayFolder: Confederations
+		lineageTag: ccecc113-8bd2-4511-8d02-ab57252a740b
+
+	measure 'Finals Reached' = CALCULATE ( COUNTROWS ( Placings ), Placings[place] <= 2 ) + 0
+		formatString: 0
+		displayFolder: Teams
+		lineageTag: 10e00074-9bd3-4770-af08-e650632bd3e3
+
+	measure 'Brazil Titles' = CALCULATE ( [Titles], REMOVEFILTERS (), Placings[team] = "Brazil" )
+		formatString: 0
+		displayFolder: Teams
+		lineageTag: 0dcc4da2-6a30-4d45-b57e-9a93cc8ec0f9
+
+	measure 'Leader Colour' = IF ( MAX ( Teams[team] ) = "Brazil", "#F2C14E", "#2FA36B" )
+		displayFolder: Teams
+		lineageTag: 1dbc1b8a-9c67-47ce-b678-fe2e80b30405
+
+	column match_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 86f9588b-a3c8-497b-b0f4-2117a367ef10
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: ba68846c-48bf-4b47-a27f-56d0b8bea1f7
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage
+		dataType: string
+		lineageTag: c1e2a400-83dd-4893-9697-4f403a8606d4
+		summarizeBy: none
+		sourceColumn: stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: 606678af-3334-4fe7-b099-d0428904b0af
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column opponent
+		dataType: string
+		lineageTag: 8979fe96-ad05-4026-acf3-31b22a6a1c30
+		summarizeBy: none
+		sourceColumn: opponent
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals_for
+		dataType: int64
+		formatString: 0
+		lineageTag: c5fcd3ba-97aa-4f2f-b296-8f8d98cab81e
+		summarizeBy: none
+		sourceColumn: goals_for
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals_against
+		dataType: int64
+		formatString: 0
+		lineageTag: fec3a8b0-c788-4601-b1ea-245d85bb2f2d
+		summarizeBy: none
+		sourceColumn: goals_against
+
+		annotation SummarizationSetBy = Automatic
+
+	column result
+		dataType: string
+		lineageTag: ae9172f7-b13d-42b0-949e-3ab192ccbdc2
+		summarizeBy: none
+		sourceColumn: result
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_win
+		dataType: int64
+		formatString: 0
+		lineageTag: 1557a38f-456b-4d4e-ae47-0f1cdcdbee72
+		summarizeBy: none
+		sourceColumn: is_win
+
+		annotation SummarizationSetBy = Automatic
+
+	column shootout_win
+		dataType: int64
+		formatString: 0
+		lineageTag: 7aee1020-0dfe-49ec-95aa-c1961f4b3ff2
+		summarizeBy: none
+		sourceColumn: shootout_win
+
+		annotation SummarizationSetBy = Automatic
+
+	column in_shootout
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e07363c-1c43-4be5-825a-cfd4c7f1bfe6
+		summarizeBy: none
+		sourceColumn: in_shootout
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_host
+		dataType: int64
+		formatString: 0
+		lineageTag: 4315a3bf-b87a-4b84-954b-d533edb46bc3
+		summarizeBy: none
+		sourceColumn: is_host
+
+		annotation SummarizationSetBy = Automatic
+
+	column side
+		dataType: string
+		lineageTag: 3fa9bde7-2363-4c23-b478-4e8f66168495
+		summarizeBy: none
+		sourceColumn: side
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Team Matches' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "team_matches.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"match_id", Int64.Type}, {"year", Int64.Type}, {"stage", type text}, {"team", type text}, {"opponent", type text}, {"goals_for", Int64.Type}, {"goals_against", Int64.Type}, {"result", type text}, {"is_win", Int64.Type}, {"shootout_win", Int64.Type}, {"in_shootout", Int64.Type}, {"is_host", Int64.Type}, {"side", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

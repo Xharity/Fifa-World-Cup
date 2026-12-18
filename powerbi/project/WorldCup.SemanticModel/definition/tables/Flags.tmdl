@@ -1,0 +1,31 @@
+table Flags
+	lineageTag: ac47d4ac-f284-4030-a237-5772dd800ea9
+
+	column country
+		dataType: string
+		lineageTag: aa81f7c0-d816-44f2-bf9c-fd40bfbd8854
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column flag
+		dataType: string
+		dataCategory: ImageUrl
+		lineageTag: 17e05f88-aab5-40c1-af6d-3dc6801f35c0
+		summarizeBy: none
+		sourceColumn: flag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Flags = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "flags.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"country", type text}, {"flag", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,31 @@
+table Hosts
+	lineageTag: 5aa6fecf-9c04-42cc-b299-e87758a64515
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: c49338f4-f1fb-4cc6-ad1b-e33d01c95d3b
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: c15e9ee0-6377-4fb7-80d6-97631c8f2aca
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Hosts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "hosts.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"year", Int64.Type}, {"team", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

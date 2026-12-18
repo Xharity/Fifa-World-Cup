@@ -1,0 +1,184 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.5.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU10",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "FloodlitPitch01.json",
+      "reportVersionAtImport": {
+        "visual": "2.11.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "PBI_CV_16948668_E17D_454B_8664_2F2C470EA8C1"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU10",
+          "path": "BaseThemes/Fluent2-CY26SU10.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "FloodlitPitch01.json",
+          "path": "FloodlitPitch01.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "icon_ball.png",
+          "path": "icon_ball.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_boot.png",
+          "path": "icon_boot.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_calendar.png",
+          "path": "icon_calendar.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_chart.png",
+          "path": "icon_chart.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_cup.png",
+          "path": "icon_cup.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_equals.png",
+          "path": "icon_equals.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_flag.png",
+          "path": "icon_flag.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_globe.png",
+          "path": "icon_globe.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_goal.png",
+          "path": "icon_goal.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_handshake.png",
+          "path": "icon_handshake.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_house.png",
+          "path": "icon_house.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_plane.png",
+          "path": "icon_plane.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_players.png",
+          "path": "icon_players.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_shield.png",
+          "path": "icon_shield.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_stadium.png",
+          "path": "icon_stadium.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_stopwatch.png",
+          "path": "icon_stopwatch.png",
+          "type": "Image"
+        },
+        {
+          "name": "icon_whistle.png",
+          "path": "icon_whistle.png",
+          "type": "Image"
+        },
+        {
+          "name": "pitch.gif",
+          "path": "pitch.gif",
+          "type": "Image"
+        },
+        {
+          "name": "pitch.png",
+          "path": "pitch.png",
+          "type": "Image"
+        },
+        {
+          "name": "spinning_ball.gif",
+          "path": "spinning_ball.gif",
+          "type": "Image"
+        },
+        {
+          "name": "trophy.png",
+          "path": "trophy.png",
+          "type": "Image"
+        },
+        {
+          "name": "world_map.png",
+          "path": "world_map.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2
+}

@@ -1,0 +1,125 @@
+table Sponsors
+	lineageTag: 5c95bd4c-9dc8-4269-9fb3-6c83acacba24
+
+	measure Deals = COUNTROWS ( Sponsors )
+		formatString: 0
+		displayFolder: Sponsors
+		lineageTag: 1ff2f090-97aa-40e7-ab7f-1dc3dedffd2b
+
+	measure 'Tier Mark' = IF ( HASONEVALUE ( Sponsors[company] ), MAX ( Sponsors[tier_mark] ) )
+		displayFolder: Sponsors
+		lineageTag: fd1a94c5-f5ab-406b-8d49-a84a25a36847
+
+	measure 'Tier Fill' = SWITCH ( [Tier Mark], "Partner", "#F2C14E", "Sponsor", "#2FA36B", "#0B2219" )
+		displayFolder: Sponsors
+		lineageTag: 53cd83bc-ae13-4e68-a95c-ef83c6f93b42
+
+	measure 'Tier Font' = IF ( [Tier Mark] = "Partner", "#0B2219", "#FFFFFF" )
+		displayFolder: Sponsors
+		lineageTag: db3725e8-b1d8-4445-91ec-66f763e6b17a
+
+	measure 'Deals 2022' = CALCULATE ( [Deals], REMOVEFILTERS (), Sponsors[year] = 2022 )
+		formatString: 0
+		displayFolder: Sponsors
+		lineageTag: f34a0cba-1734-4af0-ad36-c96ec7695aaa
+
+	measure 'Partners 2022' = CALCULATE ( [Deals], REMOVEFILTERS (), Sponsors[year] = 2022, Sponsors[tier] = "FIFA Partner" )
+		formatString: 0
+		displayFolder: Sponsors
+		lineageTag: fc43496c-44ec-4195-b328-7a4c245fbac0
+
+	measure 'Brands In All Four' = CALCULATE ( DISTINCTCOUNT ( Sponsors[company] ), REMOVEFILTERS (), Sponsors[tournaments_backed] = 4 )
+		formatString: 0
+		displayFolder: Sponsors
+		lineageTag: 1964a639-7438-472c-a842-ef7a7e4d7406
+
+	measure 'Chinese Companies 2022' = CALCULATE ( [Deals], REMOVEFILTERS (), Sponsors[year] = 2022, Sponsors[home_region] = "China" )
+		formatString: 0
+		displayFolder: Sponsors
+		lineageTag: ea518624-e411-4237-86c1-f10385019cd7
+
+	measure 'Brands Total' = CALCULATE ( DISTINCTCOUNT ( Sponsors[company] ), REMOVEFILTERS () )
+		formatString: 0
+		displayFolder: Sponsors
+		lineageTag: 6b427d00-3795-44ee-b294-3a886cf558a0
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: f0eac68e-5b32-4af9-bbde-799325bcd4ad
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column company
+		dataType: string
+		lineageTag: 3a1a3230-cbbe-422d-9c3e-f61f0e128f76
+		summarizeBy: none
+		sourceColumn: company
+		sortByColumn: company_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column tier
+		dataType: string
+		lineageTag: 9f02e629-0d5b-4af7-9818-e6316c30069c
+		summarizeBy: none
+		sourceColumn: tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column hq_country
+		dataType: string
+		lineageTag: 90213732-803f-4c13-ab48-bbba0f5b8cff
+		summarizeBy: none
+		sourceColumn: hq_country
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_region
+		dataType: string
+		lineageTag: 1f9ea1b2-acec-473a-bb2a-dac270f905e3
+		summarizeBy: none
+		sourceColumn: home_region
+
+		annotation SummarizationSetBy = Automatic
+
+	column tier_mark
+		dataType: string
+		lineageTag: ee30e895-a0bc-41f4-8d60-484c13c5e3ea
+		summarizeBy: none
+		sourceColumn: tier_mark
+
+		annotation SummarizationSetBy = Automatic
+
+	column company_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 5ecb14e0-697d-4eb7-8e32-4125eff8fb07
+		summarizeBy: none
+		sourceColumn: company_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column tournaments_backed
+		dataType: int64
+		formatString: 0
+		lineageTag: f610fe21-6b27-4418-8e55-1b62c536a011
+		summarizeBy: none
+		sourceColumn: tournaments_backed
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Sponsors = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "sponsors.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"year", Int64.Type}, {"company", type text}, {"tier", type text}, {"hq_country", type text}, {"home_region", type text}, {"tier_mark", type text}, {"company_order", Int64.Type}, {"tournaments_backed", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

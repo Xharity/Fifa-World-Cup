@@ -1,0 +1,33 @@
+group_name,team,fifa_ranking,players,avg_age,avg_caps,home_based,label
+A,Qatar,50,26,26.96,56.62,26,Group A  Qatar
+A,Ecuador,44,26,25.62,24.15,4,Group A  Ecuador
+A,Senegal,18,26,26.27,24.42,0,Group A  Senegal
+A,Netherlands,8,26,26.62,26.27,12,Group A  Netherlands
+B,England,5,26,26.42,31.54,25,Group B  England
+B,Iran,20,25,28.92,39.24,9,Group B  Iran
+B,United States,16,26,25.15,26.35,9,Group B  United States
+B,Wales,19,26,26.38,38.04,4,Group B  Wales
+C,Argentina,3,26,27.92,34.12,1,Group C  Argentina
+C,Saudi Arabia,51,26,27.35,28.19,26,Group C  Saudi Arabia
+C,Mexico,13,26,28.5,49.42,16,Group C  Mexico
+C,Poland,26,26,27.04,33.85,3,Group C  Poland
+D,France,4,26,26.54,34.31,6,Group D  France
+D,Australia,38,26,27.46,21.15,7,Group D  Australia
+D,Denmark,10,26,27.15,38.62,2,Group D  Denmark
+D,Tunisia,30,26,27.92,37.12,8,Group D  Tunisia
+E,Spain,7,26,25.65,28.12,18,Group E  Spain
+E,Costa Rica,31,26,27.15,43.19,17,Group E  Costa Rica
+E,Germany,11,26,26.77,34.58,20,Group E  Germany
+E,Japan,24,26,27.77,34.5,7,Group E  Japan
+F,Belgium,2,26,27.81,51.54,5,Group F  Belgium
+F,Canada,41,26,26.92,30.96,10,Group F  Canada
+F,Morocco,22,26,26.31,20.0,3,Group F  Morocco
+F,Croatia,12,26,27.38,37.65,6,Group F  Croatia
+G,Brazil,1,26,27.88,36.54,3,Group G  Brazil
+G,Serbia,21,26,26.88,29.15,1,Group G  Serbia
+G,Switzerland,15,26,27.0,38.19,5,Group G  Switzerland
+G,Cameroon,43,26,26.31,23.54,2,Group G  Cameroon
+H,Portugal,9,26,26.85,40.42,7,Group H  Portugal
+H,Ghana,61,26,24.73,16.85,2,Group H  Ghana
+H,Uruguay,14,26,27.81,45.5,3,Group H  Uruguay
+H,South Korea,28,26,27.77,35.46,14,Group H  South Korea

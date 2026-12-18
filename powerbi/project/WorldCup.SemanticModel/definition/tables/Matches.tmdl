@@ -1,0 +1,231 @@
+table Matches
+	lineageTag: 0b4d39b3-0dda-47d1-9b98-ec6ee015570a
+
+	measure 'Match Count' = COUNTROWS ( Matches )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 420f081e-1873-4e41-b7a3-2877bb810ad2
+
+	measure 'Total Goals' = SUM ( Matches[goals] )
+		formatString: #,0
+		displayFolder: Matches
+		lineageTag: 61bf927f-44e8-4c15-ac9a-cf16b48173a9
+
+	measure 'All Goals Per Match' = DIVIDE ( [Total Goals], [Match Count] )
+		formatString: 0.00
+		displayFolder: Matches
+		lineageTag: f52eb3b8-c07d-4adc-817e-270a85609045
+
+	measure 'Draw Share' = DIVIDE ( SUM ( Matches[is_draw] ), [Match Count] )
+		formatString: 0.0%
+		displayFolder: Matches
+		lineageTag: 242ae71c-aa2d-47ff-9d05-0febd2a2cd55
+
+	measure 'Past 90 Minutes' = CALCULATE ( [Match Count], Matches[decided_by] <> "Normal time" )
+		formatString: 0
+		displayFolder: Matches
+		lineageTag: be51dfe2-ab63-4fc9-a689-3c3c56ac7eb7
+
+	measure Shootouts = CALCULATE ( [Match Count], Matches[decided_by] = "Penalties" )
+		formatString: 0
+		displayFolder: Matches
+		lineageTag: 4dd2c4f8-f17e-4e26-ba8e-da7912d97f7e
+
+	measure 'Group Goals Per Match' = CALCULATE ( [All Goals Per Match], Matches[phase] = "Group" )
+		formatString: 0.00
+		displayFolder: Matches
+		lineageTag: 4dfdef58-c423-47bf-ad53-509719ea4a4e
+
+	measure 'Knockout Goals Per Match' = CALCULATE ( [All Goals Per Match], Matches[phase] = "Knockout" )
+		formatString: 0.00
+		displayFolder: Matches
+		lineageTag: c165e295-a982-44a2-b8a2-f79af030a713
+
+	measure 'Close Match Share' = DIVIDE ( CALCULATE ( [Match Count], Matches[margin] <= 1 ), [Match Count] )
+		formatString: 0.0%
+		displayFolder: Matches
+		lineageTag: bf7151eb-9fc0-4904-acdd-d195822c77f6
+
+	measure 'Scoreless Draws' = CALCULATE ( [Match Count], Matches[goals] = 0 )
+		formatString: 0
+		displayFolder: Matches
+		lineageTag: e945fb68-5234-4495-8631-9d16c1ad4e6e
+
+	measure 'Most Common Score' = FIRSTNONBLANK ( TOPN ( 1, VALUES ( Matches[scoreline] ), [Match Count] ), 1 )
+		displayFolder: Matches
+		lineageTag: 26b02de8-79eb-4b2e-b98c-ed04d5938227
+
+	measure 'Biggest Margin' = CALCULATE ( MAX ( Matches[margin] ), REMOVEFILTERS () )
+		formatString: 0" goals"
+		displayFolder: Matches
+		lineageTag: e545390c-f5ea-4ff2-92ed-d2986560bd98
+
+	measure 'Score Colour' = IF ( MAX ( Matches[scoreline] ) = "1:0", "#F2C14E", "#2FA36B" )
+		displayFolder: Matches
+		lineageTag: f18e3544-fe3f-4556-ba7d-f6074e0f7302
+
+	measure 'Margin Colour' = IF ( MAX ( Margins[band_order] ) <= 2, "#F2C14E", "#2FA36B" )
+		displayFolder: Matches
+		lineageTag: 8c32abc6-a5fb-4b1f-b6e1-2f3579e6342b
+
+	measure 'Extra Time Only' = CALCULATE ( [Match Count], Matches[decided_by] IN { "Extra time", "Golden goal" } )
+		formatString: 0
+		displayFolder: Matches
+		lineageTag: b66f9c42-cb64-4230-b246-2942024f8ff6
+
+	column match_id
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 6b8d721a-6a96-476e-a4ae-ddfffe3609d9
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 67ff3c04-3c08-4b5c-9944-3b3ac3946db8
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: f210efdf-2e28-4ab7-aed0-b64ab49bf11b
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage
+		dataType: string
+		lineageTag: 8cee0933-5e06-4481-9921-2e3f438f89b1
+		summarizeBy: none
+		sourceColumn: stage
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_team
+		dataType: string
+		lineageTag: e6a51441-7d1b-4376-bd2a-4135d24e42f8
+		summarizeBy: none
+		sourceColumn: home_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ec7c694-612b-41b7-9061-0e3bf11a9f40
+		summarizeBy: none
+		sourceColumn: home_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: 78fca2b3-575b-4ce8-b3db-f43941ae8b1c
+		summarizeBy: none
+		sourceColumn: away_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_team
+		dataType: string
+		lineageTag: 15d8abbd-b471-4caf-8912-e1b32455e712
+		summarizeBy: none
+		sourceColumn: away_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column decided_by
+		dataType: string
+		lineageTag: e27c2288-1328-444c-92d0-b045d5be6fec
+		summarizeBy: none
+		sourceColumn: decided_by
+
+		annotation SummarizationSetBy = Automatic
+
+	column host_at_home
+		dataType: boolean
+		lineageTag: 283e65d7-30af-43c7-b244-96c5d0942baf
+		summarizeBy: none
+		sourceColumn: host_at_home
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals
+		dataType: int64
+		formatString: 0
+		lineageTag: 057312cd-fbf1-4530-9ef5-71bce1c23534
+		summarizeBy: none
+		sourceColumn: goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_draw
+		dataType: int64
+		formatString: 0
+		lineageTag: 87baeffd-1511-4113-a45b-cec697b7e38d
+		summarizeBy: none
+		sourceColumn: is_draw
+
+		annotation SummarizationSetBy = Automatic
+
+	column phase
+		dataType: string
+		lineageTag: 89c28468-a50d-4a79-9050-975e70f6467c
+		summarizeBy: none
+		sourceColumn: phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column scoreline
+		dataType: string
+		lineageTag: 607827cd-08f4-4204-a45d-ce08526596da
+		summarizeBy: none
+		sourceColumn: scoreline
+
+		annotation SummarizationSetBy = Automatic
+
+	column margin
+		dataType: int64
+		formatString: 0
+		lineageTag: d5e3cb8f-e38c-4307-9c07-94bd3ecf1ce9
+		summarizeBy: none
+		sourceColumn: margin
+
+		annotation SummarizationSetBy = Automatic
+
+	column margin_band
+		dataType: string
+		lineageTag: d2c86873-db27-46e0-9fcc-9652c025eb2e
+		summarizeBy: none
+		sourceColumn: margin_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column result_text
+		dataType: string
+		lineageTag: dd77b429-c3a7-489d-9703-543b50165a9a
+		summarizeBy: none
+		sourceColumn: result_text
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Matches = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "matches.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"match_id", Int64.Type}, {"year", Int64.Type}, {"date", type date}, {"stage", type text}, {"home_team", type text}, {"home_goals", Int64.Type}, {"away_goals", Int64.Type}, {"away_team", type text}, {"decided_by", type text}, {"host_at_home", type logical}, {"goals", Int64.Type}, {"is_draw", Int64.Type}, {"phase", type text}, {"scoreline", type text}, {"margin", Int64.Type}, {"margin_band", type text}, {"result_text", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "tournaments01",
+    "champions002",
+    "matcheswon03",
+    "homeadvant03",
+    "globalgame05",
+    "international6",
+    "qatarsquad04",
+    "sponsors0008",
+    "findings0005"
+  ],
+  "activePageName": "homeadvant03"
+}

@@ -1,0 +1,226 @@
+table Tournaments
+	lineageTag: ea293471-68d1-4f91-b6b4-28222c94427a
+
+	measure 'Year Shown' = SELECTEDVALUE ( 'Play Year'[year], 2018 )
+		formatString: 0
+		displayFolder: Timeline
+		lineageTag: 3c9cde57-e4b8-4f8d-a9c9-6d08c6092011
+
+	measure 'Host Shown' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( MAX ( Tournaments[host] ), Tournaments[year] = y )
+		displayFolder: Timeline
+		lineageTag: a6b7984c-fd7c-4f6a-b56d-f6f2647f416d
+
+	measure 'Winner Shown' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( MAX ( Tournaments[winner] ), Tournaments[year] = y )
+		displayFolder: Timeline
+		lineageTag: f0e63416-9cf3-4539-84a7-9d53d89752f6
+
+	measure 'Host Flag Shown' = LOOKUPVALUE ( Flags[flag], Flags[country], [Host Shown] )
+		dataCategory: ImageUrl
+		displayFolder: Flags
+		lineageTag: a6d349e5-6bac-45d6-b7ef-50a3dd88feb9
+
+	measure 'Winner Flag Shown' = LOOKUPVALUE ( Flags[flag], Flags[country], [Winner Shown] )
+		dataCategory: ImageUrl
+		displayFolder: Flags
+		lineageTag: eb19daa6-1e76-417a-b5c3-5361e4a52c37
+
+	measure 'Host Flag' = IF ( HASONEVALUE ( Tournaments[year] ), LOOKUPVALUE ( Flags[flag], Flags[country], MAX ( Tournaments[host] ) ) )
+		dataCategory: ImageUrl
+		displayFolder: Flags
+		lineageTag: 818c88da-e3a4-45b1-8730-a8416e215b87
+
+	measure 'Winner Flag' = IF ( HASONEVALUE ( Tournaments[year] ), LOOKUPVALUE ( Flags[flag], Flags[country], MAX ( Tournaments[winner] ) ) )
+		dataCategory: ImageUrl
+		displayFolder: Flags
+		lineageTag: ca378de8-6eba-4f36-b2f4-bd7c47b2af25
+
+	measure 'Teams Shown' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( MAX ( Tournaments[teams] ), Tournaments[year] = y )
+		formatString: 0
+		displayFolder: Timeline
+		lineageTag: aaab2b9b-645a-4c62-82d3-01eaf4c0b72e
+
+	measure 'Goals Per Match Shown' =
+			VAR y = [Year Shown]
+			RETURN CALCULATE ( [Goals Per Match], Tournaments[year] = y )
+		formatString: 0.00
+		displayFolder: Timeline
+		lineageTag: 9e94caa7-5c73-4c96-897e-94c00127fc50
+
+	measure 'Tournament Shown' = [Year Shown] & "  " & [Host Shown]
+		displayFolder: Timeline
+		lineageTag: 84e312e9-70da-48af-9113-976e69c2b0a6
+
+	measure 'Tournament Count' = COUNTROWS ( Tournaments )
+		formatString: 0
+		displayFolder: Tournaments
+		lineageTag: 025d101a-539b-4964-a57d-ab0bbc0910ac
+
+	measure 'Goals Per Match' = DIVIDE ( SUM ( Tournaments[goals] ), SUM ( Tournaments[matches] ) )
+		formatString: 0.00
+		displayFolder: Tournaments
+		lineageTag: 159b0a93-4b46-4527-aba8-55bb249d12e3
+
+	measure 'Host Champions' = SUM ( Tournaments[host_won] )
+		formatString: 0
+		displayFolder: Tournaments
+		lineageTag: d74ddd65-3f44-472f-9576-dc232b0525df
+
+	measure 'Different Winners' = DISTINCTCOUNT ( Tournaments[winner] )
+		formatString: 0
+		displayFolder: Tournaments
+		lineageTag: a162deb2-9aed-4a03-ac41-0e81f2654876
+
+	measure 'Penalty Finals' = CALCULATE ( COUNTROWS ( Matches ), Matches[stage] = "Final", Matches[decided_by] = "Penalties" )
+		formatString: 0
+		displayFolder: Tournaments
+		lineageTag: f4081b35-6fb9-4616-9a75-a4d6ae5a2391
+
+	measure 'Year Colour' = IF ( MAX ( Years[year] ) = [Year Shown], "#F2C14E", "#2FA36B" )
+		displayFolder: Timeline
+		lineageTag: 2f17d0f2-727f-4dc8-83f7-4a851b180d90
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 41f02c10-bc7c-42e8-823c-99136d776fc9
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column host
+		dataType: string
+		lineageTag: 77190727-531e-4f0c-afe4-964795f18298
+		summarizeBy: none
+		sourceColumn: host
+
+		annotation SummarizationSetBy = Automatic
+
+	column winner
+		dataType: string
+		lineageTag: 52d538a0-5bfe-4836-b084-d411b41195e7
+		summarizeBy: none
+		sourceColumn: winner
+
+		annotation SummarizationSetBy = Automatic
+
+	column runner_up
+		dataType: string
+		lineageTag: 3cd8404d-f84d-4152-b5ed-7611fe74d58d
+		summarizeBy: none
+		sourceColumn: runner_up
+
+		annotation SummarizationSetBy = Automatic
+
+	column third
+		dataType: string
+		lineageTag: 0296aaac-0f8a-41a7-a3df-5846c4c6e4e4
+		summarizeBy: none
+		sourceColumn: third
+
+		annotation SummarizationSetBy = Automatic
+
+	column fourth
+		dataType: string
+		lineageTag: 2ad000f3-52bf-4b01-8339-a14ed41f68aa
+		summarizeBy: none
+		sourceColumn: fourth
+
+		annotation SummarizationSetBy = Automatic
+
+	column teams
+		dataType: int64
+		formatString: 0
+		lineageTag: 633af546-e117-4608-8192-d2fbb502c399
+		summarizeBy: none
+		sourceColumn: teams
+
+		annotation SummarizationSetBy = Automatic
+
+	column matches
+		dataType: int64
+		formatString: 0
+		lineageTag: c75b2b25-1f2c-4859-940e-5e2ebf4db39d
+		summarizeBy: none
+		sourceColumn: matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column goals
+		dataType: int64
+		formatString: #,0
+		lineageTag: 00195045-4054-4015-8131-af28d67d4aec
+		summarizeBy: none
+		sourceColumn: goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column draws
+		dataType: int64
+		formatString: 0
+		lineageTag: 0b8ffbdf-6c0f-426c-a112-105dc14032e4
+		summarizeBy: none
+		sourceColumn: draws
+
+		annotation SummarizationSetBy = Automatic
+
+	column past_90
+		dataType: int64
+		formatString: 0
+		lineageTag: 81d65308-f97b-4276-9917-d9b82526b9d9
+		summarizeBy: none
+		sourceColumn: past_90
+
+		annotation SummarizationSetBy = Automatic
+
+	column shootouts
+		dataType: int64
+		formatString: 0
+		lineageTag: 709ea237-2a79-4882-9c57-88d98cac91d6
+		summarizeBy: none
+		sourceColumn: shootouts
+
+		annotation SummarizationSetBy = Automatic
+
+	column host_won
+		dataType: int64
+		formatString: 0
+		lineageTag: 1dde69c8-850b-4a3e-902d-01d3a4b6111d
+		summarizeBy: none
+		sourceColumn: host_won
+
+		annotation SummarizationSetBy = Automatic
+
+	column final
+		dataType: string
+		lineageTag: 6d30b4ea-1e88-4591-8440-7dd9f48991d8
+		summarizeBy: none
+		sourceColumn: final
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: f05bba5c-3765-4ea7-af24-9369bad6109a
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Tournaments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "tournaments.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"year", Int64.Type}, {"host", type text}, {"winner", type text}, {"runner_up", type text}, {"third", type text}, {"fourth", type text}, {"teams", Int64.Type}, {"matches", Int64.Type}, {"goals", Int64.Type}, {"draws", Int64.Type}, {"past_90", Int64.Type}, {"shootouts", Int64.Type}, {"host_won", Int64.Type}, {"final", type text}, {"label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

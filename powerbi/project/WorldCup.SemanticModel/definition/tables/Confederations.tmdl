@@ -1,0 +1,50 @@
+table Confederations
+	lineageTag: 274faa31-c39f-486e-9f8d-fe9a6c0a4f94
+
+	column confederation
+		dataType: string
+		lineageTag: 82a27754-291f-451d-9ea0-67e34a363dee
+		summarizeBy: none
+		sourceColumn: confederation
+		sortByColumn: conf_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 8fd8449e-60b0-41f2-9497-8fe9585942bf
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column conf_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: dc803b57-2f88-4de1-ae84-fb27d3a763d4
+		summarizeBy: none
+		sourceColumn: conf_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 4c8f7fc4-2c51-47e5-851d-8e4af6ad0ec0
+		summarizeBy: none
+		sourceColumn: label
+		sortByColumn: conf_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Confederations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "confederations.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"confederation", type text}, {"region", type text}, {"conf_order", Int64.Type}, {"label", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
